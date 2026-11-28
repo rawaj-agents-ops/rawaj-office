@@ -27,3 +27,12 @@ TikTok ranking: follower count is not a direct ranking factor. Signals are compl
 Length and tags: 20 to 45 seconds for daily news (TikTok's own starting advice is 15 to 30 seconds). 3 to 5 relevant hashtags plus keywords in the caption.
 
 Platform rules: no unoriginal clips and no clips carrying another app's watermark (they are removed from For You). AI-generated voice, avatar or realistic scenes carry TikTok's AI-generated label every time. No fake clips of real people. Always name the news source on screen. No QR codes.
+
+
+2026-11-28 (evening, third brief): plan update, English-first for US and UK.
+
+Slots (Cairo time): 9 PM and 11 PM, which is 2 PM and 4 PM Eastern. Add a 7 PM slot after two weeks. Schedule posts instead of posting live. These slots replace the earlier Cairo-audience slots above.
+
+Income: TikTok Creator Rewards and TikTok Shop are probably not available to an Egypt-based account. Near-term income routes are sponsors and affiliate links; YouTube Shorts later.
+
+English hook template: name the tool or company in the first second, on-screen hook text in frame 1, proof by second 3, source on screen.
