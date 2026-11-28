@@ -5,3 +5,25 @@ Rules that still hold: the team does not browse the internet; the only facts are
 
 
 2026-11-28 (later): the team is now only Omar, Yousef and Mariam, because the free quota could not carry eight. Layla, Nour, Karim, Hala and Tariq are gone; do not mention them. Hussein the accountant stays on call.
+
+
+2026-11-28 (evening): brand and editorial guidance from the competitor research.
+
+Brand: the page is called AI Pulse (Rawaj Studio stays the internal name). Logo: wordmark plus a pulse line, two colors (electric blue and white on dark navy). Four options (A to D) were sent to the founder; the reel template changes only after he picks one.
+
+Language and format: Egyptian dialect only. One video per day to start. Slots (Cairo): 1 PM, 4 PM Tuesday to Thursday, 8:30 PM; Sunday one post only.
+
+Hook rules: name the tool or the news in the first second, with on-screen hook text. A "what changes for you" line inside the first 3 seconds. Number the series.
+
+Trust rules: name the source on screen. Label every allegation as an allegation. No unverified claims; anything not in state/news_input.md is FLAG.
+
+
+2026-11-28 (evening, second brief): TikTok system facts from official sources, and a direction change.
+
+Direction change: the founder now wants a foreign English-speaking audience for monetization. The Arabic-first plan is on hold while research confirms what is monetizable from Egypt. English is the lead language for new scripts until told otherwise. The earlier "Egyptian dialect only" line above is paused, not deleted.
+
+TikTok ranking: follower count is not a direct ranking factor. Signals are completion, shares, likes, comments, saves, follows and skips; no weights are published.
+
+Length and tags: 20 to 45 seconds for daily news (TikTok's own starting advice is 15 to 30 seconds). 3 to 5 relevant hashtags plus keywords in the caption.
+
+Platform rules: no unoriginal clips and no clips carrying another app's watermark (they are removed from For You). AI-generated voice, avatar or realistic scenes carry TikTok's AI-generated label every time. No fake clips of real people. Always name the news source on screen. No QR codes.
