@@ -1,5 +1,6 @@
 
 
+
 an Arabic. The clinic-marketing business is archived in state/memory_clinic_archive.md and is no longer the work.
 
 Rules that still hold: the team does not browse the internet; the only facts are the items in state/news_input.md with their sources, and anything else is FLAG. Nothing is posted automatically, the founder posts from his own accounts. Free models only, and the scarce quota goes first to the editor, QA and the script writer.
@@ -46,10 +47,20 @@ Format: one consistent daily news Short (about 15 to 40 s) from sourced items on
 Not now: no monetization, no affiliate links, no sponsor work, no weekly long-form video. Build the audience first.
 Rules unchanged: name the source on screen, label allegations and "reportedly" honestly, sensitive stories get factual wording, AI voice stays labelled. Nothing is posted by the office; the founder's uploader posts.
 
-
 2026-11-29: HOOK PLAYBOOK (standing rules for every new reel, from the research agent via the founder).
 Structure: voice starts at about 0.1 s, no logo or intro. On-screen hook text in frame 1 (6 to 10 words, top third); on-screen text beat spoken-only in the Postdom study (1.79x vs 0.62x views). The hook sentence names WHO and WHAT. First cut or text swap by about 2.5 s. Stake or "what it means" by 5 s. Source tag by the end of the first beat. Length about 15 to 21 s. Source chip and AI-voice label appear from 1.8 s. No formula is magic (ViralMint, 102 Shorts): start instantly, keep it short, show text, test.
 Formulas: news plus stakes; specific curiosity gap (answered in the video); contrast; number first; direct question (only if the video answers it); "if you use X"; attribution tension (A says, B says); receipt hook ("here is what the letter says"); deadline or start date; real warning; demo promise; digest ("3 AI stories you missed").
 Truth rules, ABOVE hook strength: past tense only for events that are done; says / alleges / reportedly for claims; no "everything changes", "scary", "secret", "banned" unless literally true; the hook must be fully answered in the script; check tense, scope and attribution before sending. Do not copy big channels' overstated titles; accuracy is our edge.
 Test plan: one format per day; A/B hook lines over 2 weeks; track "stayed to watch" and average % viewed; repeat winners.
 Evidence: NY toys Short kept only 23% of viewers (77% swiped away) with the old slow, cluttered opening.
+
+
+2026-11-29: HOOK PLAYBOOK, book rules (addendum, same status as above).
+One story, one point per Short. Lead with the surprising specific, not the category. Show the primary source on screen early. Plain words, no jargon.
+End with a one-sentence takeaway viewers can repeat, plus a "what it means for you" beat where true. End with a specific comment question, not "let me know below".
+Hook: few words, understood in 3 s, text on frame 1; authenticity backs the hook. Test many hook variants and retire stale ones.
+Series habit: same opening tag every day, different story.
+Scarcity only with real deadlines (for example an auction date or a start date). No fake urgency, no manufactured fear. Social proof only with real numbers.
+Curiosity gap: give a real fact, withhold one specific piece, close the gap inside the Short.
+Structure: 0 to 2 s concrete fact and who, with text; 2 to 5 s source tag; 5 to 12 s one point; 12 to 15 s takeaway or deadline plus comment question; the last line can echo the first.
+Limit: these are principles, not proven on AI-news Shorts. The A/B test plan stays; accuracy rules (tense, scope, attribution) outrank hook strength.
