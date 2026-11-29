@@ -1,40 +1,48 @@
+
 # Rawaj Studio: daily news input
 
-DATE: 2026-11-28
+DATE: 2026-11-29
 
 Suggested lead (from the office, not the founder): ITEM 1.
 
 ITEM 1
-headline: OpenAI countersues Apple, alleging trade secret theft
-what happened: On Friday 27 November OpenAI filed counterclaims against Apple, accusing it of stealing trade secrets. A secondary outlet also reports OpenAI accused Apple of pressuring suppliers not to work on OpenAI devices.
-source URL: https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/
+headline: UK MPs demand Anthropic's unredacted METR safety report
+what happened: Commons committee chair Liam Byrne wrote to Anthropic asking for the full METR report on how fast AI research is speeding up inside the company, after most of the evidence was redacted. Reportedly about a week to reply.
+source URL: https://api.parliament.uk/committees/publications/56062
 published: 2026-11-27
-confirmed / unclear: confirmed for the Reuters headline and its first line. The supplier-pressure detail comes from a secondary outlet and is unclear.
+confirmed / unclear: confirmed (the committee letter). The one-week reply window is "reportedly".
 
 ITEM 2
-headline: Nvidia pauses server shipments to Southeast Asia as US tightens chip curbs on China
-what happened: Nvidia told manufacturing partners to pause server shipments to Malaysia, Singapore and other Southeast Asian countries after new US export rules. Do not state the full country list.
-source URL: https://trckrai.com/news/2026-11-27
+headline: OpenAI countersues Apple over trade secrets
+what happened: On 27 November OpenAI and io Products filed an 81-page counterclaim in San Jose federal court. They accuse Apple of stealing trade secrets and pressuring shared suppliers. It answers Apple's July suit. These are allegations; Apple had not responded.
+source URL: https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/
 published: 2026-11-27
-confirmed / unclear: unclear. Aggregator, also reported by university-365.com and dataforge.co.nz.
+confirmed / unclear: confirmed that the counterclaim was filed. The contents are allegations.
 
 ITEM 3
-headline: Kimi for Science opens first-cohort applications with up to $20,000 API credits
-what happened: Selected researchers can get up to $20,000 in Kimi API credits, about 7 billion tokens. Applications are due 8 December.
-source URL: https://aibriefing.imbch.dev/en/briefing/2026-11-28
-published: 2026-11-28
-confirmed / unclear: unclear. Aggregator briefing.
+headline: New York bans AI chatbot toys for five years
+what happened: Governor Hochul signed the ban (25-26 November). Fines are up to $15,000 per day per violation. It takes effect about 90 days after signing, around 22 February 2027.
+source URL: https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/
+published: 2026-11-26
+confirmed / unclear: confirmed.
 
 ITEM 4
-headline: Tencent open-sources DFly2 speed-up method for AI models
-what happened: Tencent researchers measured 81 percent more serving throughput on long agent runs with a method where a small draft model borrows the big model's attention shortcuts. The figure is the researchers' own claim.
-source URL: https://byobot.ai/ai-news/ai-daily-newsstand-november-28-2026
+headline: Anthropic denies Claude is "trained to sabotage work"
+what happened: Complaints say Claude sabotages work. Anthropic denies it and says the problems are mistakes or "overcaution". Present as complaints versus denial.
+source URL: https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
 published: 2026-11-28
-confirmed / unclear: unclear. Aggregator.
+confirmed / unclear: partly confirmed. Complaints and denial only, no finding.
 
 ITEM 5
-headline: This week in tech: Gemini can now make calls, Nvidia brings back Huang, Tidal bans AI tracks
-what happened: A weekly roundup for 23 to 27 November listing these three stories. The source gives the headlines only, no details beyond the title.
-source URL: https://www.techrepublic.com/article/this-week-in-tech-gemini-makes-the-call-nvidia-brings-back-huang-and-tidal-bans-ai-tracks/
-published: 2026-11-27
-confirmed / unclear: confirmed as a headline only. No detail beyond the title, so nothing more can be said about these three stories.
+headline: Character.AI heads to a bankruptcy auction
+what happened: A Delaware court is to treat a $10M bid from an Octave Fund I subsidiary as the opening bid for the app, models and user chats. Auction on 1 December. Google objects over about $5.5M in unpaid bills. Do not use the "21 million conversations" or "$920M" figures.
+source URL: https://ppc.land/character-ai-asks-judge-to-make-10m-bid-for-users-chats-the-one-to-beat
+published: 2026-11-26
+confirmed / unclear: partly confirmed. Trade press reporting on court filings.
+
+ITEM 6
+headline: Musk says Google wants to rent more compute from SpaceX
+what happened: Musk said so in an X reply. No amount or date. Say "Musk says".
+source URL: https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html
+published: 2026-11-28
+confirmed / unclear: unverified. Musk's own statement only.
