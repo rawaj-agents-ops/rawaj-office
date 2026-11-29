@@ -1,4 +1,5 @@
 
+
 an Arabic. The clinic-marketing business is archived in state/memory_clinic_archive.md and is no longer the work.
 
 Rules that still hold: the team does not browse the internet; the only facts are the items in state/news_input.md with their sources, and anything else is FLAG. Nothing is posted automatically, the founder posts from his own accounts. Free models only, and the scarce quota goes first to the editor, QA and the script writer.
@@ -39,9 +40,16 @@ QA flagged: none. Summary: ملخص اليوم: يوسف كتب سكربتين (
 الأخبار اللي اشتغلنا عليها النهارده:
 - ITEM 1: برلمان UK يطالب Anthropic بتقرير METR الكامل غير المعدّل، مهلة أسبوع تقريباً للرد. المصدر: https://api.parliament.uk/committees/publi
 
-
 2026-11-29: current plan (set by the founder).
 Audience: US-first, English. Channel: YouTube @aipulse30s. Goal: 10,000 YouTube subscribers in one month. TikTok is optional now.
 Format: one consistent daily news Short (about 15 to 40 s) from sourced items only. Every Short ends with a one-line recap plus a subscribe prompt. Track which videos gain subscribers and repeat the winners.
 Not now: no monetization, no affiliate links, no sponsor work, no weekly long-form video. Build the audience first.
 Rules unchanged: name the source on screen, label allegations and "reportedly" honestly, sensitive stories get factual wording, AI voice stays labelled. Nothing is posted by the office; the founder's uploader posts.
+
+
+2026-11-29: HOOK PLAYBOOK (standing rules for every new reel, from the research agent via the founder).
+Structure: voice starts at about 0.1 s, no logo or intro. On-screen hook text in frame 1 (6 to 10 words, top third); on-screen text beat spoken-only in the Postdom study (1.79x vs 0.62x views). The hook sentence names WHO and WHAT. First cut or text swap by about 2.5 s. Stake or "what it means" by 5 s. Source tag by the end of the first beat. Length about 15 to 21 s. Source chip and AI-voice label appear from 1.8 s. No formula is magic (ViralMint, 102 Shorts): start instantly, keep it short, show text, test.
+Formulas: news plus stakes; specific curiosity gap (answered in the video); contrast; number first; direct question (only if the video answers it); "if you use X"; attribution tension (A says, B says); receipt hook ("here is what the letter says"); deadline or start date; real warning; demo promise; digest ("3 AI stories you missed").
+Truth rules, ABOVE hook strength: past tense only for events that are done; says / alleges / reportedly for claims; no "everything changes", "scary", "secret", "banned" unless literally true; the hook must be fully answered in the script; check tense, scope and attribution before sending. Do not copy big channels' overstated titles; accuracy is our edge.
+Test plan: one format per day; A/B hook lines over 2 weeks; track "stayed to watch" and average % viewed; repeat winners.
+Evidence: NY toys Short kept only 23% of viewers (77% swiped away) with the old slow, cluttered opening.
