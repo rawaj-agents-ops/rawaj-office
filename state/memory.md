@@ -1,10 +1,9 @@
+
 an Arabic. The clinic-marketing business is archived in state/memory_clinic_archive.md and is no longer the work.
 
 Rules that still hold: the team does not browse the internet; the only facts are the items in state/news_input.md with their sources, and anything else is FLAG. Nothing is posted automatically, the founder posts from his own accounts. Free models only, and the scarce quota goes first to the editor, QA and the script writer.
 
-
 2026-11-28 (later): the team is now only Omar, Yousef and Mariam, because the free quota could not carry eight. Layla, Nour, Karim, Hala and Tariq are gone; do not mention them. Hussein the accountant stays on call.
-
 
 2026-11-28 (evening): brand and editorial guidance from the competitor research.
 
@@ -16,7 +15,6 @@ Hook rules: name the tool or the news in the first second, with on-screen hook t
 
 Trust rules: name the source on screen. Label every allegation as an allegation. No unverified claims; anything not in state/news_input.md is FLAG.
 
-
 2026-11-28 (evening, second brief): TikTok system facts from official sources, and a direction change.
 
 Direction change: the founder now wants a foreign English-speaking audience for monetization. The Arabic-first plan is on hold while research confirms what is monetizable from Egypt. English is the lead language for new scripts until told otherwise. The earlier "Egyptian dialect only" line above is paused, not deleted.
@@ -26,7 +24,6 @@ TikTok ranking: follower count is not a direct ranking factor. Signals are compl
 Length and tags: 20 to 45 seconds for daily news (TikTok's own starting advice is 15 to 30 seconds). 3 to 5 relevant hashtags plus keywords in the caption.
 
 Platform rules: no unoriginal clips and no clips carrying another app's watermark (they are removed from For You). AI-generated voice, avatar or realistic scenes carry TikTok's AI-generated label every time. No fake clips of real people. Always name the news source on screen. No QR codes.
-
 
 2026-11-28 (evening, third brief): plan update, English-first for US and UK.
 
@@ -41,3 +38,10 @@ QA flagged: none. Summary: ملخص اليوم: يوسف كتب سكربتين (
 
 الأخبار اللي اشتغلنا عليها النهارده:
 - ITEM 1: برلمان UK يطالب Anthropic بتقرير METR الكامل غير المعدّل، مهلة أسبوع تقريباً للرد. المصدر: https://api.parliament.uk/committees/publi
+
+
+2026-11-29: current plan (set by the founder).
+Audience: US-first, English. Channel: YouTube @aipulse30s. Goal: 10,000 YouTube subscribers in one month. TikTok is optional now.
+Format: one consistent daily news Short (about 15 to 40 s) from sourced items only. Every Short ends with a one-line recap plus a subscribe prompt. Track which videos gain subscribers and repeat the winners.
+Not now: no monetization, no affiliate links, no sponsor work, no weekly long-form video. Build the audience first.
+Rules unchanged: name the source on screen, label allegations and "reportedly" honestly, sensitive stories get factual wording, AI voice stays labelled. Nothing is posted by the office; the founder's uploader posts.
