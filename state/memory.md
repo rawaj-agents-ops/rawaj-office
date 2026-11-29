@@ -1,5 +1,4 @@
-## 2026-11-28: pivot
-Rawaj Studio is now a short-video tech and AI news page: Instagram Reels and TikTok, fronted by an AI anchor, in Egyptian Arabic. The clinic-marketing business is archived in state/memory_clinic_archive.md and is no longer the work.
+an Arabic. The clinic-marketing business is archived in state/memory_clinic_archive.md and is no longer the work.
 
 Rules that still hold: the team does not browse the internet; the only facts are the items in state/news_input.md with their sources, and anything else is FLAG. Nothing is posted automatically, the founder posts from his own accounts. Free models only, and the scarce quota goes first to the editor, QA and the script writer.
 
@@ -36,3 +35,9 @@ Slots (Cairo time): 9 PM and 11 PM, which is 2 PM and 4 PM Eastern. Add a 7 PM s
 Income: TikTok Creator Rewards and TikTok Shop are probably not available to an Egypt-based account. Near-term income routes are sponsors and affiliate links; YouTube Shorts later.
 
 English hook template: name the tool or company in the first second, on-screen hook text in frame 1, proof by second 3, source on screen.
+
+## 2026-11-29
+QA flagged: none. Summary: ملخص اليوم: يوسف كتب سكربتين (الرئيسي عن مطالب البرلمان البريطاني لتقرير Anthropic، واحتياطي عن دعوى OpenAI ضد Apple) ومريم ما قدرتتش تراجع لأن الموديلات المجانية وقعت.
+
+الأخبار اللي اشتغلنا عليها النهارده:
+- ITEM 1: برلمان UK يطالب Anthropic بتقرير METR الكامل غير المعدّل، مهلة أسبوع تقريباً للرد. المصدر: https://api.parliament.uk/committees/publi

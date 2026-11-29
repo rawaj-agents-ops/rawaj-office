@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:17:36.021184+02:00",
+ "updated": "2026-11-29T09:13:41.356996+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -8,16 +8,8 @@
    "state": "done",
    "task": "daily report",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-11-28T09:05:24.984756+02:00",
-   "preview": "ملخص النهارده: Omar (Editor-in-Chief) اختار ITEM 1 بس، Layla (Content) كتبت سكربت ٣٠ ثانية عن دعوى OpenAI ضد Apple، Mariam (QA) رافضته ومش ج"
-  },
-  "research": {
-   "name": "News Research",
-   "state": "failed",
-   "task": "Works only from the news items in state/news_input.md. For each item: a 2-3 line plain summary, what is confirmed and wh",
-   "model": null,
-   "at": "2026-11-28T12:17:36.021184+02:00",
-   "preview": ""
+   "at": "2026-11-29T09:13:41.356996+02:00",
+   "preview": "ملخص اليوم: يوسف كتب سكربتين (الرئيسي عن مطالب البرلمان البريطاني لتقرير Anthropic، واحتياطي عن دعوى OpenAI ضد Apple) ومريم ما قدرتتش تراجع "
   },
   "content": {
    "person": "Yousef",
@@ -26,46 +18,8 @@
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-11-28T09:05:24.984756+02:00",
-   "preview": "**سكربت ريلز/تيكتوك — ٢٨ نوفمبر ٢٠٢٦**   **القصة:** OpenAI تقاضي Apple بسرقة أسرار تجارية (ITEM ١ فقط)   **المدة المستهدفة:** ٣٠-٣٥ ثانية   "
-  },
-  "design": {
-   "person": "Nour",
-   "title": "Visual & Motion Brief Designer",
-   "name": "Visual Brief",
-   "state": "failed",
-   "task": "Writes the visual brief for that video: cover frame with its text, on-screen text style (size, color, position), b-roll ",
-   "model": null,
-   "at": "2026-11-28T09:05:24.984756+02:00",
-   "preview": ""
-  },
-  "scheduling": {
-   "person": "Karim",
-   "title": "Publishing Scheduler (IG + TikTok)",
-   "name": "Publishing",
-   "state": "failed",
-   "task": "Builds the 7-day publishing plan for Instagram Reels and TikTok: which story, which day, the best posting time for an Eg",
-   "model": null,
-   "at": "2026-11-28T09:05:24.984756+02:00",
-   "preview": ""
-  },
-  "client_success": {
-   "person": "Hala",
-   "title": "Audience & Community Manager",
-   "name": "Audience",
-   "state": "failed",
-   "task": "Grows the audience around the videos: a pinned-comment question, reply templates for comments and DMs in Egyptian Arabic",
-   "model": null,
-   "at": "2026-11-28T09:05:24.984756+02:00",
-   "preview": ""
-  },
-  "lead_research": {
-   "name": "Trends & Hooks",
-   "state": "done",
-   "task": "Reads the same news list and picks what works as short video: which item leads, five hook lines in Egyptian Arabic, the ",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-11-28T12:17:36.021184+02:00",
-   "preview": "**Tariq — Midday Trends & Hooks Deliverable**   **Date:** 2026-11-28    **Lead Item:** ITEM 1 (OpenAI ↔ Apple) — but pivot the angle from \"l"
+   "at": "2026-11-29T09:13:41.356996+02:00",
+   "preview": "# Yousef — Daily Short-Video Scripts **Date:** 2026-11-29 | **Series:** EP 001 & EP 002 (backup)   **Language:** English (US/UK audience) | "
   },
   "qa": {
    "flagged": [],
@@ -75,7 +29,7 @@
    "state": "failed",
    "task": "review",
    "model": null,
-   "at": "2026-11-28T09:05:24.984756+02:00",
+   "at": "2026-11-29T09:13:41.356996+02:00",
    "preview": ""
   }
  }
