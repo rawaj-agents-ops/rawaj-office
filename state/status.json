@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:18:56.440279+02:00",
+ "updated": "2026-11-30T15:51:21.090462+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -12,14 +12,12 @@
    "preview": "النهارده اشتغلنا على سيناريوهين ريلز/تيك توك من أخبار إنفيديا وجيجابايت، ومريم ما قدرتش تعمل QA لأن الموديلات المجانية فشلت.  الأخبار اللي ا"
   },
   "content": {
-   "person": "Yousef",
-   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-11-30T08:18:56.440279+02:00",
-   "preview": "# سيناريوهات ريلز/تيك توك — 30 نوفمبر 2026 **رواج ستوديو | تقديم: مرساة الذكاء الاصطناعي**   القالب اليومي الموحّد: Opening tag ثابت + مصدر "
+   "at": "2026-11-30T15:51:21.090462+02:00",
+   "preview": "# سيناريو ريلز/تيك توك — 30 نوفمبر 2026 (مسائي)   **رواج ستوديو | تقديم: مرساة الذكاء الاصطناعي**    ---  ## 🎬 سكربت: \"صين موبايل تطلق نموذج"
   },
   "qa": {
    "flagged": [],
