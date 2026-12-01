@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:20:04.012737+02:00",
+ "updated": "2026-12-01T16:38:08.172797+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -12,14 +12,12 @@
    "preview": "ملخص النهاردة: اشتغلنا على سكربتين — تأخير أنثروبيك لتدريب نموذجها الجديد، وقانون الاتحاد الأوروبي للعلامة المقروءة آلياً — ومريم ما قدرتش ت"
   },
   "content": {
-   "person": "Yousef",
-   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-01T09:20:04.012737+02:00",
-   "preview": "**SCRIPT 1 — Anthropic تأخر تدريب \"النموذج المنتظر\" ليناير**  **Hook (0–2 ث):**   صوت: \"أنثروبيك أجلت تدريب نموذجها الجديد ٦ أسابيع… والسبب "
+   "at": "2026-12-01T16:38:08.172797+02:00",
+   "preview": "**SCRIPT 1 — الصين تمنع تصدير الروبوتات البشرية الضخمة**   **Hook (0–2 ث):**   صوت: \"الصين قفلت الباب على الروبوتات البشرية الكبيرة… من ٢٩ د"
   },
   "qa": {
    "flagged": [],
