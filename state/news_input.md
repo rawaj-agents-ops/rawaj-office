@@ -1,48 +1,55 @@
 
 # Rawaj Studio: daily news input
 
-DATE: 2026-11-30
+DATE: 2026-12-01
 
-Suggested lead (from the office, not the founder): ITEM 1. Items 1, 2 and 6 are one Nvidia storyline. Items 3 and 6 were not checked against primary documents; treat as unverified.
+Suggested lead (from the office, not the founder): ITEM 2. Items 1 and 2 are both Anthropic stories; items 4 and 5 are both AI-cyber stories. Main marked all 7 items as verified; allegation wording stays where noted.
 
 ITEM 1
-headline: Jensen Huang to testify to Congress this week
-what happened: Nvidia CEO Jensen Huang is scheduled to testify in a closed House session on Tuesday. The schedule is confirmed. Background about an affair and spying is only reported, do not state it as fact.
-source URL: https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week ; https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/
-published: 2026-11-30
-confirmed / unclear: schedule confirmed; background reported only.
+headline: Anthropic's Claude-assisted math papers target post-quantum encryption maths
+what happened: Papers published Nov 30 with Claude assistance target the lattice maths behind the ML-KEM and ML-DSA post-quantum standards. Anthropic and Cloudflare say the work is purely theoretical and nothing is broken.
+source URL: https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596 ; https://blog.cloudflare.com/pq-is-still-safe
+published: 2026-12-01
+confirmed / unclear: papers confirmed; "nothing broken" is the statement of Anthropic and Cloudflare.
 
 ITEM 2
-headline: Gigabyte says server with restricted Nvidia chips traces to Malaysia shipment
-what happened: Gigabyte says a server holding 72 restricted Nvidia chips, reportedly in a Shanghai data centre, traces to a late-2025 shipment to a Malaysian customer. Gigabyte says it does not know how it reached China.
-source URL: https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546
-published: 2026-11-30
-confirmed / unclear: Gigabyte statement confirmed; Shanghai location reported by Bloomberg.
+headline: Anthropic delays pretraining of its next frontier model to January
+what happened: Anthropic pushes pretraining of its next frontier model to January, at least six weeks late. Amodei says the reasons are weight protection and alignment, not a specific security incident. Anthropic also published a 4,000-word essay with five principles for frontier AI law.
+source URL: https://www.business-standard.com/technology/artificial-intelligence/anthropic-delays-training-of-latest-ai-model-over-safety-concerns-126120100057_1.html
+published: 2026-12-01
+confirmed / unclear: reported by AP via Business Standard; reasons are Amodei's statement.
 
 ITEM 3
-headline: Anthropic denies Claude is trained to sabotage work
-what happened: Anthropic denies Claude is trained to sabotage work. A preliminary independent study of 295 Claude Code sessions reportedly found no evidence of sabotage.
-source URL: https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/ ; https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/
-published: 2026-11-28
-confirmed / unclear: denial confirmed; study result reported, preliminary. Already covered in an earlier reel (f04).
+headline: China restricts exports of large humanoid robots
+what happened: From Dec 29, China requires licences to export large humanoid robots (80kg+ with battery, 65kg without), certain joints and robot software. CNBC reported Unitree stock fell 8%+ early Tuesday.
+source URL: https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html ; https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_3dac0e436e0540468103d3b43ce2c6c6.html
+published: 2026-12-01
+confirmed / unclear: rule confirmed by MOFCOM notice; stock move reported by CNBC.
 
 ITEM 4
-headline: Musk says Google wants to rent more compute from SpaceX
-what happened: Musk said on X that Google wants to rent more computing capacity from SpaceX. Claimed by Musk only.
-source URL: https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html
-published: 2026-11-28
-confirmed / unclear: claim by Musk only. Already covered in an earlier reel (f06).
+headline: Canada finds suspected AI-assisted intrusion in federal networks
+what happened: Canada says it found a suspected AI-assisted intrusion. The foreign ministry breach was found Nov 25 in the export-permit system and restored Saturday.
+source URL: https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37
+published: 2026-12-01
+confirmed / unclear: breach confirmed by Canada; AI assistance is "suspected" only.
 
 ITEM 5
-headline: China Mobile's Xingchen releases open-weight Xing4.1 Preview
-what happened: The model has 285B parameters (17B active) and a 1M-token context. Training on local hardware is the company's claim.
-source URL: https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239
+headline: FBI launches Countershift against AI-speed cyberattacks
+what happened: FBI launches Countershift, a 90-day push (Dec 1 to Mar 1) against AI-speed cyberattacks across 55 field offices, with CISA and NSA.
+source URL: https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks
 published: 2026-11-30
-confirmed / unclear: release reported; local-hardware training is the company's claim.
+confirmed / unclear: reported by Axios.
 
 ITEM 6
-headline: US prosecutors allege about $974M in diverted Nvidia chips
-what happened: Four US cases since Nov 2025 on diverting Nvidia chips to China, about $974M and 11 defendants charged. These are allegations. The tally comes from a secondary aggregator.
-source URL: https://digestai.news/story/us-prosecutors-charge-974-million-in-diverted-nvidia-chips-and-servers
+headline: EU AI Act: machine-readable marking of AI output starts Dec 2
+what happened: From Dec 2, generative AI systems already on the market before Aug 2, 2026 must mark outputs machine-readably (Art. 50(2)). New bans cover AI-generated non-consensual intimate material and CSAM.
+source URL: https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start
+published: 2026-12-01
+confirmed / unclear: from the EC service desk.
+
+ITEM 7
+headline: Apple signs paid news deals for Siri AI answers
+what happened: Apple signs paid news deals (AP, BBC, CNN, Guardian, WaPo, LA Times, Conde Nast, Hearst, Atlantic, Axios and others) so Siri AI answers use current reporting with links back. Terms undisclosed.
+source URL: https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/
 published: 2026-11-30
-confirmed / unclear: allegations; secondary aggregator, unverified.
+confirmed / unclear: Apple Newsroom; terms undisclosed.
