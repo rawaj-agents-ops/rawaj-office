@@ -37,3 +37,12 @@ QA flagged: none. Summary: ملخص النهاردة: اشتغلنا على سك
 الأخبار اللي اشتغلنا عليها النهارده:
 - أنثروبيك تؤجل تدريب نموذجها الجديد ليناير (المصدر: Business Standard / AP — تصريح أمودي)
 - قانون الاتحاد الأوروبي: العلامة المقروءة آل
+
+
+## TEAM GOALS (set by the founder via Main, 2026-12-01). Apply from the next batch.
+
+GOAL A, watch time: hook in the first 2 seconds (a question or a striking number, no intro). Videos 15-20 s. Trim every non-essential line. A visual change every 2-3 s. The last line loops back to the hook.
+
+GOAL B, engagement: end with a short opinion question to the viewer. No pushy "like" begging.
+
+GOAL C, credibility above all: every claim source-backed and attributed. Label suspected / reportedly where unconfirmed. Source in the description and the first comment. Credibility check per item before rendering: primary source or two independent outlets, date, who claims what. Drop or reword anything resting on one weak source.
