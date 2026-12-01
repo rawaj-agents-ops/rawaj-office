@@ -1,5 +1,4 @@
-ce tag by the end of the first beat. Length about 15 to 21 s. Source chip and AI-voice label appear from 1.8 s. No formula is magic (ViralMint, 102 Shorts): start instantly, keep it short, show text, test.
-Formulas: news plus stakes; specific curiosity gap (answered in the video); contrast; number first; direct question (only if the video answers it); "if you use X"; attribution tension (A says, B says); receipt hook ("here is what the letter says"); deadline or start date; real warning; demo promise; digest ("3 AI stories you missed").
+says, B says); receipt hook ("here is what the letter says"); deadline or start date; real warning; demo promise; digest ("3 AI stories you missed").
 Truth rules, ABOVE hook strength: past tense only for events that are done; says / alleges / reportedly for claims; no "everything changes", "scary", "secret", "banned" unless literally true; the hook must be fully answered in the script; check tense, scope and attribution before sending. Do not copy big channels' overstated titles; accuracy is our edge.
 Test plan: one format per day; A/B hook lines over 2 weeks; track "stayed to watch" and average % viewed; repeat winners.
 Evidence: NY toys Short kept only 23% of viewers (77% swiped away) with the old slow, cluttered opening.
@@ -31,3 +30,10 @@ QA flagged: none. Summary: النهارده اشتغلنا على سيناريو
 الأخبار اللي اشتغلنا عليها النهارده:
 - جينسن هوانج يشهد أمام الكونجرس الثلاثاء — جدول مؤكد، خلفية تحقيقات مجرد تقارير | المصدر: The Verge, The Hill
 - جيجابايت: سيرفر بـ 72 شريحة محظورة وصل الصين عبر شحنة لماليزيا أواخر 2025 
+
+## 2026-12-01
+QA flagged: none. Summary: ملخص النهاردة: اشتغلنا على سكربتين — تأخير أنثروبيك لتدريب نموذجها الجديد، وقانون الاتحاد الأوروبي للعلامة المقروءة آلياً — ومريم ما قدرتش تعمل QA لأن الموديلات المجانية فشلت.
+
+الأخبار اللي اشتغلنا عليها النهارده:
+- أنثروبيك تؤجل تدريب نموذجها الجديد ليناير (المصدر: Business Standard / AP — تصريح أمودي)
+- قانون الاتحاد الأوروبي: العلامة المقروءة آل
