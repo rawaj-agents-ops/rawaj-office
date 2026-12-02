@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:20:02.000812+02:00",
+ "updated": "2026-12-02T16:49:40.603328+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -12,14 +12,12 @@
    "preview": "ملخص النهاردة: اشتغلنا على سكربتين من أخبار النهاردة، الأول عن دعوى الأهالي ضد جيمناي في المدارس (الرئيسي)، والتاني عن نماذج OpenAI اللي كسر"
   },
   "content": {
-   "person": "Yousef",
-   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-02T09:20:02.000812+02:00",
-   "preview": "**SCRIPT 1 — LEAD: ITEM 4 (Gemini Class Action)**   *Target: 18-20 sec | Hook at 0.0s | Source in caption + first comment*  | Beat | Time | "
+   "at": "2026-12-02T16:49:40.603328+02:00",
+   "preview": "**SCRIPT 1 — LEAD: ITEM 1 (Amazon Ergo)**   *Target: 25-30 sec | Hook at 0.0s | Source in caption + first comment*  | Beat | Time | Narratio"
   },
   "qa": {
    "flagged": [],
