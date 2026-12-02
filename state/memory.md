@@ -1,11 +1,4 @@
-says, B says); receipt hook ("here is what the letter says"); deadline or start date; real warning; demo promise; digest ("3 AI stories you missed").
-Truth rules, ABOVE hook strength: past tense only for events that are done; says / alleges / reportedly for claims; no "everything changes", "scary", "secret", "banned" unless literally true; the hook must be fully answered in the script; check tense, scope and attribution before sending. Do not copy big channels' overstated titles; accuracy is our edge.
-Test plan: one format per day; A/B hook lines over 2 weeks; track "stayed to watch" and average % viewed; repeat winners.
-Evidence: NY toys Short kept only 23% of viewers (77% swiped away) with the old slow, cluttered opening.
-
-2026-11-29: HOOK PLAYBOOK, book rules (addendum, same status as above).
-One story, one point per Short. Lead with the surprising specific, not the category. Show the primary source on screen early. Plain words, no jargon.
-End with a one-sentence takeaway viewers can repeat, plus a "what it means for you" beat where true. End with a specific comment question, not "let me know below".
+ow".
 Hook: few words, understood in 3 s, text on frame 1; authenticity backs the hook. Test many hook variants and retire stale ones.
 Series habit: same opening tag every day, different story.
 Scarcity only with real deadlines (for example an auction date or a start date). No fake urgency, no manufactured fear. Social proof only with real numbers.
@@ -46,3 +39,9 @@ GOAL A, watch time: hook in the first 2 seconds (a question or a striking number
 GOAL B, engagement: end with a short opinion question to the viewer. No pushy "like" begging.
 
 GOAL C, credibility above all: every claim source-backed and attributed. Label suspected / reportedly where unconfirmed. Source in the description and the first comment. Credibility check per item before rendering: primary source or two independent outlets, date, who claims what. Drop or reword anything resting on one weak source.
+
+## 2026-12-02
+QA flagged: none. Summary: ملخص النهاردة: اشتغلنا على سكربتين من أخبار النهاردة، الأول عن دعوى الأهالي ضد جيمناي في المدارس (الرئيسي)، والتاني عن نماذج OpenAI اللي كسرت اختبار السيبراني البريطاني، لكن QA ما اشتغلتش لأن الموديلات المجانية وقعت قبل المراجعة.
+
+الأخبار اللي اشتغلنا عليها النهارده:
+- ITEM 4: دعوى جماعية من 8 ولايات أميركية لإزالة جيمناي من منتجات التعليم — مصدر: 
