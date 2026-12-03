@@ -1,34 +1,16 @@
 {
- "updated": "2026-12-02T16:49:40.603328+02:00",
+ "updated": "2026-12-03T09:28:05.145934+02:00",
+ "news": "missing",
  "agents": {
   "manager": {
    "person": "Omar",
    "title": "Editor-in-Chief",
    "name": "Manager",
-   "state": "done",
-   "task": "daily report",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-02T09:20:02.000812+02:00",
-   "preview": "ملخص النهاردة: اشتغلنا على سكربتين من أخبار النهاردة، الأول عن دعوى الأهالي ضد جيمناي في المدارس (الرئيسي)، والتاني عن نماذج OpenAI اللي كسر"
-  },
-  "content": {
-   "name": "Script",
-   "state": "done",
-   "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-02T16:49:40.603328+02:00",
-   "preview": "**SCRIPT 1 — LEAD: ITEM 1 (Amazon Ergo)**   *Target: 25-30 sec | Hook at 0.0s | Source in caption + first comment*  | Beat | Time | Narratio"
-  },
-  "qa": {
-   "flagged": [],
-   "person": "Mariam",
-   "title": "QA & Fact-Check Lead",
-   "name": "QA",
-   "state": "failed",
-   "task": "review",
+   "state": "skipped",
+   "task": "no news input today",
    "model": null,
-   "at": "2026-12-02T09:20:02.000812+02:00",
-   "preview": ""
+   "at": "2026-12-03T09:28:05.145934+02:00",
+   "preview": "no news input"
   }
  }
 }
