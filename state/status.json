@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:28:05.145934+02:00",
+ "updated": "2026-12-03T10:30:48.321871+02:00",
  "news": "missing",
  "agents": {
   "manager": {
@@ -9,7 +9,7 @@
    "state": "skipped",
    "task": "no news input today",
    "model": null,
-   "at": "2026-12-03T09:28:05.145934+02:00",
+   "at": "2026-12-03T10:30:48.321871+02:00",
    "preview": "no news input"
   }
  }
