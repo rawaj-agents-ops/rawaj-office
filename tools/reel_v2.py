@@ -372,7 +372,17 @@ def build(story):
     open(f"{od}/a.txt","w").write(_a)
     subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",f"{od}/a.txt","-af","loudnorm=I=-16:TP=-1.5:LRA=11","-ar","44100",f"{od}/a.wav"],check=True)
     sfx(od,starts,total)
-    subprocess.run(["ffmpeg","-y","-loglevel","error","-i",f"{od}/v.mp4","-i",f"{od}/a_mix.wav","-filter_complex",f"[1:a]apad=whole_dur={total:.2f}[a]","-map","0:v","-map","[a]","-c:v","copy","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",final],check=True)
+    # final mux: mix the narration (a.wav, loudnorm'd) with the sound-design bed (a_mix.wav).
+    # Muxing a_mix.wav alone drops the narration and leaves the video with sfx only.
+    mix=f"{od}/a_mix.wav"
+    if os.path.exists(mix):
+        ins=["-i",f"{od}/v.mp4","-i",f"{od}/a.wav","-i",mix]
+        fc=(f"[1:a]aresample=44100[n];[2:a]volume=0.85,aresample=44100[s];"
+            f"[n][s]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.97,apad=whole_dur={total:.2f}[a]")
+    else:
+        ins=["-i",f"{od}/v.mp4","-i",f"{od}/a.wav"]
+        fc=f"[1:a]apad=whole_dur={total:.2f}[a]"
+    subprocess.run(["ffmpeg","-y","-loglevel","error",*ins,"-filter_complex",fc,"-map","0:v","-map","[a]","-c:v","copy","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",final],check=True)
     return "done (%.1fs)"%probe(final)
 
 if __name__=="__main__":
