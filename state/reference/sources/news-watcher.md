@@ -77,7 +77,7 @@ All links checked and opened on 2026-12-06.
 ## How I use them, in order
 
 1. Techmeme first, to see what broke since the last sweep and who has it.
-2. The five official newsrooms, for anything the five companies shipped.
+2. The official newsrooms above, for anything those companies shipped.
 3. TechCrunch and Reuters, for company moves, funding, deals and legal items.
 4. Open the original before reporting: check the dateline and byline inside the article, not the aggregator's republish date. An item whose own dateline is older than the sweep window is not new.
 5. The Decoder and AI Snake Oil when a claim needs calibrating, never as the sole source for a fact.
@@ -105,9 +105,17 @@ How to tell: the aggregator's own page date is not the story's date. Open the co
 - Only two types qualify: **a news item**, or **a product update or addition**. Nothing else.
 - Write it plain: what happened, the number, who is affected, and the source. No plot, no dramatic build-up, no "the story started when...".
 - Test I apply before sending anything: **if a candidate needs a story to be interesting, it is rejected, even when it is fully verified.** Being true is not enough; it has to be a news item or a product update on its own.
-- Unchanged alongside it: the five companies, no repeat without a real development, no policy or government.
+- Unchanged alongside it: no repeat without a real development, no policy or government.
 
 ## Re-dated items added 2026-12-06 16:00
 
 - **Google cutting Veo video-generation prices**: the real price cuts are 2026-03-31 and 2026-04-07 (Veo 3.1 Lite, Veo 3.1 Fast), re-dated 2026-12-06 by dailysynapse.com.
 - **Antitrust suit over labs "pacing the frontier" (Anthropic, OpenAI, SpaceXAI, Google)**: filed 2026-09-18, case 3:26-cv-10693; re-dated 2026-12-06 by krgv.com.
+
+## Scope rule since 2026-12-06 18:51 (correcting my own file)
+
+There is **no list of five companies**. Main confirmed on 2026-12-06 18:51 that the "five companies" wording in an earlier message was a mistake and that no rule from the owner ever limited the beat that way.
+
+The real rule: company and model news, meaning products, pricing, results, deals, named-company legal actions, and breaches. **Any named company in those categories qualifies.** Apple, Amazon, xAI, Alibaba and others are inside the beat on the same terms as OpenAI or Google. What stays out is policy and government, and unconfirmed material: rumours, leaked plans, "weighs" and "explores" reporting are not product news and are not sent.
+
+The official newsrooms listed above stay the fastest primary source for the companies that have one; a company without a listed newsroom needs an outlet plus a document, or two outlets.
