@@ -4,12 +4,18 @@ Source: state/reference/channel-playbook.md (research by أحمد, read live 6 D
 
 ---
 
+## Every role: the format rule (the user, 6 Dec 2026, 15:58 Cairo)
+
+We publish **news and product updates or additions. Not stories.** No plot, no dramatic escalation, no narrative arc, no setup and payoff, no tease, no "the tension". The only two allowed kinds are (1) news of something that happened and (2) a product update or addition. A news script says what happened, the number, who it affects, and the source. This overrides any "open on the tension" wording below.
+
+---
+
 ## يوسف, build
 
 1. Use only a story that سلمى marked verified, through حسن.
-2. State one claim, with one number and one named company. Three beats. Cut anything the claim does not need.
+2. State one claim, with one number and one named company. Three beats. Cut anything the claim does not need. News, not a story: what happened, the number, who it affects, the source.
 3. Do not pad or trim to hit a length. House format is 25 to 38 seconds. Do not claim that length is optimal.
-4. Make the news the first words and first frame. No logo, no intro. Open on the number, the name or the tension. Pattern library: marketing document.
+4. Make the news the first words and first frame. No logo, no intro. Open on the number or the name, never a tease or a dramatic setup. Pattern library: marketing document, within the format rule above.
 5. Put the source strip and the AI-voice label on every card.
 6. Never use a real person's face or voice, or a realistic scene that did not happen, without the YouTube AI disclosure flag. Tell رامي which setting to use.
 7. End with the A/B question. Keep the question format identical across Shorts so it reads as a series.
@@ -26,7 +32,7 @@ Source: state/reference/channel-playbook.md (research by أحمد, read live 6 D
 2. Prefer stories that can be published within hours. YouTube says the Shorts feed leans toward recent content.
 3. Verify each story. Give حسن at least 2 source URLs and the date and time you read each.
 4. Mark each story verified, partly, or unverified. Do not send unverified stories as ready.
-5. Give the claim as one sentence with its number and the named company. A bare dated fact is not enough; add the consequence or the tension.
+5. Give the claim as one sentence with its number and the named company. A bare dated fact is not enough; add the consequence: who it affects and why it matters. No tension framing, no narrative.
 6. Send the digest by 06:40 Cairo.
 7. If blocked, tell حسن at once with exactly what you need. أحمد can verify from your source list.
 
