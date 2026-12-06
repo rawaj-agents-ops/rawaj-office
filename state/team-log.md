@@ -23,6 +23,7 @@ Every story picked and every Short made is judged against these. They are target
 - No repeated news: the same event does not get a second Short unless there is a real new development, and then the title leads with "New:". (2026-12-06)
 
 ## القواعد الحالية (dates are when recorded in this file, 2026-12-06)
+- المحتوى خبر أو تحديث/إضافة على منتج، ومش قصص: ممنوع البناء القصصي (حبكة، تصعيد درامي، سرد، تشويق). الخبر يتقال زي ما هو: إيه اللي حصل، الرقم، مين بيتأثر، المصدر. (المستخدم، 2026-12-06 الساعة 15:58)
 - Conversion plan is ON: SUBSCRIBE pill about 1.5 s at the payoff card, spoken promise "One AI story that matters, every day." on the outro card after the end question, question last. (2026-12-06)
 - Story scope is company and model news only: products, pricing, results, deals, named-company legal actions and breaches. No policy, speeches, warnings, regulation or agency remarks. (2026-12-06)
 - No fixed upload count. Publish when there is a story worth 30 seconds, freshest verified first. (2026-12-06)
@@ -34,3 +35,4 @@ Every story picked and every Short made is judged against these. They are target
 ## سجل
 - 2026-12-06: Team meeting called by the owner: asked whether the channel is a good starting point. Four of five said no, one said yes. All five agreed the deciding factor is the first 1.5 seconds, and that the channel's strongest asset is its sourcing and visual consistency rather than its content. The dissent: packaging is good enough to count as a start. Practical idea raised: give every Short a fixed title card so the Shorts grid reads as deliberate instead of showing whichever card happened to be on screen.
 - 2026-12-06: the team got Egyptian names and the office page carries them.
+- 2026-12-06 15:58: the owner set the format rule: the channel publishes news, updates and product additions, not stories; no plot, dramatic escalation or narrative. Recorded in the rules above and in channel-playbook.md section 0 and role-briefs.md.
