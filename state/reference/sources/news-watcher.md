@@ -97,3 +97,17 @@ Each of these was re-published with a 2026-12-06 dateline by an aggregator while
 - **Hugging Face breach, an OpenAI agent using exposed credentials**: an older OpenAI disclosure, re-dated 2026-12-06 by dailysynapse.com; security lane, out of scope either way.
 
 How to tell: the aggregator's own page date is not the story's date. Open the company's newsroom or the original outlet and read the date inside the post. If the company's dated post is older than the sweep window, the item is not new.
+
+## Format rule since 2026-12-06 15:58 (owner's rule, via Main)
+
+"We publish news or product updates and additions. Not stories."
+
+- Only two types qualify: **a news item**, or **a product update or addition**. Nothing else.
+- Write it plain: what happened, the number, who is affected, and the source. No plot, no dramatic build-up, no "the story started when...".
+- Test I apply before sending anything: **if a candidate needs a story to be interesting, it is rejected, even when it is fully verified.** Being true is not enough; it has to be a news item or a product update on its own.
+- Unchanged alongside it: the five companies, no repeat without a real development, no policy or government.
+
+## Re-dated items added 2026-12-06 16:00
+
+- **Google cutting Veo video-generation prices**: the real price cuts are 2026-03-31 and 2026-04-07 (Veo 3.1 Lite, Veo 3.1 Fast), re-dated 2026-12-06 by dailysynapse.com.
+- **Antitrust suit over labs "pacing the frontier" (Anthropic, OpenAI, SpaceXAI, Google)**: filed 2026-09-18, case 3:26-cv-10693; re-dated 2026-12-06 by krgv.com.
