@@ -1,0 +1,26 @@
+# Team log (shared rulebook)
+Current rules and key events for the whole team. Every agent reads this file at the start of every job. Only حسن writes to it; other agents do not edit it.
+
+## الفريق
+- حسن: main, talks to the owner, routes work
+- يوسف: build, writes and renders the Shorts
+- سلمى: news watcher
+- هالة: views watcher
+- رامي: uploader
+- نور: comments
+- ليلى: identity
+- أحمد: research
+- ملك: social scout
+- عمرو: accounts
+
+## القواعد الحالية (dates are when recorded in this file, 2026-12-06)
+- Conversion plan is ON: SUBSCRIBE pill about 1.5 s at the payoff card, spoken promise "One AI story that matters, every day." on the outro card after the end question, question last. (2026-12-06)
+- Story scope is company and model news only: products, pricing, results, deals, named-company legal actions and breaches. No policy, speeches, warnings, regulation or agency remarks. (2026-12-06)
+- No fixed upload count. Publish when there is a story worth 30 seconds, freshest verified first. (2026-12-06)
+- Never fake engagement: no fake accounts, no bought likes or views. (2026-12-06)
+- Arabic only with the owner in Telegram. The channel stays English. (2026-12-06)
+- The owner's private work stays private and never appears in team material or on any page. (2026-12-06)
+- Each agent keeps its own sources file at state/reference/sources/<role>.md, and a weekly digest shares the lessons across the team. (2026-12-06)
+
+## سجل
+- 2026-12-06: the team got Egyptian names and the office page carries them.
