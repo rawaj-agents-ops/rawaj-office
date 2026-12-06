@@ -10,6 +10,20 @@ Labels used below: **[YT]** = YouTube's own documentation or staff, with URL. **
 
 ---
 
+## 0. The format rule (the user, 6 Dec 2026, 15:58 Cairo)
+
+The channel publishes **news and product updates or additions. Not stories.** This rule overrides any structure advice below and in the marketing document.
+
+- **Banned: story building.** No plot, no dramatic escalation, no narrative arc, no setup and payoff, no suspense or tease, no character framing, no "the tension". Do not turn a fact into a story.
+- **Exactly two allowed kinds:**
+  1. **News** of something that happened: a deal, a price, a result, a named-company legal action, a breach, a release.
+  2. **A product update or addition**: a product, model or feature that was added or changed.
+- **A news script says what happened, the number, who it affects, and the source.** Nothing else is required, and nothing may be added to make it feel like a story.
+- The closing question stays as it is (the user's design). It is a question, not a narrative hook.
+- One-line brief for every role: we publish news, updates and product additions, not stories.
+
+---
+
 ## 1. How the Shorts feed works (YouTube's own words)
 
 **Ranking and recommendation [YT]**
@@ -136,9 +150,9 @@ What I could not read per channel: on-screen text, whether voice or card asks to
 ## 6. Checklist (imperative; only [YT] or [OBS] backed, or the user's own rule)
 
 1. **Story selection:** Pick only company or model news (product, price, result, deal, named-company legal action or breach); skip policy, speeches, warnings, regulation. Pick stories you can publish within hours, the feed leans toward recency. Never publish a story whose verification status from سلمى is not "verified".
-2. **Script:** State one claim with one number and one named company; three beats; cut anything that does not serve that claim. Never pad to hit a length; YouTube says no ideal length.
+2. **Script:** News, not a story (section 0): what happened, the number, who it affects, the source. One claim with one number and one named company; three beats; cut anything that does not serve that claim. No plot, no dramatic escalation, no narrative arc. Never pad to hit a length; YouTube says no ideal length.
 3. **Cards:** Put the source strip and the AI-voice label on every card (the user's rules). Never use a real person's face or voice, or a realistic scene that did not happen, without the YouTube AI disclosure (https://support.google.com/youtube/answer/14328491).
-4. **Hook:** Make the news itself the first words and first frame, no logo, no intro; open on the number, the name or the tension. Judge hooks by "How many chose to view" in Studio, never by public view count. Pattern library: marketing document.
+4. **Hook:** Make the news itself the first words and first frame, no logo, no intro; open on the number or the name. Never a tease, a setup or a dramatic line (section 0). Judge hooks by "How many chose to view" in Studio, never by public view count. Pattern library: marketing document.
 5. **End question:** Close with the A/B question the user specified; keep it identical in format across Shorts so it reads as a series. Count comments per 1,000 engaged views to see if it works.
 6. **Subscribe ask:** Use the single ask wording from the marketing document; log Studio per-Short "Subscribers" for each batch. Never say or write that a subscribe ask works; no proof yet.
 7. **Title:** 100 characters max; lead with the claim or number, company name in it; at most 3 relevant hashtags, never more than are relevant.
