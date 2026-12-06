@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090E1C">
+<title>AI Pulse · غرفة الاجتماع</title>
+<meta name="description" content="غرفة اجتماع فريق AI Pulse: الأفكار والمناقشة، بتتحدث لوحدها.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#090E1C; --navy2:#0d1526; --card:#121C30; --card2:#0f1930;
+  --line:#22334f; --acc:#3884FF; --cy:#5AC8FF; --grn:#40D2A0; --amb:#FFB23A;
+  --wht:#EAF1FB; --mut:#96ACCD;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(120% 60% at 50% 0%, rgba(40,110,210,.22) 0%, rgba(40,110,210,0) 60%),
+    linear-gradient(180deg,#0b1120 0%, var(--navy) 40%, #070b16 100%);
+  background-attachment:fixed;
+  color:var(--wht);
+  font-family:"Cairo","Segoe UI",Tahoma,-apple-system,system-ui,sans-serif;
+  font-size:16px; line-height:1.75;
+  padding:0 0 48px;
+  min-height:100vh;
+}
+.wrap{max-width:600px;margin:0 auto;padding:0 16px}
+header{padding:22px 0 10px;text-align:center}
+.mark{display:inline-flex;align-items:flex-end;gap:3px;height:26px;margin-bottom:10px}
+.mark i{display:block;width:7px;border-radius:4px;background:var(--wht)}
+.mark i:nth-child(1){height:11px}.mark i:nth-child(2){height:18px}
+.mark i:nth-child(3){height:26px;background:var(--acc)}
+.mark i:nth-child(4){height:15px}.mark i:nth-child(5){height:8px}
+h1{font-size:22px;font-weight:800;margin:0 0 4px;letter-spacing:-.2px}
+.sub{color:var(--mut);font-size:13.5px;margin:0}
+.live{
+  display:inline-flex;align-items:center;gap:7px;margin-top:12px;
+  background:rgba(56,132,255,.12);border:1px solid rgba(56,132,255,.4);
+  color:#bcd6ff;font-size:12.5px;padding:5px 13px;border-radius:999px
+}
+.live .dot{width:8px;height:8px;border-radius:50%;background:var(--grn);box-shadow:0 0 0 0 rgba(64,210,160,.7);animation:p 2s infinite}
+.live.off .dot{background:var(--amb);animation:none}
+.live.off{border-color:rgba(255,178,58,.45);background:rgba(255,178,58,.1);color:#ffd79a}
+@keyframes p{0%{box-shadow:0 0 0 0 rgba(64,210,160,.6)}70%{box-shadow:0 0 0 9px rgba(64,210,160,0)}100%{box-shadow:0 0 0 0 rgba(64,210,160,0)}}
+.note{
+  margin:16px 0 4px;background:rgba(255,255,255,.035);border:1px solid var(--line);
+  border-radius:14px;padding:12px 14px;color:var(--mut);font-size:13px
+}
+section{margin-top:26px}
+.rhead{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.rnum{
+  flex:0 0 auto;min-width:34px;height:34px;padding:0 9px;border-radius:11px;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(56,132,255,.16);border:1px solid rgba(56,132,255,.45);
+  color:#cfe0ff;font-weight:800;font-size:14px
+}
+.rtitle{font-size:17px;font-weight:800;margin:0}
+.rcount{color:var(--mut);font-size:12px;font-weight:400;margin-inline-start:6px}
+.card{
+  background:linear-gradient(180deg,var(--card) 0%,var(--card2) 100%);
+  border:1px solid var(--line);border-radius:18px;padding:16px 16px 14px;
+  margin-bottom:14px;box-shadow:0 8px 24px rgba(0,0,0,.28)
+}
+.who{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:10px}
+.avatar{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:rgba(56,132,255,.18);border:1px solid rgba(56,132,255,.45);
+  color:#d5e4ff;font-weight:800;font-size:15px;
+  display:flex;align-items:center;justify-content:center
+}
+.name{font-weight:800;font-size:15.5px}
+.role{
+  font-size:11.5px;color:var(--mut);border:1px solid var(--line);
+  border-radius:999px;padding:2px 9px;background:rgba(255,255,255,.03)
+}
+.line{margin-top:9px}
+.line:first-of-type{margin-top:0}
+.k{
+  display:block;font-size:11px;font-weight:800;letter-spacing:.06em;
+  color:var(--acc);text-transform:uppercase;margin-bottom:1px
+}
+.v{font-size:15px;color:#dce7f8}
+.talk{
+  border-inline-start:3px solid rgba(56,132,255,.55);
+  padding:2px 0 2px 0;padding-inline-start:13px;margin-bottom:18px
+}
+.talk .name{font-size:14.5px}
+.talk .v{font-size:14.5px;color:#cfdcf0;margin-top:3px}
+.decision{
+  margin-top:6px;background:linear-gradient(180deg,rgba(56,132,255,.14),rgba(56,132,255,.05));
+  border:1px solid rgba(56,132,255,.55);border-radius:18px;padding:16px;
+  box-shadow:0 0 0 1px rgba(56,132,255,.12),0 10px 30px rgba(20,60,140,.35)
+}
+.decision .k{color:#8fb8ff}
+.empty{color:var(--mut);font-size:14px;text-align:center;padding:26px 10px;border:1px dashed var(--line);border-radius:16px;margin-bottom:14px}
+footer{margin-top:34px;text-align:center;color:#6d82a4;font-size:11.5px;line-height:2}
+footer b{color:#93a8c8;font-weight:600}
+body.flash .card,body.flash .talk{animation:fl 1.4s ease}
+@keyframes fl{0%{background-color:rgba(56,132,255,.20)}100%{background-color:transparent}}
+@media (min-width:620px){ body{font-size:17px} h1{font-size:25px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <h1>غرفة اجتماع AI Pulse</h1>
+    <p class="sub">الأفكار والمناقشة، لحظة بلحظة</p>
+    <div class="live" id="live"><span class="dot"></span><span id="livetxt">بيتحدث لوحده</span></div>
+  </header>
+
+  <div class="note" id="note">الصفحة بتسحب آخر نسخة لوحدها من غير reload. لو الشاشة سايبة مفتوحة، المحتوى الجديد بيظهر فيها أول ما ينزل.</div>
+
+  <div id="root"></div>
+
+  <footer>
+    <div>آخر تحديث: <b id="upd">—</b></div>
+    <div>AI Pulse · AI &amp; BUSINESS</div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var SRC = "state/meeting.json";
+  var root = document.getElementById("root");
+  var liveEl = document.getElementById("live");
+  var liveTxt = document.getElementById("livetxt");
+  var updEl = document.getElementById("upd");
+  var noteEl = document.getElementById("note");
+  var lastHash = null, first = true;
+
+  function esc(s){
+    return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;")
+      .replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+  function hash(o){ try{ return JSON.stringify(o).length + ":" + JSON.stringify(o); }catch(e){ return ""; } }
+
+  function card(it){
+    var nm = it.who || it.name || "";
+    var initial = nm ? nm.trim().charAt(0) : "•";
+    var h = '<article class="card"><div class="who">';
+    h += '<div class="avatar">'+esc(initial)+'</div>';
+    h += '<div class="name" dir="auto">'+esc(nm)+'</div>';
+    if(it.role) h += '<div class="role" dir="auto">'+esc(it.role)+'</div>';
+    h += '</div>';
+    if(it.lines && it.lines.length){
+      for(var i=0;i<it.lines.length;i++){
+        var l = it.lines[i];
+        h += '<div class="line"><span class="k" dir="auto">'+esc(l.k||"")+'</span>'
+           + '<div class="v" dir="auto">'+esc(l.v||"")+'</div></div>';
+      }
+    }
+    if(it.text){
+      var paras = String(it.text).split(/\n{2,}/);
+      for(var j=0;j<paras.length;j++){
+        h += '<div class="line"><div class="v" dir="auto">'+esc(paras[j]).replace(/\n/g,"<br>")+'</div></div>';
+      }
+    }
+    return h + '</article>';
+  }
+
+  function talk(it){
+    var nm = it.who || it.name || "";
+    var h = '<article class="talk"><div class="name" dir="auto">'+esc(nm);
+    if(it.role) h += ' <span class="role" dir="auto">'+esc(it.role)+'</span>';
+    h += '</div>';
+    if(it.text) h += '<div class="v" dir="auto">'+esc(it.text).replace(/\n/g,"<br>")+'</div>';
+    if(it.lines && it.lines.length){
+      for(var i=0;i<it.lines.length;i++){
+        h += '<div class="line"><span class="k" dir="auto">'+esc(it.lines[i].k||"")+'</span>'
+           + '<div class="v" dir="auto">'+esc(it.lines[i].v||"")+'</div></div>';
+      }
+    }
+    return h + '</article>';
+  }
+
+  function section(round, kind){
+    if(!round) return "";
+    var items = round.items || [];
+    var h = '<section><div class="rhead">';
+    if(round.badge) h += '<div class="rnum">'+esc(round.badge)+'</div>';
+    h += '<h2 class="rtitle" dir="auto">'+esc(round.title||"")+'</h2>';
+    if(items.length) h += '<span class="rcount">'+items.length+'</span>';
+    h += '</div>';
+    if(!items.length){
+      h += '<div class="empty" dir="auto">'+esc(round.empty||"في انتظار المحتوى…")+'</div>';
+    } else {
+      for(var i=0;i<items.length;i++) h += (kind==="talk"?talk(items[i]):card(items[i]));
+    }
+    if(round.decision && (round.decision.title || round.decision.text)){
+      h += '<div class="decision"><span class="k">'+esc(round.decision.title||"القرار")+'</span>'
+         + '<div class="v" dir="auto">'+esc(round.decision.text||"").replace(/\n/g,"<br>")+'</div></div>';
+    }
+    return h + '</section>';
+  }
+
+  function render(d){
+    var h = "";
+    if(d.banner) h += '<div class="note" dir="auto" style="border-color:rgba(56,132,255,.45);background:rgba(56,132,255,.10);color:#cfe0ff">'+esc(d.banner)+'</div>';
+    h += section(d.round1, "card");
+    h += section(d.round2, "talk");
+    root.innerHTML = h;
+    updEl.textContent = d.updated ? d.updated : new Date().toLocaleTimeString("ar-EG",{hour:"2-digit",minute:"2-digit"});
+    if(d.note) noteEl.textContent = d.note;
+  }
+
+  function setLive(ok){
+    liveEl.classList.toggle("off", !ok);
+    liveTxt.textContent = ok ? "بيتحدث لوحده" : "الاتصال اتقطع، بجرب تاني";
+  }
+
+  function tick(){
+    fetch(SRC + "?t=" + Date.now(), {cache:"no-store"})
+      .then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); })
+      .then(function(d){
+        var h = hash(d);
+        if(h !== lastHash){
+          render(d);
+          if(!first){ document.body.classList.add("flash"); setTimeout(function(){document.body.classList.remove("flash");},1500); }
+          lastHash = h; first = false;
+        }
+        setLive(true);
+      })
+      .catch(function(){ setLive(false); });
+  }
+
+  tick();
+  setInterval(function(){ if(!document.hidden) tick(); }, 8000);
+  document.addEventListener("visibilitychange", function(){ if(!document.hidden) tick(); });
+})();
+</script>
+</body>
+</html>
