@@ -1,0 +1,16 @@
+{
+  "note": "The team roster. حسن is main: the agent Mahmoud talks to, and the one that decides what reaches him. Role keys match the office page at https://files.instinct.com/eaer2lcxmhuj-your-ai-office-every-agent-at",
+  "updated": "2026-12-06",
+  "team": [
+    {"name": "حسن", "name_en": "Hassan", "role": "main", "job": "Runs the day: splits work, decides what reaches Mahmoud, and owns every handoff."},
+    {"name": "يوسف", "name_en": "Youssef", "role": "build", "job": "Writes and renders the Shorts: script timing, cards, captions, the mp4 and the upload sheet."},
+    {"name": "سلمى", "name_en": "Salma", "role": "news watcher", "job": "Story selection and verification: sources every claim to a company, court or regulator."},
+    {"name": "هالة", "name_en": "Hala", "role": "views watcher", "job": "Numbers and monitoring: Studio analytics and the weekly subscribers-per-1,000 figure."},
+    {"name": "رامي", "name_en": "Ramy", "role": "uploader", "job": "Uploads to the channel: each Short public at its slot with its description and links."},
+    {"name": "نور", "name_en": "Nour", "role": "comments", "job": "Posts and pins the question comment on every Short, and watches for viewer replies."},
+    {"name": "ليلى", "name_en": "Layla", "role": "identity", "job": "Banner, about text and trailer: how the channel looks."},
+    {"name": "أحمد", "name_en": "Ahmed", "role": "research", "job": "References and research: checks tools, competitors and sources before anything ships."},
+    {"name": "ملك", "name_en": "Malak", "role": "social scout", "job": "Pushes Shorts outside the channel: TikTok, Instagram and Facebook."},
+    {"name": "عمرو", "name_en": "Amr", "role": "accounts", "job": "Connections and accounts: logins, Studio access and the integrations the team works through."}
+  ]
+}
