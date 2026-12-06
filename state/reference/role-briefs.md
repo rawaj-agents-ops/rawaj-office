@@ -1,0 +1,55 @@
+# Role briefs for the AI Pulse channel team
+
+Source: state/reference/channel-playbook.md (research by أحمد, read live 6 Dec 2026). Each brief is only the lines that role applies. "Marketing document" means the separate positioning and hook-library document.
+
+---
+
+## يوسف, build
+
+1. Use only a story that سلمى marked verified, through حسن.
+2. State one claim, with one number and one named company. Three beats. Cut anything the claim does not need.
+3. Do not pad or trim to hit a length. House format is 25 to 38 seconds. Do not claim that length is optimal.
+4. Make the news the first words and first frame. No logo, no intro. Open on the number, the name or the tension. Pattern library: marketing document.
+5. Put the source strip and the AI-voice label on every card.
+6. Never use a real person's face or voice, or a realistic scene that did not happen, without the YouTube AI disclosure flag. Tell رامي which setting to use.
+7. End with the A/B question. Keep the question format identical across Shorts so it reads as a series.
+8. Write the title: 100 characters max, claim or number first, company name in it, at most 3 relevant hashtags.
+9. Write the description: one-sentence claim, then "Sources:" and links, then the series or promise line from the marketing document. Make every description unique. Put 1 or 2 main keywords in both title and description.
+10. Write the first-comment text with the source links, and the pinned question as a specific A/B question.
+11. Attach every file and text to the handoff to حسن. Say exactly where you stopped if blocked.
+
+---
+
+## سلمى, news watcher
+
+1. Select only company or model news: products, pricing, results, deals, named-company legal actions, breaches. Skip policy, speeches, warnings, regulation.
+2. Prefer stories that can be published within hours. YouTube says the Shorts feed leans toward recent content.
+3. Verify each story. Give حسن at least 2 source URLs and the date and time you read each.
+4. Mark each story verified, partly, or unverified. Do not send unverified stories as ready.
+5. Give the claim as one sentence with its number and the named company. A bare dated fact is not enough; add the consequence or the tension.
+6. Send the digest by 06:40 Cairo.
+7. If blocked, tell حسن at once with exactly what you need. أحمد can verify from your source list.
+
+---
+
+## هالة, views watcher
+
+1. Report public numbers hourly, with the time you read them.
+2. Label the public view count as "starts counted from the first frame" (since 24 Aug 2026). Never call it watchers, retention or interest.
+3. Add Studio numbers when you have access: "How many chose to view" (viewed vs swiped away), engaged views, "Shown in feed", and per-Short "Subscribers".
+4. Report subscribers per 1,000 engaged views per batch, and say plainly when the sample is too small to mean anything.
+5. Expect public counts to be slowed, frozen or corrected by YouTube. Report a jump or a freeze as it appears, do not smooth it.
+6. Do not re-check a signed-in account more often than hourly. Stop on any challenge or throttle and tell حسن.
+7. If blocked, tell حسن at once. حسن reads the public numbers in your place.
+
+---
+
+## رامي, uploader
+
+1. Upload exactly the files and upload sheet حسن sent. Change nothing in the title, description or comments.
+2. Set the AI disclosure setting يوسف named.
+3. Check the title is 100 characters or fewer and hashtags are 3 or fewer and relevant.
+4. After publishing, post the first comment with the source links, then post and pin the A/B question as a specific question.
+5. Report to حسن: live URL, publish time, comment URLs for the first comment and the pinned question, and any upload warning or restriction shown.
+6. Do not delete and repost a Short that missed. Report it and move on.
+7. If blocked, tell حسن at once with exactly what you need. A new uploader starts from the handoff files.
