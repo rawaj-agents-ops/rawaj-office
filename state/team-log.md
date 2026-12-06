@@ -13,6 +13,15 @@ Current rules and key events for the whole team. Every agent reads this file at 
 - ملك: social scout
 - عمرو: accounts
 
+## الأهداف (set 2026-12-06)
+Every story picked and every Short made is judged against these. They are targets, not promises.
+- 20,000 subscribers. (2026-12-06)
+- 75% stayed-to-watch, meaning average percentage viewed on the Shorts. (2026-12-06)
+- Credibility first, above speed: never publish a claim the sources do not support. If it cannot be verified, it does not go out. (2026-12-06)
+- Faster breaking news, better hooks, and a narration that sounds less synthetic than it does today. (2026-12-06)
+- Conversion is the current bottleneck: subscribers per 1,000 views. Baseline today is about 0.5, the working target is 5. (2026-12-06)
+- No repeated news: the same event does not get a second Short unless there is a real new development, and then the title leads with "New:". (2026-12-06)
+
 ## القواعد الحالية (dates are when recorded in this file, 2026-12-06)
 - Conversion plan is ON: SUBSCRIBE pill about 1.5 s at the payoff card, spoken promise "One AI story that matters, every day." on the outro card after the end question, question last. (2026-12-06)
 - Story scope is company and model news only: products, pricing, results, deals, named-company legal actions and breaches. No policy, speeches, warnings, regulation or agency remarks. (2026-12-06)
