@@ -1,36 +1,16 @@
 {
- "updated": "2026-12-06T09:13:47.689255+02:00",
+ "updated": "2026-12-06T15:31:31.930540+02:00",
+ "news": "missing",
  "agents": {
   "manager": {
    "person": "Omar",
    "title": "Editor-in-Chief",
    "name": "Manager",
-   "state": "done",
-   "task": "daily report",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-06T09:13:47.689255+02:00",
-   "preview": "ملخص اليوم: خلصنا سكربتين للفيديوهات (الحكم بنشر محادثات تشات جي بي تي، واختراق دوورداش بأدوات AI)، ومريم ما قدرتش تعمل QA لأن الموديلات الم"
-  },
-  "content": {
-   "person": "Yousef",
-   "title": "Short-Video Script Writer",
-   "name": "Script",
-   "state": "done",
-   "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-06T09:13:47.689255+02:00",
-   "preview": "**سكربت ١ — القصة الرئيسية (ITEM 1): حكم نشر محادثات تشات جي بي تي مع مطلق نار تومبلر ريدج**   **المدة المستهدفة:** ٢٢ ثانية | **منصة:** ريل"
-  },
-  "qa": {
-   "flagged": [],
-   "person": "Mariam",
-   "title": "QA & Fact-Check Lead",
-   "name": "QA",
-   "state": "failed",
-   "task": "review",
+   "state": "skipped",
+   "task": "no news input today",
    "model": null,
-   "at": "2026-12-06T09:13:47.689255+02:00",
-   "preview": ""
+   "at": "2026-12-06T15:31:31.930540+02:00",
+   "preview": "no news input"
   }
  }
 }
