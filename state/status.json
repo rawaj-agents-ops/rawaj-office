@@ -1,24 +1,36 @@
 {
- "updated": "2026-12-05T15:39:17.361413+02:00",
- "news": "missing",
+ "updated": "2026-12-06T09:13:47.689255+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
    "title": "Editor-in-Chief",
    "name": "Manager",
-   "state": "skipped",
-   "task": "no news input today",
-   "model": null,
-   "at": "2026-12-05T09:13:55.847632+02:00",
-   "preview": "no news input"
+   "state": "done",
+   "task": "daily report",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "at": "2026-12-06T09:13:47.689255+02:00",
+   "preview": "ملخص اليوم: خلصنا سكربتين للفيديوهات (الحكم بنشر محادثات تشات جي بي تي، واختراق دوورداش بأدوات AI)، ومريم ما قدرتش تعمل QA لأن الموديلات الم"
   },
   "content": {
+   "person": "Yousef",
+   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-05T15:39:17.361413+02:00",
-   "preview": "# Midday Scripts — 2026-12-05  ---  ## Script 1 — Nvidia يفوت deadline الـ SEC (ITEM 2) **Target:** 35 sec | **Hook:** 0-2 sec  | Beat | Nar"
+   "at": "2026-12-06T09:13:47.689255+02:00",
+   "preview": "**سكربت ١ — القصة الرئيسية (ITEM 1): حكم نشر محادثات تشات جي بي تي مع مطلق نار تومبلر ريدج**   **المدة المستهدفة:** ٢٢ ثانية | **منصة:** ريل"
+  },
+  "qa": {
+   "flagged": [],
+   "person": "Mariam",
+   "title": "QA & Fact-Check Lead",
+   "name": "QA",
+   "state": "failed",
+   "task": "review",
+   "model": null,
+   "at": "2026-12-06T09:13:47.689255+02:00",
+   "preview": ""
   }
  }
 }

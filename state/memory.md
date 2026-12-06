@@ -1,8 +1,4 @@
-ow".
-Hook: few words, understood in 3 s, text on frame 1; authenticity backs the hook. Test many hook variants and retire stale ones.
-Series habit: same opening tag every day, different story.
-Scarcity only with real deadlines (for example an auction date or a start date). No fake urgency, no manufactured fear. Social proof only with real numbers.
-Curiosity gap: give a real fact, withhold one specific piece, close the gap inside the Short.
+ne specific piece, close the gap inside the Short.
 Structure: 0 to 2 s concrete fact and who, with text; 2 to 5 s source tag; 5 to 12 s one point; 12 to 15 s takeaway or deadline plus comment question; the last line can echo the first.
 Limit: these are principles, not proven on AI-news Shorts. The A/B test plan stays; accuracy rules (tense, scope, attribution) outrank hook strength.
 
@@ -45,3 +41,10 @@ QA flagged: none. Summary: ملخص النهاردة: اشتغلنا على سك
 
 الأخبار اللي اشتغلنا عليها النهارده:
 - ITEM 4: دعوى جماعية من 8 ولايات أميركية لإزالة جيمناي من منتجات التعليم — مصدر: 
+
+## 2026-12-06
+QA flagged: none. Summary: ملخص اليوم: خلصنا سكربتين للفيديوهات (الحكم بنشر محادثات تشات جي بي تي، واختراق دوورداش بأدوات AI)، ومريم ما قدرتش تعمل QA لأن الموديلات المجانية وقعت.
+
+الأخبار اللي اشتغلنا عليها النهارده:
+ITEM 1: حكم قاضٍ فيدرالي بنشر محادثات تشات جي بي تي مع مطلق نار تومبلر ريدج — المصدر: CBC / Globe & Mail / Global News
+ITEM 2: دوورداش تعلن اختراق بيانات مستخدم
