@@ -32,4 +32,5 @@ Every story picked and every Short made is judged against these. They are target
 - Each agent keeps its own sources file at state/reference/sources/<role>.md, and a weekly digest shares the lessons across the team. (2026-12-06)
 
 ## سجل
+- 2026-12-06: Team meeting called by the owner: asked whether the channel is a good starting point. Four of five said no, one said yes. All five agreed the deciding factor is the first 1.5 seconds, and that the channel's strongest asset is its sourcing and visual consistency rather than its content. The dissent: packaging is good enough to count as a start. Practical idea raised: give every Short a fixed title card so the Shorts grid reads as deliberate instead of showing whichever card happened to be on screen.
 - 2026-12-06: the team got Egyptian names and the office page carries them.
