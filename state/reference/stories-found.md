@@ -2,6 +2,13 @@
 
 Newest first. One entry per story: when I found it, what it is, where it is, and what happened to it. When rendering comes back, pick from the top.
 
+## 2026-12-08
+
+### 01:24 — Cohere releases Transcribe 2 and Transcribe 2 Nano, open-weight speech recognition
+- What: Cohere shipped Transcribe 2 (2B) and Transcribe 2 Nano (450M, runs on-device), open-weight under Apache 2.0 with weights on Hugging Face. The company says Transcribe 2 is the top open-weight model on the Hugging Face Open ASR Leaderboard at 4.39% WER on seven English datasets (1.87 points better than its March model, 3.45 points better than OpenAI Whisper large-v3); Nano is 5.22% and the company says it beats ElevenLabs Scribe v3 and Mistral Voxtral Mini Transcribe 3. 14 languages including Arabic: 19.96% and 22.29% WER on the Open Universal Arabic ASR Leaderboard, both above Cohere's own Arabic model from July. Adds word-level timestamps, automatic language detection, verbatim and clean transcript modes.
+- Sources (each opened and checked 01:24 EET, 08 Dec): https://cohere.com/blog/transcribe-2 (Cohere, 07 Dec 2026); https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/ (TechCrunch, Ivan Mehta, 6:00 AM PST 07 Dec); https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/ (The Decoder, 07 Dec 2026).
+- Status: VERIFIED (company post plus two outlets). SENT TO MAIN 01:24, 08 Dec, for rendering. Mid rank: a product release, not breaking, but concrete and the Arabic angle is real. No earlier Cohere speech story on the channel.
+
 ## 2026-12-07
 
 ### 19:19 — DoorDash breach is 273 million customers (DUPLICATE TOPIC, NEW DEVELOPMENT)
@@ -70,3 +77,4 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - Aggregator re-dates seen on the 07 Dec 13:41 sweep, all old and skipped: Opus 5.5 (akm.ru), GPT-6.1 Terra (featureddaily), Gemini 4 Neon (gadgets360), MiniMax M4 (nextfish), Kimi upgrade (beijingpost), YandexGPT 4 (akm.ru).
 - 14:42 sweep, skipped: Datology $100M Series B (Reuters, small round); Koc buying 75% of Güntner for €1.69bn (data-centre cooling, barely AI); NYT piece on retailers restricting AI toys (same topic as the posted eBay/Amazon shorts); NYT South-East Asia data-centre map (analysis).
 - 15:12-17:15 sweeps, skipped: Higgsfield $1.5bn round (Bloomberg, sources say, rumour, out); Verizon buying Fidium $6.5bn and Array spectrum $1.5bn (not AI); Nasdaq/NYSE overnight sessions (not AI); CD Projekt RED headcount and Witcher 4 date (not AI); NYT buying Letterboxd $330m (not AI); NSA cryptography restrictions (policy, out of scope).
+- 01:24 (08 Dec) sweep, skipped: Reflection pretraining report on Beam 2 (company blog, base-model technical report, single source and low viewer appeal); Nvidia board testimony transcripts on the Megaspeed export block (policy/export lane, out of scope).
