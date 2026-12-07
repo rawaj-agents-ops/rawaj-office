@@ -1,6 +1,6 @@
 # Publishing a Short to AI Pulse
 
-Studio: https://studio.youtube.com/ on browser config-b (signed in as mahmoudmatarbusiness@gmail.com, channel UCqbbsvJ1RF9InibxquBC7dg).
+Studio: https://studio.youtube.com/ on browser config-b (the official channel account, signed in on config-b; the channel is AI Pulse on YouTube).
 
 Known trap: /videos/upload now redirects to the Content page, and its default "Videos" tab is empty because the channel is all Shorts, so it shows "No content available". This is not a blank page and not a broken session. The "Upload videos" button on the dashboard is also covered by another element and does nothing.
 
