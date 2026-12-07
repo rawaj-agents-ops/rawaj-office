@@ -1,0 +1,10 @@
+# Published on AI Pulse
+
+Newest first. One line per Short, five fields separated by " | ":
+`YYYY-MM-DD HH:MM | video id | link | news in 6 words | strongest number`
+
+The rule is publish as soon as a Short is ready, not a daily batch. Every team member reads this file before their next turn, so nobody repeats a story or re-publishes one. meeting.html and meeting3d.html build their "نزل النهاردة" list from this file, so keep the five fields exact and put the real link third.
+
+2026-12-07 17:00 | 8ndlVe0ky50 | https://www.youtube.com/shorts/8ndlVe0ky50 | three open-source TTS voices you can run locally | 43,722 stars
+2026-12-07 16:43 | Fj3NzxXNKxc | https://www.youtube.com/shorts/Fj3NzxXNKxc | Moore Threads shipped 20,000 AI chips to one cluster | 20,000 chips
+2026-12-07 16:43 | _J0SQTHjxMo | https://www.youtube.com/shorts/_J0SQTHjxMo | OpenAI claims its AI disproved the 4D Poincare conjecture | six papers
