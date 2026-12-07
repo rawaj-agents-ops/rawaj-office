@@ -200,6 +200,7 @@ body.flash .card,body.flash .talk{animation:fl 1.4s ease}
 
   function render(d){
     var h = "";
+    if(d.perf) h += section(d.perf, "card");
     if(d.banner) h += '<div class="note" dir="auto" style="border-color:rgba(56,132,255,.45);background:rgba(56,132,255,.10);color:#cfe0ff">'+esc(d.banner)+'</div>';
     h += section(d.round1, "card");
     h += section(d.round2, "talk");
