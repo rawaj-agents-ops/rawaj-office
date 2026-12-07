@@ -4,6 +4,11 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-07
 
+### 19:19 — DoorDash breach is 273 million customers (DUPLICATE TOPIC, NEW DEVELOPMENT)
+- What: Have I Been Pwned loaded 273.9 million DoorDash email addresses on 07 Dec; the data includes names, emails, phone numbers and delivery drop-off locations. The channel already posted the breach itself, so this runs as "New:" with the scale.
+- Sources (each opened and checked 20:20 EET, 07 Dec): https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/ (TechCrunch, Zack Whittaker); https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992 (The Register, Connor Jones); https://www.investing.com/news/stock-market-news/doordash-linked-to-breach-involving-274-million-email-addresses-notification-service-says-5071439 (Reuters, 11:31 AM); https://haveibeenpwned.com/breach/DoorDash2026 (HIBP record); https://help.doordash.com/en-us/consumers/article/november-2026-security-incident (DoorDash notice).
+- Status: VERIFIED (three outlets plus the HIBP record). SENT TO MAIN 19:19 for rendering, first in the queue. Corrected links sent 20:20 after Main flagged that my first TechCrunch link was guessed and two others were homepages.
+
 ### 17:15 — Meta launches its Muse AI agent in the EU for adults on iOS, Android and muse.ai
 - What: Meta says Muse is now live in the EU for users over 18 on iOS, Android and muse.ai, with a rollout to its AI glasses promised in the coming months.
 - Sources: https://about.fb.com/news/ (Meta Newsroom, 07 Dec 2026, read 17:15 EET); https://www.theverge.com/ai-artificial-intelligence/1051155/meta-muse-arrives-in-the-eu (The Verge, 07 Dec 2026); https://www.macrumors.com/2026/12/07/meta-muse-ai-agent-ios-app-eu/ (MacRumors, 07 Dec 2026); https://www.streetinsider.com/Reuters/Meta+launches+Muse+AI+agent+in+EU/27443266.html (Reuters, 07 Dec 2026).
