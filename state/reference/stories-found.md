@@ -4,6 +4,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-07
 
+### 14:42 — Tesla and SpaceX call off their merger talks, Tesla falls 9%
+- What: both companies' special committees could not agree terms, including valuation, so the merger is off; it would have been the largest deal of all time. Tesla shares fell more than 9%.
+- Sources: https://www.techmeme.com/261207/p33#a261207p33 (Bloomberg, 07 Dec 2026); https://apnews.com/ (AP, 07 Dec 2026, read 14:43 EET); https://www.bbc.com/news (BBC, 07 Dec 2026, read 14:43 EET); https://www.theguardian.com/ (Guardian, 07 Dec 2026, read 14:43 EET).
+- Status: VERIFIED on five outlets, logged 14:42, not sent (not a model story, so it goes in the digest). Caveat: in scope as a deal between named companies, but it is Musk-orbit business news, not an AI product change; send only if the team wants that lane.
+
+### 14:42 — WPP raises its 2026 ad forecast and puts AI search ads at $22.9bn in 2027
+- What: WPP lifted 2026 global ad growth to 11% from 8.9% in June and expects AI search ads to grow from $9.8bn this year to $22.9bn in 2027.
+- Sources: https://www.techmeme.com/261207/p34#a261207p34 (WSJ, 07 Dec 2026, read 14:42 EET).
+- Status: PARTLY, single outlet (WSJ). Low rank: a forecast, not a product change.
+
 ### 13:41 — OpenAI opens its first physical store, a ChatGPT pop-up in Seoul
 - What: OpenAI will open a pop-up store in Seoul's Seongsu-dong from 17 to 20 December, its first, to let people try the Dots shopping agent in person.
 - Sources: https://www.koreatimes.co.kr/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong (Korea Times, 07 Dec 2026, read 13:41 EET); https://en.yna.co.kr/view/AEN20261207004300320 (Yonhap, 07 Dec 2026, read 13:41 EET); https://www.mk.co.kr/en/it/12227510 (MK, 07 Dec 2026, read 13:41 EET).
@@ -38,3 +48,4 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
 - Policy and security items are out of scope entirely, so they are not logged here.
 - Aggregator re-dates seen on the 07 Dec 13:41 sweep, all old and skipped: Opus 5.5 (akm.ru), GPT-6.1 Terra (featureddaily), Gemini 4 Neon (gadgets360), MiniMax M4 (nextfish), Kimi upgrade (beijingpost), YandexGPT 4 (akm.ru).
+- 14:42 sweep, skipped: Datology $100M Series B (Reuters, small round); Koc buying 75% of Güntner for €1.69bn (data-centre cooling, barely AI); NYT piece on retailers restricting AI toys (same topic as the posted eBay/Amazon shorts); NYT South-East Asia data-centre map (analysis).
