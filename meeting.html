@@ -204,18 +204,23 @@ body.flash .card,body.flash .talk{animation:fl 1.4s ease}
     return h + '</section>';
   }
 
-  function meetCount(m){
-    if(m.items) return m.items.length;
-    var n = 0, ss = m.sections || [];
-    for(var i=0;i<ss.length;i++) n += (ss[i].items||[]).length;
-    return n;
+  function meetStats(m){
+    var cards = 0, talks = 0;
+    if(m.items) cards += m.items.length;
+    var ss = m.sections || [];
+    for(var i=0;i<ss.length;i++){
+      var it = (ss[i].items||[]).length;
+      if((ss[i].kind||"card")==="talk") talks += it; else cards += it;
+    }
+    return {cards:cards, talks:talks};
   }
 
   function meetMeta(m){
-    var bits = [];
+    var st = meetStats(m), bits = [];
     if(m.topic) bits.push(m.topic);
     if(m.date) bits.push(m.date);
-    bits.push(meetCount(m) + " كارت");
+    bits.push(st.cards + " كارت");
+    if(st.talks) bits.push(st.talks + " نقاش");
     return bits.join(" · ");
   }
 
@@ -244,6 +249,7 @@ body.flash .card,body.flash .talk{animation:fl 1.4s ease}
       h += section(d.round1, "card");
       h += section(d.round2, "talk");
     }
+    if(!h) h = '<div class="empty" dir="auto">بيتحدث… استنى لحظة</div>';
     root.innerHTML = h;
     updEl.textContent = d.updated ? d.updated : new Date().toLocaleTimeString("ar-EG",{hour:"2-digit",minute:"2-digit"});
     if(d.note) noteEl.textContent = d.note;
