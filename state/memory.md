@@ -1,9 +1,4 @@
-ne specific piece, close the gap inside the Short.
-Structure: 0 to 2 s concrete fact and who, with text; 2 to 5 s source tag; 5 to 12 s one point; 12 to 15 s takeaway or deadline plus comment question; the last line can echo the first.
-Limit: these are principles, not proven on AI-news Shorts. The A/B test plan stays; accuracy rules (tense, scope, attribution) outrank hook strength.
-
-
-2026-11-29: PLAYBOOK SUMMARY FROM THE BOOKS (marketing, psychology, video editing, personal branding). Standing rules, approved by the founder. Caveat: these come from summaries, not tested on this channel; treat each rule as a hypothesis and A/B test for 2 weeks.
+11-29: PLAYBOOK SUMMARY FROM THE BOOKS (marketing, psychology, video editing, personal branding). Standing rules, approved by the founder. Caveat: these come from summaries, not tested on this channel; treat each rule as a hypothesis and A/B test for 2 weeks.
 1. Position: AI news with clear confirmed vs alleged labels.
 2. Frame 1: one noun plus one verb as text on screen, voice from 0.1 s.
 3. Source tag in the first beat.
@@ -48,3 +43,10 @@ QA flagged: none. Summary: ملخص اليوم: خلصنا سكربتين للف
 الأخبار اللي اشتغلنا عليها النهارده:
 ITEM 1: حكم قاضٍ فيدرالي بنشر محادثات تشات جي بي تي مع مطلق نار تومبلر ريدج — المصدر: CBC / Globe & Mail / Global News
 ITEM 2: دوورداش تعلن اختراق بيانات مستخدم
+
+## 2026-12-07
+QA flagged: none. Summary: ملخص اليوم: اشتغلنا على سكربتين جديدين (ادّعاء OpenAI ببوانكاريه 4D، ومور ثريدز بـ 20 ألف GPU) لكن QA ما تشغّلش لأن الموديلات المجانية فشلت قبل المراجعة.
+
+الأخبار اللي اشتغلنا عليها النهارده:
+- ITEM 1: OpenAI تدعي إن موديلها ردّ تخمين بوانكاريه الناعم في 4 أبعاد — مصدر: Nature (5 ديسمبر) و Techmeme.
+- ITEM 2: مور ثريدز الصينية تسلّم 20,000 شريحة MT
