@@ -30,6 +30,16 @@ Short narration voice = Orus, performed as natural speech. Uneven rhythm, real b
 
 ---
 
+## 0.2 Publish as soon as it is ready (the user, 2026-12-07 18:10 Cairo)
+
+News goes out first thing, and the whole team sees what went out. The rule is publish as soon as a Short is ready, not a daily batch.
+
+- state/published.md is the live feed: newest first, one line per Short, five fields separated by " | ".
+- Every team member reads state/published.md before their next turn, so nobody repeats a story or re-publishes one.
+- meeting.html and meeting3d.html show a "نزل النهاردة" section built from that file, so the team sees what is out without asking.
+
+---
+
 ## 1. How the Shorts feed works (YouTube's own words)
 
 **Ranking and recommendation [YT]**
