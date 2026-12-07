@@ -306,7 +306,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--navy);color:var(
         });
         var box=document.getElementById("pubstrip");
         if(!rows.length){ box.hidden=true; box.innerHTML=""; return; }
-        box.innerHTML='<span class="publabel">نزل النهاردة</span>';
+        box.innerHTML='<span class="publabel">آخر اللي نزل</span>';
         rows.forEach(function(p){
           var a=document.createElement("a");
           a.href=p[2]; a.target="_blank"; a.rel="noopener";
