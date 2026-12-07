@@ -41,12 +41,16 @@ BG=make_bg()
 
 import random
 _rg=random.Random(7); PARTS=[(_rg.uniform(0,1080),_rg.uniform(0,1000),_rg.uniform(10,30),_rg.uniform(0.3,1.0),_rg.uniform(0,6.28)) for _ in range(34)]
+def _mkglow():
+    g=Image.new("RGBA",(600,600),(0,0,0,0)); gd=ImageDraw.Draw(g)
+    gd.ellipse([0,0,600,600],fill=(60,130,255,34))
+    return g.filter(ImageFilter.GaussianBlur(70))
+GLOW=_mkglow()
 def streaks(img,t):
     ov=Image.new("RGBA",(W,H),(0,0,0,0)); d=ImageDraw.Draw(ov)
     # drifting glow orb
     ox=540+260*math.sin(t*0.5); oy=520+120*math.cos(t*0.37)
-    g=Image.new("RGBA",(W,H),(0,0,0,0)); gd=ImageDraw.Draw(g); gd.ellipse([ox-300,oy-300,ox+300,oy+300],fill=(60,130,255,34))
-    img.paste(g.filter(ImageFilter.GaussianBlur(70)),(0,0),g.filter(ImageFilter.GaussianBlur(70)))
+    img.paste(GLOW,(int(ox-300),int(oy-300)),GLOW)
     pts=[]
     for (x,y,sp,a,ph) in PARTS:
         px=(x+sp*t*2.2)%1080; py=130+((y+math.sin(t*0.8+ph)*30)%900)
@@ -87,7 +91,9 @@ def lower_third(img,t_local,story):
     d.rounded_rectangle([x+64,116,x+64+560,176],radius=16,fill=(11,19,34,235),outline=(38,62,98,255),width=2)
     d.rounded_rectangle([x+64,116,x+76,176],radius=6,fill=ACC+(255,))
     d.text((x+96,146),"SOURCE",font=font(FU,22),fill=MUT+(255,),anchor="lm")
-    d.text((x+190,146),story["source"],font=font(FBO,32),fill=WHT+(255,),anchor="lm")
+    ss=32
+    while ss>16 and d.textlength(story["source"],font=font(FBO,ss))>400: ss-=2
+    d.text((x+190,146),story["source"],font=font(FBO,ss),fill=WHT+(255,),anchor="lm")
     d.text((540,1010),"AI voice · AI-generated anchor",font=font(FU,26),fill=(150,172,205,255),anchor="mm")
     img.paste(ov,(0,0),ov)
 
@@ -222,7 +228,8 @@ def card(d,x,y,w,h,alpha=240,fill=CARD):
 def beat_graphics(d,beat,local,dur,t_glob):
     kind=beat.get("kind","card"); A=255
     lab=beat.get("label")
-    if lab: chip(d,540,420 if kind!="number" else 400,lab,LABEL.get(lab,AMB),alpha=A)
+    if lab and not (kind=="number" and beat.get("label_under")):
+        chip(d,540,420 if kind!="number" else 400,lab,LABEL.get(lab,AMB),alpha=A)
     if kind=="card":
         sl=eo(local/0.4); dx=int((1-sl)*(380 if beat.get("dir","r")=="r" else -380))
         card(d,90+dx,480,900,250)
@@ -243,9 +250,16 @@ def beat_graphics(d,beat,local,dur,t_glob):
         txt=beat.get("prefix","")+txt+beat.get("suffix","")
         sc=eob(local/0.35); fs=int(220*max(sc,0.3))
         while d.textlength(txt,font=font(FB,fs))>900 and fs>80: fs-=8
-        d.text((540,620),txt,font=font(FB,fs),fill=WHT+(255,),anchor="mm")
-        d.text((540,770),beat["unit"],font=font(FU,34),fill=ACC+(255,),anchor="mm")
-        d.rounded_rectangle([140,820,940,836],radius=8,fill=(32,48,74,255)); d.rounded_rectangle([140,820,140+int(800*e),836],radius=8,fill=GRN+(255,))
+        if lab and beat.get("label_under"):
+            d.text((540,556),txt,font=font(FB,fs),fill=WHT+(255,),anchor="mm")
+            chip(d,540,700,lab,LABEL.get(lab,AMB),alpha=A); uy=812; by=872
+        else:
+            d.text((540,620),txt,font=font(FB,fs),fill=WHT+(255,),anchor="mm")
+            uy=770; by=820
+        us=34
+        while us>20 and d.textlength(beat["unit"],font=font(FU,us))>820: us-=2
+        d.text((540,uy),beat["unit"],font=font(FU,us),fill=ACC+(255,),anchor="mm")
+        d.rounded_rectangle([140,by,940,by+16],radius=8,fill=(32,48,74,255)); d.rounded_rectangle([140,by,140+int(800*e),by+16],radius=8,fill=GRN+(255,))
     elif kind=="versus":
         sl=eo(local/0.45); lx=int(80-(1-sl)*420); rx=int(1000+(1-sl)*420)
         for (x0,x1,txt) in [(lx-70,lx+230,beat["a"]),(rx-230,rx+70,beat["b"])]:
