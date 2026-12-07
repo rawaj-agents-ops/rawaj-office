@@ -24,6 +24,12 @@ The channel publishes **news and product updates or additions. Not stories.** Th
 
 ---
 
+## 0.1 Voice rule (the user, 2026-12-07 Cairo)
+
+Short narration voice = Orus, performed as natural speech. Uneven rhythm, real breaths, sentences that are not all closed off at the end, and full clarity on numbers and company names. No newsreader delivery.
+
+---
+
 ## 1. How the Shorts feed works (YouTube's own words)
 
 **Ranking and recommendation [YT]**
