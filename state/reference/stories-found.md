@@ -4,6 +4,11 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-07
 
+### 13:41 — OpenAI opens its first physical store, a ChatGPT pop-up in Seoul
+- What: OpenAI will open a pop-up store in Seoul's Seongsu-dong from 17 to 20 December, its first, to let people try the Dots shopping agent in person.
+- Sources: https://www.koreatimes.co.kr/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong (Korea Times, 07 Dec 2026, read 13:41 EET); https://en.yna.co.kr/view/AEN20261207004300320 (Yonhap, 07 Dec 2026, read 13:41 EET); https://www.mk.co.kr/en/it/12227510 (MK, 07 Dec 2026, read 13:41 EET).
+- Status: VERIFIED on three Korean outlets, logged 13:41, not sent (not a big model story, so it goes in the next digest). Mid appeal: a first physical store is a clear subject, but no model or price change.
+
 ### 13:11 — Blue Origin raises $10bn+ at ~$140bn, OpenAI and Nvidia among investors
 - What: Blue Origin's first outside round, oversubscribed Series A, more than $10bn at about a $140bn valuation. Investors include Amazon, Coatue, Accel, OpenAI and Nvidia. Bezos's own $2bn is FT-sourced, so "reportedly".
 - Sources: https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a (06 Dec 2026); https://www.cnbc.com/2026/12/07/blue-origin-valuation-fundraising.html (07 Dec 2026 05:30 EST); https://www.techmeme.com/261207/p25#a261207p25 (FT, 07 Dec 2026).
@@ -32,3 +37,4 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
 - Policy and security items are out of scope entirely, so they are not logged here.
+- Aggregator re-dates seen on the 07 Dec 13:41 sweep, all old and skipped: Opus 5.5 (akm.ru), GPT-6.1 Terra (featureddaily), Gemini 4 Neon (gadgets360), MiniMax M4 (nextfish), Kimi upgrade (beijingpost), YandexGPT 4 (akm.ru).
