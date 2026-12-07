@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090E1C">
+<title>AI Pulse · غرفة الاجتماع 3D</title>
+<style>
+:root{--navy:#090E1C;--card:#121C30;--line:#22334f;--acc:#3884FF;--grn:#40D2A0;--wht:#EAF1FB;--mut:#96ACCD}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--navy);color:var(--wht);
+ font-family:"Cairo","Segoe UI",Tahoma,-apple-system,system-ui,sans-serif}
+#c{display:block;width:100vw;height:100vh;touch-action:none}
+#hud{position:fixed;top:0;left:0;right:0;padding:10px 12px 6px;z-index:5;
+ background:linear-gradient(180deg,rgba(9,14,28,.92),rgba(9,14,28,0));pointer-events:none}
+#hud .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;pointer-events:auto}
+.mark{display:inline-flex;align-items:flex-end;gap:2px;height:18px}
+.mark i{display:block;width:5px;border-radius:3px;background:var(--wht)}
+.mark i:nth-child(1){height:8px}.mark i:nth-child(2){height:12px}
+.mark i:nth-child(3){height:18px;background:var(--acc)}
+.mark i:nth-child(4){height:10px}.mark i:nth-child(5){height:6px}
+.brand{font-weight:800;font-size:15px;letter-spacing:-.2px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;-webkit-overflow-scrolling:touch}
+.chip{flex:0 0 auto;font-size:12px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);
+ background:rgba(255,255,255,.04);color:#cfe0ff;cursor:pointer;white-space:nowrap}
+.chip.on{background:rgba(56,132,255,.18);border-color:rgba(56,132,255,.6);color:#fff}
+.chip.alt{border-color:rgba(255,178,58,.5);color:#ffd79a}
+#hint{position:fixed;bottom:12px;left:0;right:0;text-align:center;font-size:11.5px;color:#7f93b3;z-index:4;pointer-events:none}
+#panel{position:fixed;left:0;right:0;bottom:0;max-height:72vh;overflow-y:auto;z-index:8;
+ background:linear-gradient(180deg,rgba(18,28,48,.98),rgba(9,14,28,.99));
+ border-top:1px solid rgba(56,132,255,.5);border-radius:20px 20px 0 0;padding:14px 16px 22px;
+ box-shadow:0 -14px 40px rgba(0,0,0,.5);transform:translateY(110%);transition:transform .28s ease}
+#panel.open{transform:translateY(0)}
+#panel .ph{display:flex;align-items:center;gap:9px;margin-bottom:12px}
+#panel .av{width:34px;height:34px;border-radius:11px;background:rgba(56,132,255,.2);
+ border:1px solid rgba(56,132,255,.5);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+#panel .nm{font-weight:800;font-size:16px}
+#panel .rl{font-size:11.5px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+#panel .x{margin-inline-start:auto;background:rgba(255,255,255,.06);border:1px solid var(--line);
+ color:var(--wht);border-radius:10px;padding:6px 12px;font-size:13px;cursor:pointer}
+#panel .k{display:block;font-size:10.5px;font-weight:800;letter-spacing:.05em;color:var(--acc);margin:10px 0 2px}
+#panel .v{font-size:14.5px;color:#dce7f8;line-height:1.75}
+#load{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:9;
+ background:var(--navy);color:var(--mut);font-size:14px}
+#load.hide{display:none}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+  <div class="row">
+    <span class="mark"><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="brand">غرفة اجتماع AI Pulse · 3D</span>
+  </div>
+  <div class="chips" id="chips"></div>
+</div>
+<div id="hint">اسحب تدوّر · اضغط على المكتب يفتح الكارت</div>
+<div id="panel"><div class="ph"><div class="av" id="pav">•</div><div class="nm" id="pnm"></div><div class="rl" id="prl"></div><button class="x" id="px">إغلاق</button></div><div id="pbody"></div></div>
+<div id="load">بيتحمل…</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.157.0/build/three.min.js" onerror="location.replace('meeting.html')"></script>
+<script>
+(function(){
+  var SRC="state/meeting.json";
+  var fallback=false;
+  function bail(why){ if(fallback) return; fallback=true; try{ location.replace("meeting.html"); }catch(e){} }
+  if(!window.THREE){ return bail("no three"); }
+  var mem = navigator.deviceMemory || 4, cores = navigator.hardwareConcurrency || 4;
+  if(mem < 2 || cores < 2){ return bail("low device"); }
+  var canvas=document.getElementById("c"), panel=document.getElementById("panel");
+  var renderer;
+  try{
+    renderer=new THREE.WebGLRenderer({canvas:canvas, antialias:false, powerPreference:"high-performance"});
+  }catch(e){ return bail("no webgl"); }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1, 1.8));
+  renderer.setSize(window.innerWidth, window.innerHeight, false);
+
+  var scene=new THREE.Scene();
+  scene.background=new THREE.Color(0x090e1c);
+  scene.fog=new THREE.Fog(0x090e1c, 18, 40);
+  var camera=new THREE.PerspectiveCamera(48, window.innerWidth/window.innerHeight, 0.1, 120);
+
+  scene.add(new THREE.AmbientLight(0x93b3e0, 0.85));
+  var d1=new THREE.DirectionalLight(0xffffff, 0.85); d1.position.set(6,12,8); scene.add(d1);
+  var p1=new THREE.PointLight(0x3884ff, 1.5, 40); p1.position.set(0,7,0); scene.add(p1);
+
+  var floor=new THREE.Mesh(new THREE.PlaneGeometry(30,30), new THREE.MeshStandardMaterial({color:0x101a2e, roughness:0.95}));
+  floor.rotation.x=-Math.PI/2; scene.add(floor);
+  var wallMat=new THREE.MeshStandardMaterial({color:0x0d1526, roughness:1});
+  var back=new THREE.Mesh(new THREE.BoxGeometry(30,9,0.4), wallMat); back.position.set(0,4.5,-11); scene.add(back);
+  var left=new THREE.Mesh(new THREE.BoxGeometry(0.4,9,22), wallMat); left.position.set(-15,4.5,0); scene.add(left);
+  var right=left.clone(); right.position.x=15; scene.add(right);
+  var ring=new THREE.Mesh(new THREE.RingGeometry(2.6,3.1,48), new THREE.MeshBasicMaterial({color:0x3884ff, transparent:true, opacity:0.25, side:THREE.DoubleSide}));
+  ring.rotation.x=-Math.PI/2; ring.position.y=0.02; scene.add(ring);
+
+  function plateTexture(name, sub){
+    var cv=document.createElement("canvas"); cv.width=512; cv.height=160;
+    var x=cv.getContext("2d");
+    x.fillStyle="#0f1930"; x.fillRect(0,0,512,160);
+    x.strokeStyle="#3884FF"; x.lineWidth=6; x.strokeRect(3,3,506,154);
+    x.direction="rtl"; x.textAlign="center"; x.textBaseline="middle";
+    x.fillStyle="#EAF1FB"; x.font="bold 62px Cairo, Tahoma, sans-serif";
+    x.fillText(name,256,sub?62:80,470);
+    if(sub){ x.fillStyle="#96ACCD"; x.font="30px Cairo, Tahoma, sans-serif"; x.fillText(sub,256,122,470); }
+    var t=new THREE.CanvasTexture(cv); t.anisotropy=2; return t;
+  }
+
+  var deskGroup=new THREE.Group(); scene.add(deskGroup);
+  var pickables=[], desks=[], data=null, current=null, meetings=[];
+
+  function clearDesks(){
+    while(deskGroup.children.length){
+      var g=deskGroup.children.pop();
+      g.traverse(function(o){ if(o.geometry) o.geometry.dispose(); if(o.material){ if(o.material.map) o.material.map.dispose(); o.material.dispose(); } });
+    }
+    pickables=[]; desks=[];
+  }
+
+  function peopleOf(m){
+    var out=[], idx={};
+    function add(it){
+      var nm=(it.who||it.name||"—").trim();
+      if(!idx[nm]){ idx[nm]={who:nm, role:it.role||"", items:[]}; out.push(idx[nm]); }
+      if(!idx[nm].role && it.role) idx[nm].role=it.role;
+      idx[nm].items.push(it);
+    }
+    if(m.items) m.items.forEach(add);
+    (m.sections||[]).forEach(function(s){
+      (s.items||[]).forEach(add);
+      if(s.decision && (s.decision.title||s.decision.text)){
+        add({who:"القرار النهائي", role:(s.title||""), lines:[{k:s.decision.title||"القرار", v:s.decision.text||""}]});
+      }
+    });
+    return out;
+  }
+
+  function buildRoom(m){
+    clearDesks();
+    var people=peopleOf(m);
+    var n=people.length;
+    for(var i=0;i<n;i++){
+      var ang=(-Math.PI/2) + (i/Math.max(n,1))*Math.PI*2;
+      var R=6.2;
+      var x=Math.cos(ang)*R, z=Math.sin(ang)*R*0.72;
+      var g=new THREE.Group(); g.position.set(x,0,z);
+      g.rotation.y=-ang+Math.PI/2;
+      var desk=new THREE.Mesh(new THREE.BoxGeometry(2.5,0.16,1.25), new THREE.MeshStandardMaterial({color:0x1b2a45, roughness:0.7}));
+      desk.position.y=0.95; g.add(desk);
+      var legs=new THREE.Mesh(new THREE.BoxGeometry(2.2,0.9,1.0), new THREE.MeshStandardMaterial({color:0x14203a}));
+      legs.position.y=0.45; g.add(legs);
+      var chair=new THREE.Mesh(new THREE.BoxGeometry(1.0,0.12,0.9), new THREE.MeshStandardMaterial({color:0x233754}));
+      chair.position.set(0,0.55,1.15); g.add(chair);
+      var backr=new THREE.Mesh(new THREE.BoxGeometry(1.0,1.0,0.12), new THREE.MeshStandardMaterial({color:0x233754}));
+      backr.position.set(0,1.05,1.55); g.add(backr);
+      var plate=new THREE.Mesh(new THREE.PlaneGeometry(1.9,0.6), new THREE.MeshBasicMaterial({map:plateTexture(people[i].who, people[i].role||"")}));
+      plate.position.set(0,1.55,-0.25); plate.rotation.x=-0.18; g.add(plate);
+      var glow=new THREE.Mesh(new THREE.CircleGeometry(0.42,20), new THREE.MeshBasicMaterial({color:0x3884ff, transparent:true, opacity:0.55}));
+      glow.rotation.x=-Math.PI/2; glow.position.set(0,0.03,0); g.add(glow);
+      deskGroup.add(g);
+      g.userData.idx=i;
+      desks.push(g);
+      pickables.push(desk, legs, chair, plate, glow);
+    }
+    current=m;
+    renderChips();
+  }
+
+  function renderChips(){
+    var box=document.getElementById("chips"); box.innerHTML="";
+    meetings.forEach(function(m,i){
+      var b=document.createElement("button");
+      b.className="chip"+(m===current?" on":"");
+      b.textContent=m.title||("ميتنج "+(i+1));
+      b.onclick=function(){ buildRoom(m); closePanel(); };
+      box.appendChild(b);
+    });
+    var a=document.createElement("button");
+    a.className="chip alt"; a.textContent="النسخة العادية"; a.onclick=function(){ location.href="meeting.html"; };
+    box.appendChild(a);
+  }
+
+  function openPanel(p){
+    document.getElementById("pav").textContent=(p.who||"•").trim().charAt(0);
+    document.getElementById("pnm").textContent=p.who||"";
+    document.getElementById("prl").textContent=p.role||"";
+    var body=document.getElementById("pbody"); body.innerHTML="";
+    p.items.forEach(function(it){
+      (it.lines||[]).forEach(function(l){
+        var k=document.createElement("span"); k.className="k"; k.textContent=l.k||"";
+        var v=document.createElement("div"); v.className="v"; v.textContent=l.v||"";
+        body.appendChild(k); body.appendChild(v);
+      });
+      if(it.text){
+        var v2=document.createElement("div"); v2.className="v"; v2.textContent=it.text;
+        body.appendChild(v2);
+      }
+    });
+    panel.classList.add("open");
+  }
+  function closePanel(){ panel.classList.remove("open"); }
+  document.getElementById("px").onclick=closePanel;
+
+  var az=-0.5, pol=1.02, dist=15.5, drag=null;
+  function placeCamera(){
+    var y=Math.sin(pol)*dist, r=Math.cos(pol)*dist;
+    camera.position.set(Math.sin(az)*r, 3.2+y*0.55, Math.cos(az)*r);
+    camera.lookAt(0,1.2,0);
+  }
+  placeCamera();
+  canvas.addEventListener("pointerdown",function(e){ drag={x:e.clientX,y:e.clientY,t:Date.now(),moved:0,az:az,pol:pol}; try{canvas.setPointerCapture(e.pointerId);}catch(e2){} });
+  canvas.addEventListener("pointermove",function(e){
+    if(!drag) return;
+    var dx=e.clientX-drag.x, dy=e.clientY-drag.y;
+    drag.moved=Math.max(drag.moved, Math.abs(dx)+Math.abs(dy));
+    az=drag.az - dx*0.006;
+    pol=Math.max(0.55, Math.min(1.32, drag.pol - dy*0.004));
+    placeCamera();
+  });
+  canvas.addEventListener("pointerup",function(e){
+    if(!drag) return;
+    var quick=(Date.now()-drag.t)<420 && drag.moved<10;
+    drag=null;
+    if(!quick) return;
+    var r=canvas.getBoundingClientRect();
+    var mx=((e.clientX-r.left)/r.width)*2-1, my=-((e.clientY-r.top)/r.height)*2+1;
+    var ray=new THREE.Raycaster(); ray.setFromCamera({x:mx,y:my}, camera);
+    var hits=ray.intersectObjects(pickables, false);
+    if(hits.length){
+      var g=hits[0].object;
+      while(g && g.userData.idx===undefined) g=g.parent;
+      if(g){
+        var people=peopleOf(current);
+        if(people[g.userData.idx]) openPanel(people[g.userData.idx]);
+      }
+    }
+  });
+  window.addEventListener("resize",function(){
+    camera.aspect=window.innerWidth/window.innerHeight; camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight, false);
+  });
+
+  var lastHash=null, started=false;
+  function tick(){
+    fetch(SRC+"?t="+Date.now(),{cache:"no-store"})
+      .then(function(r){ if(!r.ok) throw new Error("http"); return r.json(); })
+      .then(function(d){
+        var h=JSON.stringify(d).length+":"+JSON.stringify(d);
+        if(h!==lastHash){
+          lastHash=h; data=d;
+          meetings=d.meetings||[];
+          if(!meetings.length){ return bail("no meetings"); }
+          var want = (current && meetings.indexOf(current)>-1) ? current : meetings[0];
+          if(!current || current!==want || peopleOf(current).length!==peopleOf(want).length) buildRoom(want);
+        }
+        started=true; document.getElementById("load").classList.add("hide");
+      })
+      .catch(function(){ document.getElementById("load").classList.add("hide"); });
+  }
+  setTimeout(function(){ if(!started) bail("timeout"); }, 6000);
+  tick();
+  setInterval(function(){ if(!document.hidden) tick(); }, 8000);
+
+  function loop(){
+    requestAnimationFrame(loop);
+    ring.rotation.z+=0.004;
+    renderer.render(scene,camera);
+  }
+  loop();
+})();
+</script>
+</body>
+</html>
