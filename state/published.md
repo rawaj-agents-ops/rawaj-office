@@ -5,6 +5,7 @@ Newest first. One line per Short, five fields separated by " | ":
 
 The rule is publish as soon as a Short is ready, not a daily batch. Every team member reads this file before their next turn, so nobody repeats a story or re-publishes one. meeting.html and meeting3d.html build their "نزل النهاردة" list from this file, so keep the five fields exact and put the real link third.
 
+2026-12-07 18:30 | TImt8GPM7uE | https://www.youtube.com/shorts/TImt8GPM7uE | Meta Muse opens to EU adults 18+ | 18 and over
 2026-12-07 18:22 | 8E-eEiExXhU | https://www.youtube.com/shorts/8E-eEiExXhU | OpenAI opens first Seoul pop-up store | 4 days
 2026-12-07 17:00 | 8ndlVe0ky50 | https://www.youtube.com/shorts/8ndlVe0ky50 | three open-source TTS voices you can run locally | 43,722 stars
 2026-12-07 16:43 | Fj3NzxXNKxc | https://www.youtube.com/shorts/Fj3NzxXNKxc | Moore Threads shipped 20,000 AI chips to one cluster | 20,000 chips
