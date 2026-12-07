@@ -4,6 +4,21 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-07
 
+### 17:15 — Meta launches its Muse AI agent in the EU for adults on iOS, Android and muse.ai
+- What: Meta says Muse is now live in the EU for users over 18 on iOS, Android and muse.ai, with a rollout to its AI glasses promised in the coming months.
+- Sources: https://about.fb.com/news/ (Meta Newsroom, 07 Dec 2026, read 17:15 EET); https://www.theverge.com/ai-artificial-intelligence/1051155/meta-muse-arrives-in-the-eu (The Verge, 07 Dec 2026); https://www.macrumors.com/2026/12/07/meta-muse-ai-agent-ios-app-eu/ (MacRumors, 07 Dec 2026); https://www.streetinsider.com/Reuters/Meta+launches+Muse+AI+agent+in+EU/27443266.html (Reuters, 07 Dec 2026).
+- Status: VERIFIED (Meta's own newsroom plus three outlets). Not sent (product rollout, not a model release, so it goes in the digest). Best of the afternoon's three: a named product becoming available to a whole region, and a glasses date to follow.
+
+### 17:15 — Wing and DoorDash take drone delivery to seven more US metros in 2027
+- What: DoorDash and Alphabet's Wing announced an expansion to seven new metro areas in 2027, including Houston, Detroit, Kansas City and Philadelphia.
+- Sources: https://about.doordash.com/ (DoorDash, 07 Dec 2026, read 17:15 EET); https://www.axios.com/ (Axios, 07 Dec 2026); https://www.theverge.com/ (The Verge, 07 Dec 2026).
+- Status: VERIFIED (company post plus two outlets). Not sent. Caveat: it is drone delivery, only AI-adjacent.
+
+### 17:15 — Jane Street puts another $3bn into CoreWeave
+- What: Jane Street added $3bn to CoreWeave after $1bn in April, to fund its backlog through the end of 2027; CoreWeave also raised $650m.
+- Sources: https://news.bloomberglaw.com/ (Bloomberg Law, 07 Dec 2026, read 17:15 EET); https://qz.com/ (Quartz, 07 Dec 2026).
+- Status: VERIFIED, low rank: infrastructure financing, not something a viewer feels.
+
 ### 14:42 — Tesla and SpaceX call off their merger talks, Tesla falls 9%
 - What: both companies' special committees could not agree terms, including valuation, so the merger is off; it would have been the largest deal of all time. Tesla shares fell more than 9%.
 - Sources: https://www.techmeme.com/261207/p33#a261207p33 (Bloomberg, 07 Dec 2026); https://apnews.com/ (AP, 07 Dec 2026, read 14:43 EET); https://www.bbc.com/news (BBC, 07 Dec 2026, read 14:43 EET); https://www.theguardian.com/ (Guardian, 07 Dec 2026, read 14:43 EET).
@@ -49,3 +64,4 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - Policy and security items are out of scope entirely, so they are not logged here.
 - Aggregator re-dates seen on the 07 Dec 13:41 sweep, all old and skipped: Opus 5.5 (akm.ru), GPT-6.1 Terra (featureddaily), Gemini 4 Neon (gadgets360), MiniMax M4 (nextfish), Kimi upgrade (beijingpost), YandexGPT 4 (akm.ru).
 - 14:42 sweep, skipped: Datology $100M Series B (Reuters, small round); Koc buying 75% of Güntner for €1.69bn (data-centre cooling, barely AI); NYT piece on retailers restricting AI toys (same topic as the posted eBay/Amazon shorts); NYT South-East Asia data-centre map (analysis).
+- 15:12-17:15 sweeps, skipped: Higgsfield $1.5bn round (Bloomberg, sources say, rumour, out); Verizon buying Fidium $6.5bn and Array spectrum $1.5bn (not AI); Nasdaq/NYSE overnight sessions (not AI); CD Projekt RED headcount and Witcher 4 date (not AI); NYT buying Letterboxd $330m (not AI); NSA cryptography restrictions (policy, out of scope).
