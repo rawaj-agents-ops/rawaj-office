@@ -1,34 +1,16 @@
 {
- "updated": "2026-12-07T15:51:56.214492+02:00",
+ "updated": "2026-12-08T08:03:45.935874+02:00",
+ "news": "missing",
  "agents": {
   "manager": {
    "person": "Omar",
    "title": "Editor-in-Chief",
    "name": "Manager",
-   "state": "done",
-   "task": "daily report",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-07T08:17:07.723392+02:00",
-   "preview": "ملخص اليوم: اشتغلنا على سكربتين جديدين (ادّعاء OpenAI ببوانكاريه 4D، ومور ثريدز بـ 20 ألف GPU) لكن QA ما تشغّلش لأن الموديلات المجانية فشلت "
-  },
-  "content": {
-   "name": "Script",
-   "state": "done",
-   "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-07T15:51:56.214492+02:00",
-   "preview": "# سيناريوهات 7 ديسمبر 2026 — نسخة الظهيرة  ---  ## سيناريو 1 — ITEM 1: ادّعاء OpenAI ببوانكاريه 4D   **الكود:** d50 | **المدة المستهدفة:** 3"
-  },
-  "qa": {
-   "flagged": [],
-   "person": "Mariam",
-   "title": "QA & Fact-Check Lead",
-   "name": "QA",
-   "state": "failed",
-   "task": "review",
+   "state": "skipped",
+   "task": "no news input today",
    "model": null,
-   "at": "2026-12-07T08:17:07.723392+02:00",
-   "preview": ""
+   "at": "2026-12-08T08:03:45.935874+02:00",
+   "preview": "no news input"
   }
  }
 }
