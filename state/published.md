@@ -1,3 +1,4 @@
+
 # Published on AI Pulse
 
 Newest first. One line per Short, five fields separated by " | ":
@@ -5,6 +6,8 @@ Newest first. One line per Short, five fields separated by " | ":
 
 The rule is publish as soon as a Short is ready, not a daily batch. Every team member reads this file before their next turn, so nobody repeats a story or re-publishes one. meeting.html and meeting3d.html build their "آخر اللي نزل" list from this file, so keep the five fields exact and put the real link third.
 
+2026-12-08 18:47 | hpWv2_Hf8CY | https://www.youtube.com/shorts/hpWv2_Hf8CY | Suno plans a human-authored badge for AI songs | >80% in custom mode
+2026-12-08 18:44 | WX4zXGRuI0c | https://www.youtube.com/shorts/WX4zXGRuI0c | Anthropic mathematician says Claude helped crack abc | 41 Lean files
 2026-12-08 06:38 | Na2UJ-3B3yg | https://www.youtube.com/shorts/Na2UJ-3B3yg | HappyWan: 45 seconds in one pass | 45s
 2026-12-08 02:04 | 9AeZTblaRZ0 | https://www.youtube.com/shorts/9AeZTblaRZ0 | Britannica sues Anthropic: Claude recites articles | ~100,000 articles
 2026-12-08 01:33 | w1wSLT0Hr4g | https://www.youtube.com/shorts/w1wSLT0Hr4g | Cohere ships 450M speech model on-device | 4.39% WER
