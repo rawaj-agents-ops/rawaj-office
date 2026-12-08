@@ -1,3 +1,4 @@
+
 # Role briefs for the AI Pulse channel team
 
 Source: state/reference/channel-playbook.md (research by أحمد, read live 6 Dec 2026). Each brief is only the lines that role applies. "Marketing document" means the separate positioning and hook-library document.
@@ -7,6 +8,8 @@ Source: state/reference/channel-playbook.md (research by أحمد, read live 6 D
 ## Every role: the format rule (the user, 6 Dec 2026, 15:58 Cairo)
 
 We publish **news and product updates or additions. Not stories.** No plot, no dramatic escalation, no narrative arc, no setup and payoff, no tease, no "the tension". The only two allowed kinds are (1) news of something that happened and (2) a product update or addition. A news script says what happened, the number, who it affects, and the source. This overrides any "open on the tension" wording below.
+
+كل شورت بينزل بيتضاف لـ`state/reference/shorts-index.md` في نفس الكوميت اللي بيضيف سطره في `state/published.md`. الجدول هو المرجع الحيّ لعدد الشورتس وتصنيفاتها، فمينزلش شورت من غير سطره.
 
 ---
 
