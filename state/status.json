@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:03:45.935874+02:00",
+ "updated": "2026-12-08T15:48:20.142774+02:00",
  "news": "missing",
  "agents": {
   "manager": {
@@ -11,6 +11,14 @@
    "model": null,
    "at": "2026-12-08T08:03:45.935874+02:00",
    "preview": "no news input"
+  },
+  "content": {
+   "name": "Script",
+   "state": "done",
+   "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "at": "2026-12-08T15:48:20.142774+02:00",
+   "preview": "# Midday Pass – 2026-12-08   **Two fresh short-video scripts (different angles from morning)**    ---  ## Script A – ITEM 2  (Anthropic / Cl"
   }
  }
 }
