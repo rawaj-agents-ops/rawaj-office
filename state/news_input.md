@@ -22,7 +22,7 @@ also: https://www.aichatdaily.com/ai-models/anthropic-mathematician-claims-abc-c
 also: https://thedefiant.io/frontier/ai/anthropic-mathematician-claims-claude-aided-proofs
 published: 2026-12-07
 confirmed / unclear: the post, the 41 files, the 7,424 lines and the missing proofs are confirmed by the alphaXiv summary page and both outlets. The mathematics is NOT verified: nothing outside has checked it, the alphaXiv page describes itself as a placeholder summary rather than a proof, and it says Anthropic is the author's employer, not an endorser. Scripts say "he says" or "claims" only, never proved or solved, and the card carries CLAIM. Alpöge said the full work is out soon with no date, that the posted material still contains "some garbage", and that Scholze and collaborators were first on the shtuki item.
-Short: not rendered yet. Script delivered and verified, waiting on the daily upload limit (Main said it opens around 18:20 Cairo). Not published, no id yet, do not invent one.
+Short: rendered and verified, not published yet — waiting on the daily upload cap, no Short id yet.
 
 ITEM 3
 headline: Suno plans a human-authored badge and Liner Notes, and backs YouTube's AI demonetization
@@ -32,7 +32,7 @@ also: https://variety.com/2026/music/news/suno-new-guidelines-ai-music-123696784
 also: https://www.musicbusinessworldwide.com/plot-twist-suno-backs-youtube-move-to-demonetize-100-ai-music/
 published: 2026-12-07
 confirmed / unclear: the badge, Liner Notes, the YouTube position and the two statistics are confirmed by Suno's own post and Variety. Nothing is live: the post says "in the coming weeks", the badge is opt-in ("option to apply"), and Suno did not say how the minimum is measured or verified. Say that inside the video. The 80% and 30-minute figures come from a company spokesperson, so they are COMPANY-STATED.
-Short: not rendered yet. Script delivered and verified, waiting on the daily upload limit (Main said it opens around 18:20 Cairo). Not published, no id yet, do not invent one.
+Short: rendered and verified, not published yet — waiting on the daily upload cap, no Short id yet.
 
 ---
 
