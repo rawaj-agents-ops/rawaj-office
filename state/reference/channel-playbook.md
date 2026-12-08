@@ -1,3 +1,4 @@
+
 # AI Pulse channel playbook
 
 Channel: https://www.youtube.com/@aipulse30s
@@ -16,8 +17,8 @@ The channel publishes **news and product updates or additions. Not stories.** Th
 
 - **Banned: story building.** No plot, no dramatic escalation, no narrative arc, no setup and payoff, no suspense or tease, no character framing, no "the tension". Do not turn a fact into a story.
 - **Exactly two allowed kinds:**
-  1. **News** of something that happened: a deal, a price, a result, a named-company legal action, a breach, a release.
-  2. **A product update or addition**: a product, model or feature that was added or changed.
+ 1. **News** of something that happened: a deal, a price, a result, a named-company legal action, a breach, a release.
+ 2. **A product update or addition**: a product, model or feature that was added or changed.
 - **A news script says what happened, the number, who it affects, and the source.** Nothing else is required, and nothing may be added to make it feel like a story.
 - The closing question stays as it is (the user's design). It is a question, not a narrative hook.
 - One-line brief for every role: we publish news, updates and product additions, not stories.
@@ -135,6 +136,12 @@ What the evidence supports:
 **How to find out for ourselves [YT tools]:** for every upload record the Studio per-Short "Subscribers" and "How many chose to view". Change one thing per batch (ask wording or end question). Report subscribers per 1,000 engaged views. With 1 subscriber in 28 days, one batch will not be statistically meaningful; say so in the report.
 
 ---
+
+### طلب الاشتراك بالصوت (من 8 ديسمبر 2026)
+
+طلب الاشتراك بيتقال بالصوت مش بس على الشاشة. الأوتو بينتهي بـ: One AI story that matters, every day. Subscribe if you want the next one. (من 8 ديسمبر، أول شورت بيطبقه d59). الكارت زي ما هو: SUBSCRIBE + اللوجو، ومن غير أي تغيير تاني في الشكل.
+
+السبب: الفيديو كان بيقول الوعد اليومي وبس، من غير ما يطلب اشتراك، والقناة عندها 2 مشترك على 55 شورت.
 
 ## 5. Benchmarks (live, 6 Dec 2026, Cairo time)
 
