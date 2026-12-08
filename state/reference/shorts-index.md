@@ -1,25 +1,26 @@
 
 # Shorts index
 
-آخر تحديث: 2026-12-08 18:53 (القاهرة). كل شورت نزل على القناة، سطر واحد، الأحدث فوق.
+آخر تحديث: 2026-12-08 19:13 (القاهرة). كل شورت نزل على القناة، سطر واحد، الأحدث فوق.
 
-من فين جت الأرقام: التصنيفات (نوع الموضوع ونوع الهوك) للـ46 شورت من 29 نوفمبر لـ6 ديسمبر مأخوذة زي ما هي من تقرير AI Pulse عن الـ46 شورت (تصنيف من العنوان، أول فريم). الشورتس اللي نزلت بعد كده (d50 إلى d58) اتاخدت من state/published.md واتصنّفت على نفس السبعة أنواع ونفس أنواع الهوك الأربعة. أرقام الـviews والـengaged والـsubs في التقرير ده من قراءة YouTube Studio بتاريخ 7 ديسمبر 2026، 2:42 م القاهرة، ومفيش قراءة أحدث من ساعتها: الأرقام محتاجة قراءة جديدة من هالة، والخانات اللي مش مقروءة سايبها فاضية.
+من فين جت الأرقام: التصنيفات (نوع الموضوع ونوع الهوك) للـ46 شورت من 29 نوفمبر لـ6 ديسمبر مأخوذة زي ما هي من تقرير AI Pulse عن الـ46 شورت (تصنيف من العنوان، أول فريم). الشورتس اللي نزلت بعد كده (d50 لحد الشورت الأخير) اتاخدت من state/published.md واتصنّفت على نفس السبعة أنواع ونفس أنواع الهوك الأربعة. أرقام الـviews والـengaged والـsubs في التقرير ده من قراءة YouTube Studio بتاريخ 7 ديسمبر 2026، 2:42 م القاهرة، ومفيش قراءة أحدث من ساعتها: الأرقام محتاجة قراءة جديدة من هالة، والخانات اللي مش مقروءة سايبها فاضية.
 
 | # | التاريخ | Short id | اللينك | العنوان | نوع الموضوع | نوع الهوك |
 |---|---|---|---|---|---|---|
-| 1 | 2026-12-08 18:53 | AVDEoVepUNQ | https://www.youtube.com/shorts/AVDEoVepUNQ | Roblox Build opens in the US: describe a game, agents make it | إصدار موديل | شركة أول |
-| 2 | 2026-12-08 18:50 | CSytG6y8CYY | https://www.youtube.com/shorts/CSytG6y8CYY | The New York Times sues Musk's SpaceXSI over Grok | قضية قانونية | اتهام أول |
-| 3 | 2026-12-08 18:47 | hpWv2_Hf8CY | https://www.youtube.com/shorts/hpWv2_Hf8CY | Suno plans a human-authored badge for AI songs | سعر أو منتج | شركة أول |
-| 4 | 2026-12-08 18:44 | WX4zXGRuI0c | https://www.youtube.com/shorts/WX4zXGRuI0c | An Anthropic mathematician says Claude helped crack abc | غير ذلك | شركة أول |
-| 5 | 2026-12-08 06:38 | Na2UJ-3B3yg | https://www.youtube.com/shorts/Na2UJ-3B3yg | Alibaba's HappyWan shoots 45 seconds in one take | إصدار موديل | شركة أول |
-| 6 | 2026-12-08 02:04 | 9AeZTblaRZ0 | https://www.youtube.com/shorts/9AeZTblaRZ0 | Britannica sues Anthropic, saying Claude recites its articles | قضية قانونية | اتهام أول |
-| 7 | 2026-12-08 01:33 | w1wSLT0Hr4g | https://www.youtube.com/shorts/w1wSLT0Hr4g | Cohere puts a 450M speech model on your laptop | إصدار موديل | شركة أول |
-| 8 | 2026-12-07 20:34 | quxk471xInc | https://www.youtube.com/shorts/quxk471xInc | DoorDash breach: 273.9 million email addresses, counted by HIBP | اختراق أو أمن | شركة أول |
-| 9 | 2026-12-07 18:30 | TImt8GPM7uE | https://www.youtube.com/shorts/TImt8GPM7uE | Meta Muse opens to everyone over 18 in Europe | سعر أو منتج | شركة أول |
-| 10 | 2026-12-07 18:22 | 8E-eEiExXhU | https://www.youtube.com/shorts/8E-eEiExXhU | OpenAI will open its first pop-up store in Seoul, for four days | سعر أو منتج | شركة أول |
-| 11 | 2026-12-07 17:00 | 8ndlVe0ky50 | https://www.youtube.com/shorts/8ndlVe0ky50 | 43,722 stars: 3 open-source voices you can run locally #Shorts #TTS | إصدار موديل | غير واضح |
-| 12 | 2026-12-07 16:43 | Fj3NzxXNKxc | https://www.youtube.com/shorts/Fj3NzxXNKxc | Moore Threads shipped 20,000 AI chips to a single training center | صفقة أو تمويل | شركة أول |
-| 13 | 2026-12-07 16:43 | _J0SQTHjxMo | https://www.youtube.com/shorts/_J0SQTHjxMo | OpenAI says its AI disproved a 4D maths conjecture — six papers, not yet verified | غير ذلك | شركة أول |
+| 1 | 2026-12-08 19:12 | XhvPb2vVXWI | https://www.youtube.com/shorts/XhvPb2vVXWI | Meta's cheapest model just got smarter, and 30% cheaper | إصدار موديل | شركة أول |
+| 2 | 2026-12-08 18:53 | AVDEoVepUNQ | https://www.youtube.com/shorts/AVDEoVepUNQ | Roblox Build opens in the US: describe a game, agents make it | إصدار موديل | شركة أول |
+| 3 | 2026-12-08 18:50 | CSytG6y8CYY | https://www.youtube.com/shorts/CSytG6y8CYY | The New York Times sues Musk's SpaceXSI over Grok | قضية قانونية | اتهام أول |
+| 4 | 2026-12-08 18:47 | hpWv2_Hf8CY | https://www.youtube.com/shorts/hpWv2_Hf8CY | Suno plans a human-authored badge for AI songs | سعر أو منتج | شركة أول |
+| 5 | 2026-12-08 18:44 | WX4zXGRuI0c | https://www.youtube.com/shorts/WX4zXGRuI0c | An Anthropic mathematician says Claude helped crack abc | غير ذلك | شركة أول |
+| 6 | 2026-12-08 06:38 | Na2UJ-3B3yg | https://www.youtube.com/shorts/Na2UJ-3B3yg | Alibaba's HappyWan shoots 45 seconds in one take | إصدار موديل | شركة أول |
+| 7 | 2026-12-08 02:04 | 9AeZTblaRZ0 | https://www.youtube.com/shorts/9AeZTblaRZ0 | Britannica sues Anthropic, saying Claude recites its articles | قضية قانونية | اتهام أول |
+| 8 | 2026-12-08 01:33 | w1wSLT0Hr4g | https://www.youtube.com/shorts/w1wSLT0Hr4g | Cohere puts a 450M speech model on your laptop | إصدار موديل | شركة أول |
+| 9 | 2026-12-07 20:34 | quxk471xInc | https://www.youtube.com/shorts/quxk471xInc | DoorDash breach: 273.9 million email addresses, counted by HIBP | اختراق أو أمن | شركة أول |
+| 10 | 2026-12-07 18:30 | TImt8GPM7uE | https://www.youtube.com/shorts/TImt8GPM7uE | Meta Muse opens to everyone over 18 in Europe | سعر أو منتج | شركة أول |
+| 11 | 2026-12-07 18:22 | 8E-eEiExXhU | https://www.youtube.com/shorts/8E-eEiExXhU | OpenAI will open its first pop-up store in Seoul, for four days | سعر أو منتج | شركة أول |
+| 12 | 2026-12-07 17:00 | 8ndlVe0ky50 | https://www.youtube.com/shorts/8ndlVe0ky50 | 43,722 stars: 3 open-source voices you can run locally #Shorts #TTS | إصدار موديل | غير واضح |
+| 13 | 2026-12-07 16:43 | Fj3NzxXNKxc | https://www.youtube.com/shorts/Fj3NzxXNKxc | Moore Threads shipped 20,000 AI chips to a single training center | صفقة أو تمويل | شركة أول |
+| 14 | 2026-12-07 16:43 | _J0SQTHjxMo | https://www.youtube.com/shorts/_J0SQTHjxMo | OpenAI says its AI disproved a 4D maths conjecture — six papers, not yet verified | غير ذلك | شركة أول |
 | 14 | 2026-12-06 | MheRvB011n8 | https://www.youtube.com/shorts/MheRvB011n8 | DoorDash Says Hackers Used 'Automated AI Tools' to Breach User Data | اختراق أو أمن | شركة أول |
 | 15 | 2026-12-06 | zfc3m_iRIaM | https://www.youtube.com/shorts/zfc3m_iRIaM | Judge Orders ChatGPT Logs From Tumbler Ridge Shooting Made Public | قضية قانونية | نتيجة أول |
 | 16 | 2026-12-06 | mu-JQg8b71U | https://www.youtube.com/shorts/mu-JQg8b71U | MI6 Chief Warns of 'Catastrophic' AI Risks and Russian Cognitive Warfare | سياسة أو حكومة | نتيجة أول |
@@ -71,23 +72,23 @@
 
 | النوع | العدد | متوسط views للـ46 المقروءة (7 ديسمبر) |
 |---|---|---|
-| إصدار موديل | 8 | 155.8 |
+| إصدار موديل | 9 | 155.8 |
 | سياسة أو حكومة | 12 | 108.8 |
 | قضية قانونية | 9 | 105.7 |
 | صفقة أو تمويل | 7 | 83.5 |
 | اختراق أو أمن | 7 | 60.3 |
 | سعر أو منتج | 8 | 32.8 |
 | غير ذلك | 8 | 2.7 |
-| **الإجمالي** | **59** |  |
+| **الإجمالي** | **60** |  |
 
 ## حسب نوع الهوك
 
 | الهوك | العدد | متوسط views للـ46 المقروءة (7 ديسمبر) |
 |---|---|---|
-| شركة أول | 33 | 89.6 |
+| شركة أول | 34 | 89.6 |
 | نتيجة أول | 14 | 104.4 |
 | اتهام أول | 8 | 29.0 |
 | غير واضح | 4 | 5.0 |
-| **الإجمالي** | **59** |  |
+| **الإجمالي** | **60** |  |
 
-ملاحظة على المتوسطات: المتوسط في العمود الأخير محسوب في التقرير على الشورتس اللي فيها رقم مقروء بس، وبيغطي الـ46 لحد 6 ديسمبر. الشورتس التسعة اللي بعدهم لسه من غير قراءة Studio، فأي متوسط جديد لازم يتقرأ من جديد من هالة قبل ما نستخدمه للحكم.
+ملاحظة على المتوسطات: المتوسط في العمود الأخير محسوب في التقرير على الشورتس اللي فيها رقم مقروء بس، وبيغطي الـ46 لحد 6 ديسمبر. الشورتس اللي بعد الـ46 (14 شورت) لسه من غير قراءة Studio، فأي متوسط جديد لازم يتقرأ من جديد من هالة قبل ما نستخدمه للحكم.
