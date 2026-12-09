@@ -2,6 +2,14 @@
 
 Newest first. One entry per story: when I found it, what it is, where it is, and what happened to it. When rendering comes back, pick from the top.
 
+## 2026-12-09
+
+### 06:25 — Samsung buys Modexus for $14.5B in cash, its largest-ever deal, to own AI data-centre cooling
+- What: Samsung Electronics signed a definitive agreement to buy 100% of Modexus Solutions (NYSE: MOD), a US thermal-management company, for $267.35 per share in cash, an equity value of about $14.5B. Samsung funds it from cash on hand with no financing condition, both boards approved unanimously, and Modexus becomes a wholly owned standalone subsidiary. Closing is expected in mid-2027, subject to a two-thirds shareholder vote, HSR and CFIUS clearance. Modexus runs 29 manufacturing sites across 10 countries and makes chillers, server-room cooling and coolant distribution units.
+- Numbers: Modexus shares rose more than 23% after hours and Samsung shares fell 2.5%; Modexus market cap was $10.88B as of Tuesday (LSEG, via CNBC). This is Samsung's largest acquisition ever, above its $8B Harman purchase in 2017.
+- Sources (each opened and checked 06:08 EET, 09 Dec 2026): https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth (Samsung newsroom, 9 Dec 2026 Korea time); https://investors.modexussolutions.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx (Modexus release via PRNewswire, Racine, 8 Dec 2026); https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html (CNBC, 8 Dec 2026).
+- Status: VERIFIED (both companies' own announcements plus CNBC). SENT TO MAIN in the 06:25 digest on 09 Dec, marked FOR BUILD AGENT. Duplicate check: Samsung is not among the 36 posted Shorts, not in the 08 Dec sends, and had no entry in this file. New story.
+
 ## 2026-12-08
 
 ### 20:57 — Canva launches Cora, one agent in place of a dozen, and says it is ~90% cheaper to run
