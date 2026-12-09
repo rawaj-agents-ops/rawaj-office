@@ -1,6 +1,6 @@
 # Rawaj Studio: daily news input
 
-DATE: 2026-12-08
+DATE: 2026-12-09
 
 Suggested lead (from the office, not the founder): ITEM 1, already published.
 
@@ -22,7 +22,7 @@ also: https://www.aichatdaily.com/ai-models/anthropic-mathematician-claims-abc-c
 also: https://thedefiant.io/frontier/ai/anthropic-mathematician-claims-claude-aided-proofs
 published: 2026-12-07
 confirmed / unclear: the post, the 41 files, the 7,424 lines and the missing proofs are confirmed by the alphaXiv summary page and both outlets. The mathematics is NOT verified: nothing outside has checked it, the alphaXiv page describes itself as a placeholder summary rather than a proof, and it says Anthropic is the author's employer, not an endorser. Scripts say "he says" or "claims" only, never proved or solved, and the card carries CLAIM. Alpöge said the full work is out soon with no date, that the posted material still contains "some garbage", and that Scholze and collaborators were first on the shtuki item.
-Short: rendered and verified, not published yet — waiting on the daily upload cap, no Short id yet.
+Short: WX4zXGRuI0c (published 2026-12-08 18:44).
 
 ITEM 3
 headline: Suno plans a human-authored badge and Liner Notes, and backs YouTube's AI demonetization
@@ -32,10 +32,20 @@ also: https://variety.com/2026/music/news/suno-new-guidelines-ai-music-123696784
 also: https://www.musicbusinessworldwide.com/plot-twist-suno-backs-youtube-move-to-demonetize-100-ai-music/
 published: 2026-12-07
 confirmed / unclear: the badge, Liner Notes, the YouTube position and the two statistics are confirmed by Suno's own post and Variety. Nothing is live: the post says "in the coming weeks", the badge is opt-in ("option to apply"), and Suno did not say how the minimum is measured or verified. Say that inside the video. The 80% and 30-minute figures come from a company spokesperson, so they are COMPANY-STATED.
-Short: rendered and verified, not published yet — waiting on the daily upload cap, no Short id yet.
+Short: hpWv2_Hf8CY (published 2026-12-08 18:47).
+
+ITEM 4
+headline: Samsung agrees to buy Modexus Solutions for $14.5 billion in cash, its largest acquisition ever
+what happened: Samsung Electronics signed a definitive agreement to buy Modexus Solutions (NYSE: MOD), a Wisconsin-based maker of data center cooling and commercial HVAC systems, for $267.35 per share in cash, an equity value of about $14.5 billion, and to run it as a wholly owned standalone subsidiary led by its current management. Samsung says it will fund it from cash on hand and the deal is not subject to a financing condition. Both boards approved it unanimously. It needs holders of at least two-thirds of Modexus shares, the Hart-Scott-Rodino waiting period and CFIUS clearance, and Samsung expects it to close in mid-2027. Modexus brings air and liquid cooling, chiller technology, 29 manufacturing sites in 10 countries, about 9,000 employees and a customer base of North American hyperscalers and data center operators; Samsung pairs it with FläktGroup in Europe.
+source URL: https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth
+also: https://investors.modexussolutions.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx
+also: https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html
+also: https://www.koreatimes.co.kr/business/companies/20261209/samsung-to-acquire-data-center-cooling-system-firm-modexus-in-largest-deal
+published: 2026-12-09
+confirmed / unclear: the $267.35 per share, the ~$14.5 billion equity value, cash on hand, the board approvals and the closing conditions are confirmed by both companies' own releases. "Samsung's largest ever" is confirmed by CNBC and The Korea Times, which put it above the $8 billion Harman deal of 2017; CNBC attributes the comparison to local media reports. Modexus closed Tuesday with a market cap of $10.88 billion (LSEG, via CNBC), so the price is a premium to that. Modexus shares rose over 23% in after-hours trading and Samsung shares fell 2.5% (CNBC). Closing date: both releases say mid-2027, The Korea Times says the third quarter of 2027 — say "mid-2027". Modexus revenue figures ($3.18 billion FY2026, data center revenue $1.11 billion) are from The Korea Times only, so attribute them.
+Short: in render as d66, no Short id yet.
 
 ---
-
 ## CLOSED, do not use
 - California statewide OpenAI agreement: ChatGPT Enterprise, 50% usage discount, no monthly fee. Was d48. Closed 2026-12-07.
 - Investor sues Larry Ellison and other Oracle leaders for about $2 billion. Was d49. Closed 2026-12-07.
