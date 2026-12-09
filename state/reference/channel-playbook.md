@@ -41,6 +41,22 @@ News goes out first thing, and the whole team sees what went out. The rule is pu
 
 ---
 
+## 0.3 No story publishes before the team sees it and discusses it (the user, 2026-12-09 Cairo)
+
+A story never goes out before the team has seen it and discussed it. This sets what "ready" means in 0.2: still no daily batching, but nothing publishes until the discussion below is written and the script is approved.
+
+The sequence, in order:
+1. **The watcher brings the story.** سلمى hands over the story with its sources, not just the headline.
+2. **The reviewer writes the discussion.** The reviewer (agent-01M9CX0B4QSN2CXQQFPFNJ6PJ7) opens the sources himself and writes a short discussion of the story: the strongest number, the weakest point, and the angle.
+3. **The script is written from the discussion**, not from the headline: it leads on the strongest number and the angle the discussion settled, and it carries the weakest point as its caveat.
+4. **The script goes back to the reviewer, who approves it.** No script skips this approval.
+5. **Then voice and publishing**, in that order.
+
+- The discussion is written where the team reads it, and a story nobody discussed does not publish, however good it looks.
+- Every story also shows up for the team in the office as usual, so the team meets a story before it is published, not after.
+
+---
+
 ## 1. How the Shorts feed works (YouTube's own words)
 
 **Ranking and recommendation [YT]**
@@ -182,6 +198,7 @@ What I could not read per channel: on-screen text, whether voice or card asks to
 8. **Description:** Start with the one-sentence claim, then "Sources:" and links, then the series or promise line from the marketing document; make each description unique; 1 or 2 main keywords also in the title.
 9. **First comment:** Post source links as the first comment, as the user's upload sheet requires; then reply to comments (YouTube's own tip).
 10. **Pinned comment:** Pin the A/B question as a specific question, never a generic "what do you think"; heart and answer real replies. Do not delete and repost a Short that missed; learn and make a better one.
+11. **Team discussion before publishing:** No Short publishes before the reviewer's short discussion (strongest number, weakest point, angle) is written and the reviewer approves the script, and every story shows up for the team in the office (section 0.3).
 
 Also for هالة (views watcher): report public views as "starts counted from first frame", never as watchers; add Studio "How many chose to view", engaged views and Subscribers when available.
 
