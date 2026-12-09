@@ -1,4 +1,3 @@
-
 # Published on AI Pulse
 
 Newest first. One line per Short, five fields separated by " | ":
@@ -6,6 +5,7 @@ Newest first. One line per Short, five fields separated by " | ":
 
 The rule is publish as soon as a Short is ready, not a daily batch. Every team member reads this file before their next turn, so nobody repeats a story or re-publishes one. meeting.html and meeting3d.html build their "آخر اللي نزل" list from this file, so keep the five fields exact and put the real link third.
 
+2026-12-09 06:43 | 1auYRvuUp0s | https://www.youtube.com/shorts/1auYRvuUp0s | Samsung pays 14.5B cash for cooling company | $14.5B cash
 2026-12-08 21:05 | tJhOZ2pAk0M | https://www.youtube.com/shorts/tJhOZ2pAk0M | Canva replaces twelve assistants with one | 90% cheaper
 2026-12-08 19:32 | s89UA-JHOVo | https://www.youtube.com/shorts/s89UA-JHOVo | Google says its new image model can edit one object and leave the rest alone | 4K and 8K
 2026-12-08 19:12 | XhvPb2vVXWI | https://www.youtube.com/shorts/XhvPb2vVXWI | Meta's cheapest model just got smarter, and 30% cheaper | 30% cheaper
