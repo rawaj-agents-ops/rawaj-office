@@ -43,7 +43,16 @@ also: https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.ht
 also: https://www.koreatimes.co.kr/business/companies/20261209/samsung-to-acquire-data-center-cooling-system-firm-modexus-in-largest-deal
 published: 2026-12-09
 confirmed / unclear: the $267.35 per share, the ~$14.5 billion equity value, cash on hand, the board approvals and the closing conditions are confirmed by both companies' own releases. "Samsung's largest ever" is confirmed by CNBC and The Korea Times, which put it above the $8 billion Harman deal of 2017; CNBC attributes the comparison to local media reports. Modexus closed Tuesday with a market cap of $10.88 billion (LSEG, via CNBC), so the price is a premium to that. Modexus shares rose over 23% in after-hours trading and Samsung shares fell 2.5% (CNBC). Closing date: both releases say mid-2027, The Korea Times says the third quarter of 2027 — say "mid-2027". Modexus revenue figures ($3.18 billion FY2026, data center revenue $1.11 billion) are from The Korea Times only, so attribute them.
-Short: in render as d66, no Short id yet.
+Short: 1auYRvuUp0s (published 2026-12-09 06:43).
+
+ITEM 5
+headline: Niantic Spatial launches Vega, a model that turns photos and drone footage into 3D maps machines can use
+what happened: Niantic Spatial, the spinout of Niantic (the company behind Pokemon Go), announced Vega, a foundation model for what it calls physical AI. It takes ordinary photos, 360-degree video, drone surveys and sensor or LiDAR data and rebuilds a place as a metric-scale 3D map (a Gaussian splat) that machines can navigate and inspect. Niantic says reconstruction is 15 times faster on average than its previous pipeline, that a minute of 360-degree video reconstructs in a minute, that a 25-acre drone survey takes under two minutes, that a 1,359-image underwater site took 2m47s on one GPU, that city scale is more than 500 times faster (a 15-billion-Gaussian splat of San Francisco built in a weekend), and that it locates a photo to within 17 cm on average, including night shots and photos taken years earlier. Pilots: with robotics company Flexion, a navigation model trained on Vega data succeeded 98% of the time versus 94% on synthetic data; Coco Robotics has been running a pilot since May; drone-imaging company Spexi is a partner.
+source URL: https://www.nianticspatial.com/blog/vega
+also: https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
+published: 2026-12-08
+confirmed / unclear: the product, the pilots and the source material are confirmed by Niantic Spatial's own post and MIT Technology Review. Every performance number (15x, 500x, the timings, 17 cm, 98%) is the company's own claim and must stay attributed to Niantic. Discrepancy to respect: MIT Technology Review says "about 25 times faster", the company post says 15x on average; use the company's 15x. Nothing here has been independently benchmarked.
+Short: EU30clDn1Ak (published 2026-12-09 08:54).
 
 ---
 ## CLOSED, do not use
