@@ -1,24 +1,36 @@
 {
- "updated": "2026-12-08T15:48:20.142774+02:00",
- "news": "missing",
+ "updated": "2026-12-09T08:44:00.180876+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
    "title": "Editor-in-Chief",
    "name": "Manager",
-   "state": "skipped",
-   "task": "no news input today",
-   "model": null,
-   "at": "2026-12-08T08:03:45.935874+02:00",
-   "preview": "no news input"
+   "state": "done",
+   "task": "daily report",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "at": "2026-12-09T08:44:00.180876+02:00",
+   "preview": "نهارده اشتغلنا على سكربت واحد لـ HappyWan، ومريم مقدرتش تعمل QA لأن الموديلات المجانية وقعت.  الأخبار اللي اشتغلنا عليها النهارده: - HappyWa"
   },
   "content": {
+   "person": "Yousef",
+   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-08T15:48:20.142774+02:00",
-   "preview": "# Midday Pass – 2026-12-08   **Two fresh short-video scripts (different angles from morning)**    ---  ## Script A – ITEM 2  (Anthropic / Cl"
+   "at": "2026-12-09T08:44:00.180876+02:00",
+   "preview": "**سيناريو ١ — HappyWan (الرئيسي، ٢٥-٣٠ ثانية)**  **هوك (٠-٢ ث):**   \"علي بابا تطلق نموذج فيديو يولد ٤٥ ثانية *في ضربة وحدة* من غير تقطيع!\"  "
+  },
+  "qa": {
+   "flagged": [],
+   "person": "Mariam",
+   "title": "QA & Fact-Check Lead",
+   "name": "QA",
+   "state": "failed",
+   "task": "review",
+   "model": null,
+   "at": "2026-12-09T08:44:00.180876+02:00",
+   "preview": ""
   }
  }
 }

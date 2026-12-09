@@ -1,6 +1,3 @@
-11-29: PLAYBOOK SUMMARY FROM THE BOOKS (marketing, psychology, video editing, personal branding). Standing rules, approved by the founder. Caveat: these come from summaries, not tested on this channel; treat each rule as a hypothesis and A/B test for 2 weeks.
-1. Position: AI news with clear confirmed vs alleged labels.
-2. Frame 1: one noun plus one verb as text on screen, voice from 0.1 s.
 3. Source tag in the first beat.
 4. One point per Short. A visual change every 2 to 3 s. No static card over about 4 s. Cut at sentence ends.
 5. End with "what it means for you" plus one call to action.
@@ -50,3 +47,10 @@ QA flagged: none. Summary: ملخص اليوم: اشتغلنا على سكربت
 الأخبار اللي اشتغلنا عليها النهارده:
 - ITEM 1: OpenAI تدعي إن موديلها ردّ تخمين بوانكاريه الناعم في 4 أبعاد — مصدر: Nature (5 ديسمبر) و Techmeme.
 - ITEM 2: مور ثريدز الصينية تسلّم 20,000 شريحة MT
+
+## 2026-12-09
+QA flagged: none. Summary: نهارده اشتغلنا على سكربت واحد لـ HappyWan، ومريم مقدرتش تعمل QA لأن الموديلات المجانية وقعت.
+
+الأخبار اللي اشتغلنا عليها النهارده:
+- HappyWan من علي بابا: فيديو ٤٥ ثانية في ضربة وحدة، ٧٠ مرجع، ٠.٣ يوان/ثانية — IT之家، 第一财经، GitHub AlibabaCloud-Official/HappyWan
+- عالم رياضيات في Anthropic يدعي نتائج على猜想 abc بمساعدة Claude، البراهين مش مكتملة — alph
