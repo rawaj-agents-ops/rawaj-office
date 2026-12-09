@@ -1,6 +1,6 @@
 # Shorts index
 
-آخر تحديث: 2026-12-09 08:55 (القاهرة). كل شورت نزل على القناة، سطر واحد، الأحدث فوق.
+آخر تحديث: 2026-12-09 09:22 (القاهرة). كل شورت نزل على القناة، سطر واحد، الأحدث فوق.
 
 من فين جت الأرقام: التصنيفات (نوع الموضوع ونوع الهوك) للـ46 شورت من 29 نوفمبر لـ6 ديسمبر مأخوذة زي ما هي من تقرير AI Pulse عن الـ46 شورت (تصنيف من العنوان، أول فريم). الشورتس اللي نزلت بعد كده (d50 لحد الشورت الأخير) اتاخدت من state/published.md واتصنّفت على نفس السبعة أنواع ونفس أنواع الهوك الأربعة. أرقام الـviews والـengaged والـsubs في التقرير ده من قراءة YouTube Studio بتاريخ 7 ديسمبر 2026، 2:42 م القاهرة، ومفيش قراءة أحدث من ساعتها: الأرقام محتاجة قراءة جديدة من هالة، والخانات اللي مش مقروءة سايبها فاضية.
 
@@ -8,6 +8,7 @@
 
 | d-number | التاريخ | Short id | اللينك | العنوان | نوع الموضوع | نوع الهوك |
 |---|---|---|---|---|---|---|
+| 68 | 2026-12-09 | E7aleSahvTc | https://www.youtube.com/shorts/E7aleSahvTc | A PhD student asked Claude for Planet 9 and got a dwarf planet candidate | غير ذلك | شركة أول |
 | 67 | 2026-12-09 08:54 | EU30clDn1Ak | https://www.youtube.com/shorts/EU30clDn1Ak | Niantic Spatial built a model that turns phone video into maps for machines | إصدار موديل | شركة أول |
 | 66 | 2026-12-09 06:43 | 1auYRvuUp0s | https://www.youtube.com/shorts/1auYRvuUp0s | Samsung pays $14.5B cash for a cooling company | صفقة أو تمويل | شركة أول |
 | 65 | 2026-12-08 21:05 | tJhOZ2pAk0M | https://www.youtube.com/shorts/tJhOZ2pAk0M | Canva paused its AI in April. Today it shipped Cora | إصدار موديل | شركة أول |
