@@ -54,6 +54,15 @@ published: 2026-12-08
 confirmed / unclear: the product, the pilots and the source material are confirmed by Niantic Spatial's own post and MIT Technology Review. Every performance number (15x, 500x, the timings, 17 cm, 98%) is the company's own claim and must stay attributed to Niantic. Discrepancy to respect: MIT Technology Review says "about 25 times faster", the company post says 15x on average; use the company's 15x. Nothing here has been independently benchmarked.
 Short: EU30clDn1Ak (published 2026-12-09 08:54).
 
+ITEM 6
+headline: A PhD student's single prompt to Claude turned up a dwarf planet candidate in under five hours
+what happened: Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, gave Claude Fable 5.2 one prompt in early November: find Planet 9 in public datasets, and at minimum a new bright dwarf planet candidate. In just under five hours Claude wrote its own shift-and-stack search software, chose the crowded Milky Way band where large surveys rarely look, and found an unusually bright object sitting in public NASA TESS images from 2019. The object turns up again in TESS images from 2022 and 2023, then in the Zwicky Transient Facility survey, then at its predicted positions in Pan-STARRS images from 2010 to 2014, and finally in a Subaru telescope image that was not used to fit the orbit, exactly where predicted. Koblischke submitted the measurements to the Minor Planet Center. Separately, a team at MIT led by Te Han found the same object (they call it TESS TNO-2) in eight years of TESS images, in an arXiv preprint posted in November that has not been peer reviewed; Koblischke joined their paper as a co-author and the combined observations tightened the orbit fit about fourfold. The object is about 700 to 900 km across depending on how reflective the surface is, roughly one third of Pluto's diameter, around 20th by estimated size among known dwarf planets and candidates, and at its farthest nearly twice as far from the Sun as Pluto.
+source URL: https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data
+also: https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/
+published: 2026-12-08
+confirmed / unclear: VERIFIED as an event by Anthropic's own post (written by Koblischke) plus Scientific American. The object is a candidate, not a confirmed dwarf planet; the size depends on an unknown reflectivity (the MIT team quotes about 910 km at a lower albedo); the MIT paper is a preprint that has not been peer reviewed; "just under five hours" is Koblischke's own account. Say "candidate" and "the company says", never "discovered a new planet" as fact.
+Short: E7aleSahvTc (published 2026-12-09 09:20).
+
 ---
 ## CLOSED, do not use
 - California statewide OpenAI agreement: ChatGPT Enterprise, 50% usage discount, no monthly fee. Was d48. Closed 2026-12-07.
