@@ -1,6 +1,6 @@
 # Shorts index
 
-آخر تحديث: 2026-12-10 10:12 (القاهرة). كل شورت نزل على القناة، سطر واحد، الأحدث فوق.
+آخر تحديث: 2026-12-10 14:44 (القاهرة). كل شورت نزل على القناة، سطر واحد، الأحدث فوق.
 
 من فين جت الأرقام: التصنيفات (نوع الموضوع ونوع الهوك) للـ46 شورت من 29 نوفمبر لـ6 ديسمبر مأخوذة زي ما هي من تقرير AI Pulse عن الـ46 شورت (تصنيف من العنوان، أول فريم). الشورتس اللي نزلت بعد كده (d50 لحد الشورت الأخير) اتاخدت من state/published.md واتصنّفت على نفس السبعة أنواع ونفس أنواع الهوك الأربعة. أرقام الـviews والـengaged والـsubs في التقرير ده من قراءة YouTube Studio بتاريخ 7 ديسمبر 2026، 2:42 م القاهرة، ومفيش قراءة أحدث من ساعتها: الأرقام محتاجة قراءة جديدة من هالة، والخانات اللي مش مقروءة سايبها فاضية.
 
@@ -8,6 +8,7 @@
 
 | d-number | التاريخ | Short id | اللينك | العنوان | نوع الموضوع | نوع الهوك |
 |---|---|---|---|---|---|---|
+| 72 | 2026-12-10 13:00 | 4RMwWsQ9bT8 | https://www.youtube.com/shorts/4RMwWsQ9bT8 | ModelBest says a 15B phone model scored 123 of 126 on the CMO | إصدار موديل | شركة أول |
 | 71 | 2026-12-10 10:12 | tT69yvhWcDY | https://www.youtube.com/shorts/tT69yvhWcDY | Anthropic's Explore page lets you copy a coworker's artifact | سعر أو منتج | شركة أول |
 | 70 | 2026-12-10 08:30 | xKwvDe8hBSU | https://www.youtube.com/shorts/xKwvDe8hBSU | Every ChatGPT dot gets its own email address | سعر أو منتج | شركة أول |
 | 69 | 2026-12-09 17:45 | A4XcL19E9oM | https://www.youtube.com/shorts/A4XcL19E9oM | Google puts mini agents with their own email inside Chat and Docs | سعر أو منتج | شركة أول |
