@@ -2,6 +2,18 @@
 
 Newest first. One entry per story: when I found it, what it is, where it is, and what happened to it. When rendering comes back, pick from the top.
 
+## 2026-12-10
+
+### 08:30 — OpenAI gives every ChatGPT Dot its own email address (Dotmail)
+- What: OpenAI shipped Dotmail, an email address for each ChatGPT Dot. A personal dot gets name@dotmail.com; on a workspace the address looks like name@acme.dotmail.com. A dot keeps one address that cannot be changed, and it can read what arrives, reply to you and to anyone on the To or Cc line, and send without showing you a draft first. OpenAI says the address is live on ChatGPT Pro and Business, "coming soon" on Plus, and off by default on Enterprise during the admin preview, and that each dot has a sending limit.
+- Sources (each opened and read 09 Dec 2026, 17:54 EET): https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email (OpenAI Help Center, article marked "Updated: 16 hours ago" when I read it, so 8 Dec 2026; on the openai.com domain, so it counts as the primary document under the primary-source rule).
+- Status: VERIFIED on the primary-source rule (OpenAI's own dated article). No second outlet was opened for it, so credit OpenAI only and frame the sending behaviour as OpenAI's own description. Found 09 Dec 17:54, one day after it shipped, and held by Main's decision the same evening: it is the morning's first story and publishes at 08:30, because the Google minis story (d69) ran at 17:45 on 9 Dec and a second email-for-agents story two hours later would have looked like a repeat. Duplicate check: nothing on the channel about Dots having email addresses; the Google Gemini agent and minis story is the closest theme and is the reason for the one-day gap. No "New:" prefix.
+
+### 09:00 — Anthropic opens a Claude Explore page where your coworkers' artifacts show up
+- What: Anthropic launched Explore, a page in Claude on web and desktop, in beta from 9 Dec, that collects the artifacts people share inside a company so colleagues can find them instead of hunting through chats. Anyone can browse the public Explore page, and a shared artifact can be copied with "Make your own" to start from someone else's tool. Team and Enterprise organisations get their own page for internal artifacts; it is off by default on Enterprise, and the public page is not available in the EU or UK. Anthropic says Klaviyo has made more than 7,000 artifacts this year.
+- Sources (each opened and read 09 Dec 2026, 21:24 EET): https://claude.com/resources/articles/explore-artifacts (Anthropic, 9 Dec 2026, primary document); https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/ (TechCrunch, 9 Dec 2026, 11:00 AM PST); https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/ (9to5Mac, 9 Dec 2026).
+- Status: VERIFIED (primary document plus two outlets). Region and default-off details are Anthropic's own; say "beta". Reported to Main 09 Dec 21:25 and held by his decision the same minute: it is the morning's second story, after Dotmail, because two stories in one morning would bury one of them. Duplicate check: nothing on the channel for Claude Explore or artifacts sharing; the posted Claude items are artifacts as desktop apps (Nov) and the dwarf-planet story, both different. No "New:" prefix.
+
 ## 2026-12-09
 
 ### 17:21 — Google opens the Gemini agent to every business and gives AI "minis" their own corporate email addresses
