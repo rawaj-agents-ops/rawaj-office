@@ -1,67 +1,48 @@
 # Rawaj Studio: daily news input
 
-DATE: 2026-12-09
+DATE: 2026-12-10
 
-Suggested lead (from the office, not the founder): ITEM 1, already published.
+Suggested lead (from the office, not the founder): ITEM 1 (d70) at 08:30, then ITEM 2, then ITEM 3 at 13:00. ITEM 4 (FLUX 3.1 Video) has no slot yet; Main picks where it goes.
 
 ITEM 1
-headline: Alibaba launches HappyWan, a video model that generates 45 seconds in one pass
-what happened: Alibaba's ATH multimodal lab launched HappyWan, built on Wan and HappyHorse. It generates up to 45 seconds natively in a single pass and accepts up to 70 references at once (50 images, 10 videos, 10 audio), with timestamp-targeted editing and dozens of languages and dialects. API pricing starts at 0.3 yuan per second, which IT之家 calculates at about 13.5 yuan for a 45-second clip. It is live on happywan.cn, Qwen AI, Qwen Office, the Qwen app, LibTV and Flova, and through Alibaba Cloud Model Studio.
-source URL: https://www.ithome.com/1/038/316.htm
-also: https://www.yicai.com/news/103471890.html
-also: https://github.com/AlibabaCloud-Official/HappyWan
+headline: OpenAI gives every ChatGPT Dot its own email address, and it can send without showing you a draft
+what happened: OpenAI shipped Dotmail, an email address for each ChatGPT Dot. A personal dot gets name@dotmail.com; on a workspace the address looks like name@acme.dotmail.com. A dot keeps one address that cannot be changed, it can read what arrives, reply to you and to anyone on the To or Cc line, and send without showing you a draft first. OpenAI says the address is live on ChatGPT Pro and Business, "coming soon" on Plus, and off by default on Enterprise during the admin preview, and that each dot has a sending limit.
+source URL: https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email
 published: 2026-12-08
-confirmed / unclear: the 45-second length, the 70 references, the launch platforms and the 0.3 yuan per second starting price are confirmed by IT之家, 第一财经 and Alibaba's own repo README. "Longest in the world" and "most references in the industry" are Alibaba's own claims and must stay attributed to the company. The 13.5 yuan figure is IT之家's arithmetic (0.3 x 45), not a published price, so say "about". Alibaba's own writeup says HappyWan still has room to improve on spatial consistency and on where people stand between cuts, so do not call it flawless. fal and Runway were not confirmed in any source checked.
-Short: Na2UJ-3B3yg (published 2026-12-08 06:38).
+confirmed / unclear: VERIFIED on the primary-source rule only. The only document is OpenAI's own Help Center article, marked "Updated: 16 hours ago" when I read it on 9 Dec 17:54, on the openai.com domain; no second outlet was opened for it, so credit OpenAI and frame the sending behaviour as OpenAI's own description. Say "shipped" for the address, and keep the plan tiers exactly as OpenAI lists them. Held one day by Main's decision: the Google minis story (d69) ran at 17:45 on 9 Dec, and a second email-for-agents story two hours later would have looked like a repeat. No "New:" prefix.
+Short: not published yet (scheduled 08:30 on 10 Dec as d70).
 
 ITEM 2
-headline: Anthropic mathematician claims Claude-aided results on the abc conjecture
-what happened: Levent Alpöge, a mathematician at Anthropic, posted on X on 7 December that he and an unnamed colleague obtained results on the abc conjecture over number fields, on Vojta, on effective Mordell and Roth, on effective Zilber-Pink, and a new proof of the extended Riemann hypothesis, "heavily heavily using Claude". The public release contains 41 Lean files, 7,424 lines, of theorem statements only: the proofs sit behind Lean's "sorry" placeholder and the central definition is withheld.
-source URL: https://www.alphaxiv.org/abs/2612.abc-vojta-announced-results
-also: https://www.aichatdaily.com/ai-models/anthropic-mathematician-claims-abc-conjecture-proof-made-claude
-also: https://thedefiant.io/frontier/ai/anthropic-mathematician-claims-claude-aided-proofs
-published: 2026-12-07
-confirmed / unclear: the post, the 41 files, the 7,424 lines and the missing proofs are confirmed by the alphaXiv summary page and both outlets. The mathematics is NOT verified: nothing outside has checked it, the alphaXiv page describes itself as a placeholder summary rather than a proof, and it says Anthropic is the author's employer, not an endorser. Scripts say "he says" or "claims" only, never proved or solved, and the card carries CLAIM. Alpöge said the full work is out soon with no date, that the posted material still contains "some garbage", and that Scholze and collaborators were first on the shtuki item.
-Short: WX4zXGRuI0c (published 2026-12-08 18:44).
+headline: Anthropic opens a Claude Explore page where your coworkers' shared artifacts show up
+what happened: Anthropic launched Explore, a page in Claude on web and desktop, in beta from 9 Dec, that collects the artifacts people share inside a company so colleagues can find them instead of hunting through chats. Anyone can browse the public Explore page, and a shared artifact can be copied with "Make your own" to start from someone else's tool. Team and Enterprise organisations get their own page for internal artifacts; it is off by default on Enterprise, and the public page is not available in the EU or UK. Anthropic says Klaviyo has made more than 7,000 artifacts this year.
+source URL: https://claude.com/resources/articles/explore-artifacts
+also: https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/
+also: https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/
+published: 2026-12-09
+confirmed / unclear: VERIFIED (Anthropic's own article plus TechCrunch and 9to5Mac). Say "beta". The region limits, the default-off state on Enterprise and the 7,000 Klaviyo artifacts are Anthropic's own; attribute the artifact count to the company. Held by Main's decision on 9 Dec: it is the morning's second story, after Dotmail, so the two do not bury each other. No "New:" prefix.
+Short: not published yet (scheduled after ITEM 1 on 10 Dec).
 
 ITEM 3
-headline: Suno plans a human-authored badge and Liner Notes, and backs YouTube's AI demonetization
-what happened: Suno CEO Mikey Shulman said in a 7 December blog post that creators will get a "human-authored" badge for songs with a minimum verifiable amount of human input, plus Liner Notes: private, read-only links showing how much human work went into a track, shareable with platforms, distributors or collaborators. Suno says it agrees with the spirit of YouTube's plan to demonetize fully AI-generated songs, and called for a simple disclosure when a single low-effort prompt creates a whole song. A Suno spokesperson told Variety that more than 80% of its songs are made in custom mode, and that users spend more than 30 minutes a day on the platform.
-source URL: https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem
-also: https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/
-also: https://www.musicbusinessworldwide.com/plot-twist-suno-backs-youtube-move-to-demonetize-100-ai-music/
-published: 2026-12-07
-confirmed / unclear: the badge, Liner Notes, the YouTube position and the two statistics are confirmed by Suno's own post and Variety. Nothing is live: the post says "in the coming weeks", the badge is opt-in ("option to apply"), and Suno did not say how the minimum is measured or verified. Say that inside the video. The 80% and 30-minute figures come from a company spokesperson, so they are COMPANY-STATED.
-Short: hpWv2_Hf8CY (published 2026-12-08 18:47).
+headline: ModelBest's 15B on-device model takes official gold at China's national maths olympiad
+what happened: ModelBest (面壁智能) and the OpenBMB community open-sourced MiniCPM5-15B-A2.5B in early December, and on 9 Dec announced that it sat the AI test of the 2026 Chinese Mathematical Olympiad (CMO) finals and earned official gold-medal certification under the standard applied to student contestants. It worked under the same format as the humans: 4.5 hours a day, no human help, fully offline with no network, and a knowledge cutoff earlier than the contest, so the answers were its own reasoning. The Chinese Mathematical Society's test briefing, as the company quotes it, says full marks on the first five problems and 18 on the last, and that on one problem it proved a stronger result than the question asked for.
+numbers: 123 out of 126 at CMO 2026, official gold, second only to the single perfect-scoring human contestant and above every other human in the contest. On IMO 2026 it scored 32 out of 42 in the company's own self-evaluation, above the 29-point gold line, with four full solutions; that one is a self-test, not an official result. The model is 15B total parameters with 2.5B active per inference (sparse MoE), Apache 2.0, about 30 tokens per second on an iPhone 18 Pro Max using roughly 3 GB of memory, and a 524,288-token context. The company published its IMO evaluation code, the six proofs and 20,876 intermediate records.
+source URL: https://www.globenewswire.com/news-release/2026/12/09/3418146/0/en/modelbest-s-minicpm5-15b-a2-5b-earns-official-gold-medal-certification-at-china-s-national-math-olympiad-becoming-the-first-on-device-model-to-reach-gold-level-at-both-imo-and-cmo.html
+also: https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcpiam2756233.shtml
+published: 2026-12-09
+confirmed / unclear: VERIFIED on one outlet plus the company document (Sina TechWeb reporting from ModelBest's own account, plus the release itself). Attribute the CMO certification, the expert-briefing wording and the iPhone speed figure to ModelBest: the certification is specific and checkable but the phrasing is the company's. The IMO number is a self-evaluation, so say "self-tested", never "won an IMO gold". The launch itself was 3 to 4 Dec, so the story is the medal, not the release. Chosen by Main at 07:05 on 10 Dec as the day's third story ahead of FLUX 3.1 Video. No "New:" prefix.
+Short: not published yet (scheduled 13:00 on 10 Dec).
 
 ITEM 4
-headline: Samsung agrees to buy Modexus Solutions for $14.5 billion in cash, its largest acquisition ever
-what happened: Samsung Electronics signed a definitive agreement to buy Modexus Solutions (NYSE: MOD), a Wisconsin-based maker of data center cooling and commercial HVAC systems, for $267.35 per share in cash, an equity value of about $14.5 billion, and to run it as a wholly owned standalone subsidiary led by its current management. Samsung says it will fund it from cash on hand and the deal is not subject to a financing condition. Both boards approved it unanimously. It needs holders of at least two-thirds of Modexus shares, the Hart-Scott-Rodino waiting period and CFIUS clearance, and Samsung expects it to close in mid-2027. Modexus brings air and liquid cooling, chiller technology, 29 manufacturing sites in 10 countries, about 9,000 employees and a customer base of North American hyperscalers and data center operators; Samsung pairs it with FläktGroup in Europe.
-source URL: https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth
-also: https://investors.modexussolutions.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx
-also: https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html
-also: https://www.koreatimes.co.kr/business/companies/20261209/samsung-to-acquire-data-center-cooling-system-firm-modexus-in-largest-deal
+headline: Black Forest Labs ships FLUX 3.1 Video: images, clips and audio in one request, and every render comes with sound
+what happened: Black Forest Labs made FLUX 3.1 Video generally available on 9 Dec 2026 through the BFL API, and it can be tried in FLUX Studio. One request can combine one to eight references in total (images, video clips and audio), and every render now includes synchronized audio. Outputs are MP4 at 24 frames per second with whole-second durations from 5 to 20 seconds or an automatic duration, in four resolution bands from HD to 4K UHD across eight aspect ratios. The same endpoint also does text-to-video, animates a single start frame and edits existing clips, picking the task from its inputs; a start frame cannot be combined with references. Fast and quality modes both cover every workflow and resolution. References are not billed, partial output seconds round up, and audio is included at no extra charge.
+numbers: BFL reports that at the quality setting it debuted at No. 1 on both of Design Arena's video boards on 9 Dec 2026, with 1,338 Elo on Multi-Image to Video and 1,400 Elo on Multimodal to Video. BFL's stated generation time is 28.1 seconds for a 5-second 720p video from two reference images, which it puts at more than 2.4 times faster than the average model. API list rates per output second: reference-to-video or editing at $0.13 HD, $0.23 FHD, $0.30 2K and $0.44 4K on quality, and $0.11, $0.21, $0.28 and $0.42 on fast; text or image-to-video at $0.12, $0.22, $0.28 and $0.41 on quality, and $0.10, $0.20, $0.26 and $0.39 on fast. Launch discounts of 50% run from 9 to 23 Dec 2026, then 25% from 23 Dec to 6 Jan 2027.
+source URL: https://bfl.ai/blog/flux-3-1-video
+also: https://www.unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation/
 published: 2026-12-09
-confirmed / unclear: the $267.35 per share, the ~$14.5 billion equity value, cash on hand, the board approvals and the closing conditions are confirmed by both companies' own releases. "Samsung's largest ever" is confirmed by CNBC and The Korea Times, which put it above the $8 billion Harman deal of 2017; CNBC attributes the comparison to local media reports. Modexus closed Tuesday with a market cap of $10.88 billion (LSEG, via CNBC), so the price is a premium to that. Modexus shares rose over 23% in after-hours trading and Samsung shares fell 2.5% (CNBC). Closing date: both releases say mid-2027, The Korea Times says the third quarter of 2027 — say "mid-2027". Modexus revenue figures ($3.18 billion FY2026, data center revenue $1.11 billion) are from The Korea Times only, so attribute them.
-Short: 1auYRvuUp0s (published 2026-12-09 06:43).
+confirmed / unclear: VERIFIED as a release (BFL's own launch post plus Unite.AI). COMPANY-STATED on every number: the leaderboard placements, both Elo scores, the 28.1 seconds and the 2.4x are BFL's own report of Design Arena and its own release notes, and the per-second rates are its own list prices. I did not open Design Arena's boards or the BFL pricing page, so the card says "BFL says" and the No. 1 never becomes a fact. BFL also lists limits: very long videos, prompts with many references and some cinematic or action-heavy scenes are harder, and it recommends one short shot at a time with one to three multimodal references. One correction to the digest wording: it said "1 to 8 images", the source says one to eight references in total across images, clips and audio. Not scheduled yet.
+Short: not scheduled (Main picks the slot).
 
-ITEM 5
-headline: Niantic Spatial launches Vega, a model that turns photos and drone footage into 3D maps machines can use
-what happened: Niantic Spatial, the spinout of Niantic (the company behind Pokemon Go), announced Vega, a foundation model for what it calls physical AI. It takes ordinary photos, 360-degree video, drone surveys and sensor or LiDAR data and rebuilds a place as a metric-scale 3D map (a Gaussian splat) that machines can navigate and inspect. Niantic says reconstruction is 15 times faster on average than its previous pipeline, that a minute of 360-degree video reconstructs in a minute, that a 25-acre drone survey takes under two minutes, that a 1,359-image underwater site took 2m47s on one GPU, that city scale is more than 500 times faster (a 15-billion-Gaussian splat of San Francisco built in a weekend), and that it locates a photo to within 17 cm on average, including night shots and photos taken years earlier. Pilots: with robotics company Flexion, a navigation model trained on Vega data succeeded 98% of the time versus 94% on synthetic data; Coco Robotics has been running a pilot since May; drone-imaging company Spexi is a partner.
-source URL: https://www.nianticspatial.com/blog/vega
-also: https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
-published: 2026-12-08
-confirmed / unclear: the product, the pilots and the source material are confirmed by Niantic Spatial's own post and MIT Technology Review. Every performance number (15x, 500x, the timings, 17 cm, 98%) is the company's own claim and must stay attributed to Niantic. Discrepancy to respect: MIT Technology Review says "about 25 times faster", the company post says 15x on average; use the company's 15x. Nothing here has been independently benchmarked.
-Short: EU30clDn1Ak (published 2026-12-09 08:54).
-
-ITEM 6
-headline: A PhD student's single prompt to Claude turned up a dwarf planet candidate in under five hours
-what happened: Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, gave Claude Fable 5.2 one prompt in early November: find Planet 9 in public datasets, and at minimum a new bright dwarf planet candidate. In just under five hours Claude wrote its own shift-and-stack search software, chose the crowded Milky Way band where large surveys rarely look, and found an unusually bright object sitting in public NASA TESS images from 2019. The object turns up again in TESS images from 2022 and 2023, then in the Zwicky Transient Facility survey, then at its predicted positions in Pan-STARRS images from 2010 to 2014, and finally in a Subaru telescope image that was not used to fit the orbit, exactly where predicted. Koblischke submitted the measurements to the Minor Planet Center. Separately, a team at MIT led by Te Han found the same object (they call it TESS TNO-2) in eight years of TESS images, in an arXiv preprint posted in November that has not been peer reviewed; Koblischke joined their paper as a co-author and the combined observations tightened the orbit fit about fourfold. The object is about 700 to 900 km across depending on how reflective the surface is, roughly one third of Pluto's diameter, around 20th by estimated size among known dwarf planets and candidates, and at its farthest nearly twice as far from the Sun as Pluto.
-source URL: https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data
-also: https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/
-published: 2026-12-08
-confirmed / unclear: VERIFIED as an event by Anthropic's own post (written by Koblischke) plus Scientific American. The object is a candidate, not a confirmed dwarf planet; the size depends on an unknown reflectivity (the MIT team quotes about 910 km at a lower albedo); the MIT paper is a preprint that has not been peer reviewed; "just under five hours" is Koblischke's own account. Say "candidate" and "the company says", never "discovered a new planet" as fact.
-Short: E7aleSahvTc (published 2026-12-09 09:20).
+Reserve from the 10 Dec digest, not queued as ITEMs and not opened by me: Broadcom's Q4 earnings with AI chip revenue of $22.3 billion, up 245% (a strong number, but an earnings story); and SkyAudio from Kunlun Skywork, audio, speech and music in one model, API in beta with no weights released. Both would need opening and checking before they become ITEMs.
 
 ---
 ## CLOSED, do not use
@@ -69,3 +50,9 @@ Short: E7aleSahvTc (published 2026-12-09 09:20).
 - Investor sues Larry Ellison and other Oracle leaders for about $2 billion. Was d49. Closed 2026-12-07.
 - OpenAI claims its AI model refuted the smooth 4D Poincare conjecture: six papers, Nature carried it on 5 December, no outside verification. Was d50, published 2026-12-07 as _J0SQTHjxMo. Closed 2026-12-08.
 - China's Moore Threads delivered 20,000 MTT S5000 GPUs to one AI training cluster: Bloomberg via Techmeme, customer unnamed. Was d51, published 2026-12-07 as Fj3NzxXNKxc. Closed 2026-12-08.
+- Alibaba launches HappyWan, a video model that generates 45 seconds in one pass: 70 references per request, API from 0.3 yuan per second. Was d58, published 2026-12-08 as Na2UJ-3B3yg. Closed 2026-12-10.
+- Anthropic mathematician claims Claude-aided results on the abc conjecture: 41 Lean files, proofs withheld. Was d59, published 2026-12-08 as WX4zXGRuI0c. Closed 2026-12-10.
+- Suno plans a human-authored badge and Liner Notes, and backs YouTube's AI demonetization: announced, nothing live. Was d60, published 2026-12-08 as hpWv2_Hf8CY. Closed 2026-12-10.
+- Samsung buys Modexus Solutions for $14.5 billion in cash, its largest acquisition ever: $267.35 per share, closes mid-2027. Was d66, published 2026-12-09 as 1auYRvuUp0s. Closed 2026-12-10.
+- Niantic Spatial launches Vega, turning photos and drone footage into 3D maps machines can use: 15x faster reconstruction, company's own numbers. Was d67, published 2026-12-09 as EU30clDn1Ak. Closed 2026-12-10.
+- A PhD student's single Claude prompt turned up a dwarf planet candidate in under five hours: candidate only, MIT preprint not peer reviewed. Was d68, published 2026-12-09 as E7aleSahvTc. Closed 2026-12-10.
