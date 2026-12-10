@@ -8,7 +8,7 @@
 
 | d-number | التاريخ | Short id | اللينك | العنوان | نوع الموضوع | نوع الهوك |
 |---|---|---|---|---|---|---|
-| 74 | 2026-12-10 15:45 | f63fGDiSg54 | https://www.youtube.com/shorts/f63fGDiSg54 | Black Forest Labs buys mimic in a nine-figure deal | صفقة أو تمويل | شركة أول |
+| 74 | 2026-12-10 16:03 | f63fGDiSg54 | https://www.youtube.com/shorts/f63fGDiSg54 | Black Forest Labs buys mimic in a nine-figure deal | صفقة أو تمويل | شركة أول |
 | 72 | 2026-12-10 14:43 | 4RMwWsQ9bT8 | https://www.youtube.com/shorts/4RMwWsQ9bT8 | ModelBest says a 15B phone model scored 123 of 126 on the CMO | إصدار موديل | شركة أول |
 | 71 | 2026-12-10 10:12 | tT69yvhWcDY | https://www.youtube.com/shorts/tT69yvhWcDY | Anthropic's Explore page lets you copy a coworker's artifact | سعر أو منتج | شركة أول |
 | 70 | 2026-12-10 08:30 | xKwvDe8hBSU | https://www.youtube.com/shorts/xKwvDe8hBSU | Every ChatGPT dot gets its own email address | سعر أو منتج | شركة أول |
