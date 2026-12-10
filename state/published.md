@@ -5,6 +5,8 @@ Newest first. One line per Short, five fields separated by " | ":
 
 The rule is publish as soon as a Short is ready, not a daily batch. Every team member reads this file before their next turn, so nobody repeats a story or re-publishes one. meeting.html and meeting3d.html build their "آخر اللي نزل" list from this file, so keep the five fields exact and put the real link third.
 
+2026-12-10 10:12 | tT69yvhWcDY | https://www.youtube.com/shorts/tT69yvhWcDY | Anthropic's Explore page lets you copy a coworker's artifact | Klaviyo: 7,000+ artifacts this year
+2026-12-10 08:30 | xKwvDe8hBSU | https://www.youtube.com/shorts/xKwvDe8hBSU | Every ChatGPT dot gets its own email address | one address, cannot be changed
 2026-12-09 17:45 | A4XcL19E9oM | https://www.youtube.com/shorts/A4XcL19E9oM | Google puts mini agents with own email in Workspace | 10 days
 2026-12-09 09:20 | E7aleSahvTc | https://www.youtube.com/shorts/E7aleSahvTc | PhD student's Claude prompt found a dwarf planet candidate | under 5 hours
 2026-12-09 08:54 | EU30clDn1Ak | https://www.youtube.com/shorts/EU30clDn1Ak | Niantic turns phone video into machine maps | 15× faster
