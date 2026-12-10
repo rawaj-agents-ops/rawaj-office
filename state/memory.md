@@ -1,9 +1,4 @@
-3. Source tag in the first beat.
-4. One point per Short. A visual change every 2 to 3 s. No static card over about 4 s. Cut at sentence ends.
-5. End with "what it means for you" plus one call to action.
-6. Real deadlines only. No fake scarcity or fear. State the scale of a claim.
-7. Same intro, badges and slot every day. Keep the AI disclosure.
-8. Accuracy rules (tense, scope, attribution) stay above hook strength.
+stay above hook strength.
 
 ## 2026-11-30
 QA flagged: none. Summary: النهارده اشتغلنا على سيناريوهين ريلز/تيك توك من أخبار إنفيديا وجيجابايت، ومريم ما قدرتش تعمل QA لأن الموديلات المجانية فشلت.
@@ -54,3 +49,10 @@ QA flagged: none. Summary: نهارده اشتغلنا على سكربت واح�
 الأخبار اللي اشتغلنا عليها النهارده:
 - HappyWan من علي بابا: فيديو ٤٥ ثانية في ضربة وحدة، ٧٠ مرجع، ٠.٣ يوان/ثانية — IT之家، 第一财经، GitHub AlibabaCloud-Official/HappyWan
 - عالم رياضيات في Anthropic يدعي نتائج على猜想 abc بمساعدة Claude، البراهين مش مكتملة — alph
+
+## 2026-12-10
+QA flagged: none. Summary: ملخص النهارده: اشتغلنا على سكربتين (Dotmail و MiniCPM5) ومفيش QA اتعمل لأن الموديلات المجانية وقعت قبل المراجعة.
+
+الأخبار اللي اشتغلنا عليها النهارده:
+- Dotmail: OpenAI أطلقت إيمييل لكل "دوت" يبعـت من غير مسودة — المصدر: https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email
+- MiniCPM5: ModelBest حققت ذهبية أولمبياد الرياضيات ا

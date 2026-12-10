@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:19:00.847629+02:00",
+ "updated": "2026-12-10T08:49:42.754203+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -8,16 +8,18 @@
    "state": "done",
    "task": "daily report",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-09T08:44:00.180876+02:00",
-   "preview": "نهارده اشتغلنا على سكربت واحد لـ HappyWan، ومريم مقدرتش تعمل QA لأن الموديلات المجانية وقعت.  الأخبار اللي اشتغلنا عليها النهارده: - HappyWa"
+   "at": "2026-12-10T08:49:42.754203+02:00",
+   "preview": "ملخص النهارده: اشتغلنا على سكربتين (Dotmail و MiniCPM5) ومفيش QA اتعمل لأن الموديلات المجانية وقعت قبل المراجعة.  الأخبار اللي اشتغلنا عليها"
   },
   "content": {
+   "person": "Yousef",
+   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-09T16:19:00.847629+02:00",
-   "preview": "**سيناريو ٢ — صفقة سامسونج الكبرى (٢٥-٣٠ ثانية)**  **هوك (٠-٢ ث):** \"سامسونج تشتري شركة تبريد بـ ١٤.٥ مليار دولار.. أكبر صفعة في تاريخها! لي"
+   "at": "2026-12-10T08:49:42.754203+02:00",
+   "preview": "**سكربت 1 — Dotmail (القصة الرئيسية، مجدولة ٠٨:٣٠)**  **الهدف:** ٢٠-٤٥ ثانية | **الهوك:** ثانية ٠-٢   **اللغة:** عامية مصرية | **المصدر الوح"
   },
   "qa": {
    "flagged": [],
@@ -27,7 +29,7 @@
    "state": "failed",
    "task": "review",
    "model": null,
-   "at": "2026-12-09T08:44:00.180876+02:00",
+   "at": "2026-12-10T08:49:42.754203+02:00",
    "preview": ""
   }
  }
