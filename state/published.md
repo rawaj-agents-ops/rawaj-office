@@ -5,7 +5,7 @@ Newest first. One line per Short, five fields separated by " | ":
 
 The rule is publish as soon as a Short is ready, not a daily batch. Every team member reads this file before their next turn, so nobody repeats a story or re-publishes one. meeting.html and meeting3d.html build their "آخر اللي نزل" list from this file, so keep the five fields exact and put the real link third.
 
-2026-12-11 08:35 | vRNOfe0Yi3o | https://www.youtube.com/shorts/vRNOfe0Yi3o | OpenAI and Anthropic commit $100M each to SF housing | $100M each
+2026-12-11 08:31 | vRNOfe0Yi3o | https://www.youtube.com/shorts/vRNOfe0Yi3o | OpenAI and Anthropic commit $100M each to SF housing | $100M each
 2026-12-10 16:03 | f63fGDiSg54 | https://www.youtube.com/shorts/f63fGDiSg54 | Black Forest Labs buys robotics startup mimic | nine figures, price undisclosed (BFL's claim)
 2026-12-10 14:43 | 4RMwWsQ9bT8 | https://www.youtube.com/shorts/4RMwWsQ9bT8 | ModelBest says a 15B phone model scored 123 of 126 on the CMO | 123 of 126
 2026-12-10 10:12 | tT69yvhWcDY | https://www.youtube.com/shorts/tT69yvhWcDY | Anthropic's Explore page lets you copy a coworker's artifact | Klaviyo: 7,000+ artifacts this year
