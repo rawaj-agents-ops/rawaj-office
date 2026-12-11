@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:25:39.840215+02:00",
+ "updated": "2026-12-11T16:11:04.479979+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -16,8 +16,8 @@
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-10T16:25:39.840215+02:00",
-   "preview": "**سكربت ١ — Claude Explore (القصة التانية، مجدولة بعد Dotmail)**   **الهدف:** ٢٠-٤٥ ثانية | **الهوك:** ثانية ٠-٢   **اللغة:** عامية مصرية | "
+   "at": "2026-12-11T16:11:04.479979+02:00",
+   "preview": "# سكربت ١ — OpenAI و Anthropic يموّلوا إسكان سان فرانسيسكو (d73)  **الهدف:** ٣٠ ثانية | **الهوك:** ٠-٢ ثانية | **اللغة:** عامية مصرية  ---  "
   },
   "qa": {
    "flagged": [],
