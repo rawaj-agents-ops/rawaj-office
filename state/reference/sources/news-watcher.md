@@ -1,3 +1,6 @@
+[1] news-watcher.md?z=203371568 — raw.githubusercontent.com
+https://raw.githubusercontent.com/rawaj-agents-ops/rawaj-office/main/state/reference/sources/news-watcher.md?z=203371568
+
 # Sources: news watcher
 
 Lane: story selection and verification for the AI news watch behind @aipulse30s.
@@ -119,3 +122,13 @@ There is **no list of five companies**. Main confirmed on 2026-12-06 18:51 that 
 The real rule: company and model news, meaning products, pricing, results, deals, named-company legal actions, and breaches. **Any named company in those categories qualifies.** Apple, Amazon, xAI, Alibaba and others are inside the beat on the same terms as OpenAI or Google. What stays out is policy and government, and unconfirmed material: rumours, leaked plans, "weighs" and "explores" reporting are not product news and are not sent.
 
 The official newsrooms listed above stay the fastest primary source for the companies that have one; a company without a listed newsroom needs an outlet plus a document, or two outlets.
+
+## Selection test since 2026-12-11 10:48 (Main, from real Studio stayed-to-watch numbers)
+
+Before a story is proposed, answer one question: **can the viewer picture this happening in their hand or in their day?** An email inside Chat, a tool they use, an app on their phone: yes. A number on a dashboard, or a company putting money into a city: no.
+
+The numbers behind it, last six Shorts stayed-to-watch: d69 5.4%, d70 9.1%, d71 6.4%, d74 6.0%; d72 1.5% (MiniCPM5, 123 of 126 on a benchmark) and d73 1.4% (OpenAI and Anthropic funding a San Francisco housing pool). Execution was not the difference: the two that died are the two the viewer could not picture happening to them. d72's remaining viewers watched 35 of 56 seconds, so the body held and the hook did not stop anyone.
+
+- A story that fails this test is **not proposed**, even when it is big, verified or exclusive.
+- Borderline: send it with one line saying why it is picturable, and Main decides.
+- It sits on top of the existing rules, not instead of them: verification, scope, no repeats and the format rule all still apply.
