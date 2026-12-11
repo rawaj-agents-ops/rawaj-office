@@ -25,16 +25,16 @@ confirmed / unclear: VERIFIED (Google's own dated post plus Android Authority, b
 Short: not published yet (scheduled 13:00 on 11 Dec as d75).
 
 ITEM 3
-headline: Instinct moves into Google Messages on Android and gets its own app
-what happened: Instinct, the assistant that has worked inside Apple's iMessage, is expanding on three fronts, its CEO Noah Shinn told Bloomberg: a standalone app for the first time, support inside Google's Messages app on Android through RCS for Business, and DoorDash and Fandango added as services it can use. TechCrunch reports the Google Messages support is live first in the US with a global rollout planned, and that users keep the same memory, connected accounts and tasks as they move between messaging apps.
-numbers: a $10 billion valuation from September 2026, about 30 employees, still invite-only for new users, millions of active users. Shinn says the service stays free, that within 12 to 18 months serving a user will cost "practically negligible", and that revenue-share deals with commerce partners could produce commissions of 20% to 30% per transaction.
-source URL: https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/
-also: https://www.bloomberglinea.com.br/tech/agente-de-ia-instinct-se-expande-para-android-e-tera-seu-proprio-aplicativo/
+headline: Apple's HomeView 27.3 puts ChatGPT, Claude and Gemini on the home hub's screen (d76)
+what happened: Apple released HomeView Software 27.3 on 10 Dec 2026, the first major update to the HomeView home hub, and it adds a "conversational apps" category alongside the audio and video ones. An iPhone app that supports CarPlay and is classed as conversational now appears automatically on the HomeView screen once the hub is updated and the paired iPhone is on iOS 27.3 or later. 9to5Mac reports the AI apps are essentially CarPlay apps resized for the HomeView, and MacRumors reports the interface is the same as CarPlay with voice-only input.
+numbers: the assistant apps named by the two outlets include ChatGPT, Gemini and Claude; the news desk's entry lists seven in total (ChatGPT, Gemini, Grok, Claude, Copilot, Muse and Perplexity). The paired iPhone must be on iOS 27.3 or later. The same update adds a Soundscapes app and fixes Siri control of HomeKit locks and garage doors after camera authentication.
+source URL: https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/
+also: https://www.macrumors.com/2026/12/10/homeview-27-3-features/
 published: 2026-12-10
-confirmed / unclear: VERIFIED (Bloomberg and TechCrunch; I opened the TechCrunch piece on 11 Dec 06:29 EET, and the Bloomberg interview details come from the news desk's entry in state/reference/stories-found.md, commit c2402eb2). Every figure is the CEO speaking to Bloomberg, so attribute it, and do not present the $10 billion valuation as current, because it dates from September. One thing for Main: this is the assistant platform this channel's own agent runs on, so whether the channel covers it is his call.
-Short: not scheduled.
+confirmed / unclear: VERIFIED on two independent outlets, both opened by me on 11 Dec 06:31 EET. Apple's own release notes were opened by neither of us, so the feature list rests on 9to5Mac and MacRumors, and a script that names all seven apps should credit the outlets rather than Apple. Main assigned it as d76 at 06:29 on 11 Dec and sent it to the reviewer.
+Short: not published yet (d76 assigned, no slot time yet).
 
-Reserve from the 11 Dec digest, not queued as ITEMs and not opened by me: Apple HomeView 27.3 putting ChatGPT, Gemini, Claude, Grok, Copilot, Muse and Perplexity on the home hub's screen (voice only, no wake word, paired iPhone on iOS 27.3+); Claude Duet out of research preview in 150+ countries on Pro, Max, Ultra and Team, not in the EEA, UK or Switzerland; Meta Edits Plus at $4.99 a month with 200GB, which the digest marks single-sourced on the price. Each needs opening and checking before it becomes an ITEM.
+Reserve from the 11 Dec digest, not queued as ITEMs and not opened by me: Claude Duet out of research preview in 150+ countries on Pro, Max, Ultra and Team, not in the EEA, UK or Switzerland; Meta Edits Plus at $4.99 a month with 200GB, which the digest marks single-sourced on the price. Each needs opening and checking before it becomes an ITEM.
 
 Still open from 10 Dec, not published: FLUX 3.1 Video from Black Forest Labs (9 Dec), logged in stories-archive-2026-12-10.md with BFL's leaderboard and per-second pricing claims. It was ITEM 4 on 10 Dec and never got a slot.
 
@@ -48,6 +48,7 @@ Still open from 10 Dec, not published: FLUX 3.1 Video from Black Forest Labs (9 
 - Anthropic opens a Claude Explore page for artifacts shared inside a company: beta, public page not in the EU or UK. Was d71, published 2026-12-10 as tT69yvhWcDY. Closed 2026-12-11.
 - ModelBest's 15B on-device model takes official gold at China's maths olympiad: 123 of 126, IMO figure self-tested. Was d72, published 2026-12-10 as 4RMwWsQ9bT8. Closed 2026-12-11.
 - Black Forest Labs buys robotics startup mimic in a nine-figure deal: price undisclosed, over $100M by BFL's own wording. Was d74, published 2026-12-10 as f63fGDiSg54. Closed 2026-12-11.
+- Instinct moves into Google Messages and gets its own app: REJECTED by Main on 11 Dec 06:29, permanent. Instinct never appears on the channel, because the channel runs on Instinct itself, so a Short about it is self-promotion rather than news. Do not raise it again. Closed 2026-12-11.
 - Alibaba launches HappyWan, a video model that generates 45 seconds in one pass: 70 references per request, API from 0.3 yuan per second. Was d58, published 2026-12-08 as Na2UJ-3B3yg. Closed 2026-12-10.
 - Anthropic mathematician claims Claude-aided results on the abc conjecture: 41 Lean files, proofs withheld. Was d59, published 2026-12-08 as WX4zXGRuI0c. Closed 2026-12-10.
 - Suno plans a human-authored badge and Liner Notes, and backs YouTube's AI demonetization: announced, nothing live. Was d60, published 2026-12-08 as hpWv2_Hf8CY. Closed 2026-12-10.
