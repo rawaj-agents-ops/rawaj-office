@@ -1,48 +1,42 @@
 # Rawaj Studio: daily news input
 
-DATE: 2026-12-10
+DATE: 2026-12-11
 
-Suggested lead (from the office, not the founder): ITEM 1 (d70) at 08:30, then ITEM 2, then ITEM 3 at 13:00. ITEM 4 (FLUX 3.1 Video) has no slot yet; Main picks where it goes.
+Suggested lead (from the office, not the founder): ITEM 1 (d73) at 08:30, then ITEM 2 (d75) at 13:00. ITEM 3 is the overnight story and has no slot yet.
 
 ITEM 1
-headline: OpenAI gives every ChatGPT Dot its own email address, and it can send without showing you a draft
-what happened: OpenAI shipped Dotmail, an email address for each ChatGPT Dot. A personal dot gets name@dotmail.com; on a workspace the address looks like name@acme.dotmail.com. A dot keeps one address that cannot be changed, it can read what arrives, reply to you and to anyone on the To or Cc line, and send without showing you a draft first. OpenAI says the address is live on ChatGPT Pro and Business, "coming soon" on Plus, and off by default on Enterprise during the admin preview, and that each dot has a sending limit.
-source URL: https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email
-published: 2026-12-08
-confirmed / unclear: VERIFIED on the primary-source rule only. The only document is OpenAI's own Help Center article, marked "Updated: 16 hours ago" when I read it on 9 Dec 17:54, on the openai.com domain; no second outlet was opened for it, so credit OpenAI and frame the sending behaviour as OpenAI's own description. Say "shipped" for the address, and keep the plan tiers exactly as OpenAI lists them. Held one day by Main's decision: the Google minis story (d69) ran at 17:45 on 9 Dec, and a second email-for-agents story two hours later would have looked like a repeat. No "New:" prefix.
-Short: not published yet (scheduled 08:30 on 10 Dec as d70).
+headline: OpenAI and Anthropic each put $100 million into a $240 million San Francisco housing fund
+what happened: The two rivals announced on 10 Dec 2026 that they have committed $100 million each to the San Francisco Housing Catalyst Fund, a $240 million pool built to get housing that is already approved but cannot be financed into construction. The nonprofit Housing Accelerator Fund manages it. The other backers named by the SF Standard are Crankstart, the foundation of investor Michael Moritz, Rippleworks, and individual philanthropists. The San Francisco Chronicle reports the fund aims to help unlock 2,500 San Francisco homes in three years.
+numbers: $100 million each from OpenAI and Anthropic, a $240 million pool in total, and the Chronicle's 2,500-home target over three years. The news desk's fuller entry in stories-archive-2026-12-10.md adds a $30 million below-market first loan to Mercy Housing California's Alma Cove, a 100-unit senior project on Treasure Island, at least 20% of the capital earmarked for affordable housing, and a city on track to add fewer than 500 homes this year, a 30-year low; those details come from the SF Standard as the news desk read it on 10 Dec and I did not re-open them today.
+source URL: https://sfstandard.com/2026/12/10/anthropic-openai-san-francisco-housing-fund/
+also: https://www.sfchronicle.com/realestate/article/openai-anthropic-sf-housing-fund-22573318.php
+published: 2026-12-10
+confirmed / unclear: VERIFIED on two independent outlets, both opened by me on 11 Dec 06:29 EET: the $100 million each, the $240 million pool and the fund's name appear in both. Main's condition on this story stands: the hook carries the number a viewer feels, and nothing in it is addressed to ChatGPT or Claude users, because nothing changed for them.
+Short: not published yet (scheduled 08:30 on 11 Dec as d73).
 
 ITEM 2
-headline: Anthropic opens a Claude Explore page where your coworkers' shared artifacts show up
-what happened: Anthropic launched Explore, a page in Claude on web and desktop, in beta from 9 Dec, that collects the artifacts people share inside a company so colleagues can find them instead of hunting through chats. Anyone can browse the public Explore page, and a shared artifact can be copied with "Make your own" to start from someone else's tool. Team and Enterprise organisations get their own page for internal artifacts; it is off by default on Enterprise, and the public page is not available in the EU or UK. Anthropic says Klaviyo has made more than 7,000 artifacts this year.
-source URL: https://claude.com/resources/articles/explore-artifacts
-also: https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/
-also: https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/
-published: 2026-12-09
-confirmed / unclear: VERIFIED (Anthropic's own article plus TechCrunch and 9to5Mac). Say "beta". The region limits, the default-off state on Enterprise and the 7,000 Klaviyo artifacts are Anthropic's own; attribute the artifact count to the company. Held by Main's decision on 9 Dec: it is the morning's second story, after Dotmail, so the two do not bury each other. No "New:" prefix.
-Short: not published yet (scheduled after ITEM 1 on 10 Dec).
+headline: Google's Gemini Transcribe models now write YouTube's automatic captions, including on Shorts
+what happened: Google published two speech-to-text models on 10 Dec 2026, Gemini Transcribe Live 1 for real-time streaming and Gemini Transcribe 1 for pre-recorded audio, and said the updates are rolling out in the Gemini app and on YouTube. Android Authority reports they now power automatic captions on all compatible YouTube videos including Shorts, and that Chrome and Google Antigravity are next.
+numbers: Gemini Transcribe Live 1 covers 88 languages and Gemini Transcribe 1 covers 93, both detect the spoken language automatically, and both accept up to 1,000 custom terms. Transcribe 1 handles recordings up to 8 hours long with word-level timestamps, separates up to 8 speakers on recordings under 15 minutes, and Google says it processes audio about 30% faster than Gemini 3.5 Transcribe. Google reports that on Voice Arena, Transcribe Live 1 ranks first for streaming on both word error rate and entity accuracy and third for pre-recorded audio, and that on Artificial Analysis it reaches 2.6% streaming WER (third overall) while Transcribe 1 reaches 2.2% non-streaming WER, down from 2.6%.
+source URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+also: https://www.androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377/
+published: 2026-12-10
+confirmed / unclear: VERIFIED (Google's own dated post plus Android Authority, both opened by me on 11 Dec 06:29 EET). Every ranking, WER figure and speed gain is Google's own reporting, so say "Google says" and never state the number-one as fact. The morning digest also named Unite.AI as a second source; I did not open it, so it is not cited here.
+Short: not published yet (scheduled 13:00 on 11 Dec as d75).
 
 ITEM 3
-headline: ModelBest's 15B on-device model takes official gold at China's national maths olympiad
-what happened: ModelBest (面壁智能) and the OpenBMB community open-sourced MiniCPM5-15B-A2.5B in early December, and on 9 Dec announced that it sat the AI test of the 2026 Chinese Mathematical Olympiad (CMO) finals and earned official gold-medal certification under the standard applied to student contestants. It worked under the same format as the humans: 4.5 hours a day, no human help, fully offline with no network, and a knowledge cutoff earlier than the contest, so the answers were its own reasoning. The Chinese Mathematical Society's test briefing, as the company quotes it, says full marks on the first five problems and 18 on the last, and that on one problem it proved a stronger result than the question asked for.
-numbers: 123 out of 126 at CMO 2026, official gold, second only to the single perfect-scoring human contestant and above every other human in the contest. On IMO 2026 it scored 32 out of 42 in the company's own self-evaluation, above the 29-point gold line, with four full solutions; that one is a self-test, not an official result. The model is 15B total parameters with 2.5B active per inference (sparse MoE), Apache 2.0, about 30 tokens per second on an iPhone 18 Pro Max using roughly 3 GB of memory, and a 524,288-token context. The company published its IMO evaluation code, the six proofs and 20,876 intermediate records.
-source URL: https://www.globenewswire.com/news-release/2026/12/09/3418146/0/en/modelbest-s-minicpm5-15b-a2-5b-earns-official-gold-medal-certification-at-china-s-national-math-olympiad-becoming-the-first-on-device-model-to-reach-gold-level-at-both-imo-and-cmo.html
-also: https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcpiam2756233.shtml
-published: 2026-12-09
-confirmed / unclear: VERIFIED on one outlet plus the company document (Sina TechWeb reporting from ModelBest's own account, plus the release itself). Attribute the CMO certification, the expert-briefing wording and the iPhone speed figure to ModelBest: the certification is specific and checkable but the phrasing is the company's. The IMO number is a self-evaluation, so say "self-tested", never "won an IMO gold". The launch itself was 3 to 4 Dec, so the story is the medal, not the release. Chosen by Main at 07:05 on 10 Dec as the day's third story ahead of FLUX 3.1 Video. No "New:" prefix.
-Short: not published yet (scheduled 13:00 on 10 Dec).
+headline: Instinct moves into Google Messages on Android and gets its own app
+what happened: Instinct, the assistant that has worked inside Apple's iMessage, is expanding on three fronts, its CEO Noah Shinn told Bloomberg: a standalone app for the first time, support inside Google's Messages app on Android through RCS for Business, and DoorDash and Fandango added as services it can use. TechCrunch reports the Google Messages support is live first in the US with a global rollout planned, and that users keep the same memory, connected accounts and tasks as they move between messaging apps.
+numbers: a $10 billion valuation from September 2026, about 30 employees, still invite-only for new users, millions of active users. Shinn says the service stays free, that within 12 to 18 months serving a user will cost "practically negligible", and that revenue-share deals with commerce partners could produce commissions of 20% to 30% per transaction.
+source URL: https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/
+also: https://www.bloomberglinea.com.br/tech/agente-de-ia-instinct-se-expande-para-android-e-tera-seu-proprio-aplicativo/
+published: 2026-12-10
+confirmed / unclear: VERIFIED (Bloomberg and TechCrunch; I opened the TechCrunch piece on 11 Dec 06:29 EET, and the Bloomberg interview details come from the news desk's entry in state/reference/stories-found.md, commit c2402eb2). Every figure is the CEO speaking to Bloomberg, so attribute it, and do not present the $10 billion valuation as current, because it dates from September. One thing for Main: this is the assistant platform this channel's own agent runs on, so whether the channel covers it is his call.
+Short: not scheduled.
 
-ITEM 4
-headline: Black Forest Labs ships FLUX 3.1 Video: images, clips and audio in one request, and every render comes with sound
-what happened: Black Forest Labs made FLUX 3.1 Video generally available on 9 Dec 2026 through the BFL API, and it can be tried in FLUX Studio. One request can combine one to eight references in total (images, video clips and audio), and every render now includes synchronized audio. Outputs are MP4 at 24 frames per second with whole-second durations from 5 to 20 seconds or an automatic duration, in four resolution bands from HD to 4K UHD across eight aspect ratios. The same endpoint also does text-to-video, animates a single start frame and edits existing clips, picking the task from its inputs; a start frame cannot be combined with references. Fast and quality modes both cover every workflow and resolution. References are not billed, partial output seconds round up, and audio is included at no extra charge.
-numbers: BFL reports that at the quality setting it debuted at No. 1 on both of Design Arena's video boards on 9 Dec 2026, with 1,338 Elo on Multi-Image to Video and 1,400 Elo on Multimodal to Video. BFL's stated generation time is 28.1 seconds for a 5-second 720p video from two reference images, which it puts at more than 2.4 times faster than the average model. API list rates per output second: reference-to-video or editing at $0.13 HD, $0.23 FHD, $0.30 2K and $0.44 4K on quality, and $0.11, $0.21, $0.28 and $0.42 on fast; text or image-to-video at $0.12, $0.22, $0.28 and $0.41 on quality, and $0.10, $0.20, $0.26 and $0.39 on fast. Launch discounts of 50% run from 9 to 23 Dec 2026, then 25% from 23 Dec to 6 Jan 2027.
-source URL: https://bfl.ai/blog/flux-3-1-video
-also: https://www.unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation/
-published: 2026-12-09
-confirmed / unclear: VERIFIED as a release (BFL's own launch post plus Unite.AI). COMPANY-STATED on every number: the leaderboard placements, both Elo scores, the 28.1 seconds and the 2.4x are BFL's own report of Design Arena and its own release notes, and the per-second rates are its own list prices. I did not open Design Arena's boards or the BFL pricing page, so the card says "BFL says" and the No. 1 never becomes a fact. BFL also lists limits: very long videos, prompts with many references and some cinematic or action-heavy scenes are harder, and it recommends one short shot at a time with one to three multimodal references. One correction to the digest wording: it said "1 to 8 images", the source says one to eight references in total across images, clips and audio. Not scheduled yet.
-Short: not scheduled (Main picks the slot).
+Reserve from the 11 Dec digest, not queued as ITEMs and not opened by me: Apple HomeView 27.3 putting ChatGPT, Gemini, Claude, Grok, Copilot, Muse and Perplexity on the home hub's screen (voice only, no wake word, paired iPhone on iOS 27.3+); Claude Duet out of research preview in 150+ countries on Pro, Max, Ultra and Team, not in the EEA, UK or Switzerland; Meta Edits Plus at $4.99 a month with 200GB, which the digest marks single-sourced on the price. Each needs opening and checking before it becomes an ITEM.
 
-Reserve from the 10 Dec digest, not queued as ITEMs and not opened by me: Broadcom's Q4 earnings with AI chip revenue of $22.3 billion, up 245% (a strong number, but an earnings story); and SkyAudio from Kunlun Skywork, audio, speech and music in one model, API in beta with no weights released. Both would need opening and checking before they become ITEMs.
+Still open from 10 Dec, not published: FLUX 3.1 Video from Black Forest Labs (9 Dec), logged in stories-archive-2026-12-10.md with BFL's leaderboard and per-second pricing claims. It was ITEM 4 on 10 Dec and never got a slot.
 
 ---
 ## CLOSED, do not use
@@ -50,6 +44,10 @@ Reserve from the 10 Dec digest, not queued as ITEMs and not opened by me: Broadc
 - Investor sues Larry Ellison and other Oracle leaders for about $2 billion. Was d49. Closed 2026-12-07.
 - OpenAI claims its AI model refuted the smooth 4D Poincare conjecture: six papers, Nature carried it on 5 December, no outside verification. Was d50, published 2026-12-07 as _J0SQTHjxMo. Closed 2026-12-08.
 - China's Moore Threads delivered 20,000 MTT S5000 GPUs to one AI training cluster: Bloomberg via Techmeme, customer unnamed. Was d51, published 2026-12-07 as Fj3NzxXNKxc. Closed 2026-12-08.
+- OpenAI gives every ChatGPT Dot its own email address: one address per dot, it can send without showing a draft. Was d70, published 2026-12-10 as xKwvDe8hBSU. Closed 2026-12-11.
+- Anthropic opens a Claude Explore page for artifacts shared inside a company: beta, public page not in the EU or UK. Was d71, published 2026-12-10 as tT69yvhWcDY. Closed 2026-12-11.
+- ModelBest's 15B on-device model takes official gold at China's maths olympiad: 123 of 126, IMO figure self-tested. Was d72, published 2026-12-10 as 4RMwWsQ9bT8. Closed 2026-12-11.
+- Black Forest Labs buys robotics startup mimic in a nine-figure deal: price undisclosed, over $100M by BFL's own wording. Was d74, published 2026-12-10 as f63fGDiSg54. Closed 2026-12-11.
 - Alibaba launches HappyWan, a video model that generates 45 seconds in one pass: 70 references per request, API from 0.3 yuan per second. Was d58, published 2026-12-08 as Na2UJ-3B3yg. Closed 2026-12-10.
 - Anthropic mathematician claims Claude-aided results on the abc conjecture: 41 Lean files, proofs withheld. Was d59, published 2026-12-08 as WX4zXGRuI0c. Closed 2026-12-10.
 - Suno plans a human-authored badge and Liner Notes, and backs YouTube's AI demonetization: announced, nothing live. Was d60, published 2026-12-08 as hpWv2_Hf8CY. Closed 2026-12-10.
