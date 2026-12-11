@@ -9,6 +9,7 @@ Hard rules this lane works to (where the channel playbook is stricter, the playb
 - No symbol on a card unless the font is known to carry it (the arrow came out as an empty box; the card says "to").
 - The source strip names the source the claim comes from, not just the company, and a name the company did not name carries a REPORTED label with the outlets' names.
 - A claim on a card is in the voice at the same level of caution, and the other way round.
+- Every new model or company name gets the two-take ASR test before the render, and no file ships without its own segment transcribed on its own.
 
 1. YouTube Help, "Understand your YouTube content performance"
  URL: https://support.google.com/youtube/answer/12220281?hl=en
@@ -72,7 +73,7 @@ Hard rules this lane works to (where the channel playbook is stricter, the playb
 
 Not included: Shorts channels to study frame by frame. YouTube channel pages load but return no readable Shorts content to my tools, so I could not verify them. Needs a human or app view. Do not hand this study to an agent again (Main, 11 Dec 2026): it stays unverified until someone with app access reads it.
 
-## What d70 to d75 taught (written 11 December 2026)
+## What d70 to d77 taught (written 11 December 2026, updated the same evening)
 
 Fixed on real renders, with the rule each one left behind:
 
@@ -83,10 +84,11 @@ Fixed on real renders, with the rule each one left behind:
 5. End-card recap line. In the d76 render it went outside the frame on both sides; it was shortened and checked by eye.
 6. Source strip. It must name the source the claim comes from, not just the company: d74 became "Black Forest Labs · press release" because the nine-figure number is in the press release, not in the post. Matching rule: names the company did not name, like the apps HomeView shows, carry a REPORTED label with the outlets' names, never the company label.
 7. Card and voice carry the same level of caution. Any claim that shows on a card is in the voice with the same hedging, and the other way round.
+8. New model and company names. GPT-6.3 Astra was read as "Astro" for a whole segment, and the ASR is what caught it. The test that tells you whether a transcript can be trusted: record two short takes, one with the right name and one with the wrong one, and run the same ASR on both. If the tool separates them, its transcript is reliable enough to judge by; if both come back the same, the tool is blind on that name and cannot judge it. A name on its own is not evidence (Astra alone came back as "Hasta"). After the render, transcribe the segment on its own, not the whole file. When the name still will not read right, the name stays on the card only and the voice says "the new model"; before that, put the name in a sentence ("The model is called Astra."), which is what came out right. A wrong name in a video about a model is a wrong story, not a cosmetic detail.
 
 Still open, checked before every handoff:
 
 - TTS on numbers and names is not solved, only worked around by rewriting the line. The voice rule in channel-playbook 0.1 already demands full clarity on numbers and company names, so the check happens on the wav, not on the script: read the wav against the script line by line, and re-record rather than ship a wrong word.
 - Length: the two durations I logged from the channel are 52.8 s (d73) and 56.57 s (d75). Both came in under a minute.
 - The published minute is never guessed. d73 was logged at 08:35 and corrected to 08:31 the same morning; d75 was logged at 13:37 from the publish confirmation and is still waiting on Studio. Every row's minute comes from Studio or the publish confirmation, and a same-day correction is normal.
-- FLAG: I have no record in this lane of renderer-side fixes made between d70 and d75 beyond the seven above, which Main sent on 11 Dec. The render happens with حسن; anything else that was fixed has to be sent to me before it goes in this file.
+- FLAG: I have no record in this lane of renderer-side fixes made between d70 and d77 beyond the eight above, which Main sent on 11 Dec. The render happens with حسن; anything else that was fixed has to be sent to me before it goes in this file.
