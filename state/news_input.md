@@ -32,7 +32,7 @@ source URL: https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-m
 also: https://www.macrumors.com/2026/12/10/homeview-27-3-features/
 published: 2026-12-10
 confirmed / unclear: VERIFIED on two independent outlets, both opened by me on 11 Dec 06:31 EET. Apple's own release notes were opened by neither of us, so the feature list rests on 9to5Mac and MacRumors, and a script that names all seven apps should credit the outlets rather than Apple. Main assigned it as d76 at 06:29 on 11 Dec and sent it to the reviewer.
-Short: not published yet (d76 assigned, no slot time yet).
+Short: not published yet. Main assigned d76 and named 18:00 on 11 Dec as its slot, but not confirmed: the renderer is still working and may drop it if something bigger lands.
 
 Reserve from the 11 Dec digest, not queued as ITEMs and not opened by me: Claude Duet out of research preview in 150+ countries on Pro, Max, Ultra and Team, not in the EEA, UK or Switzerland; Meta Edits Plus at $4.99 a month with 200GB, which the digest marks single-sourced on the price. Each needs opening and checking before it becomes an ITEM.
 
