@@ -6,6 +6,9 @@ Hard rules this lane works to (where the channel playbook is stricter, the playb
 - Captions match the voice line for line. A caption that differs from the wav is a bug (item 9).
 - No setup and payoff. The hook is the news itself, never a setup that a later card resolves (channel-playbook section 0, 2026-12-07, bans story building; item 3 below is read inside that limit).
 - Rival Shorts channels are not studied frame by frame by an agent. See the note at the end.
+- No symbol on a card unless the font is known to carry it (the arrow came out as an empty box; the card says "to").
+- The source strip names the source the claim comes from, not just the company, and a name the company did not name carries a REPORTED label with the outlets' names.
+- A claim on a card is in the voice at the same level of caution, and the other way round.
 
 1. YouTube Help, "Understand your YouTube content performance"
  URL: https://support.google.com/youtube/answer/12220281?hl=en
@@ -71,7 +74,19 @@ Not included: Shorts channels to study frame by frame. YouTube channel pages loa
 
 ## What d70 to d75 taught (written 11 December 2026)
 
-- TTS still breaks on numbers and names. Main's digest on 11 Dec records "Dot" coming out as "dad". The voice rule in channel-playbook 0.1 already demands full clarity on numbers and company names, so the check happens on the wav, not on the script: read the wav against the script line by line before handoff, and re-record rather than ship a wrong word.
+Fixed on real renders, with the rule each one left behind:
+
+1. Arrow glyph. "→" came out as an empty box because the font has no glyph for it. From d74 the card spells it "to". Rule: no symbol on a card unless the font is known to carry it.
+2. TTS misreads names. "Dot" came out as "dad", "AI Studio" as "an AI studio", "Gemini API" as "Gemini APA", and "Antigravity" as "and the gravity". Fix: rewrite the spoken line so the voice can read it; the card keeps the correct text.
+3. TTS misreads money. "$30 million" came out as "$1.30 million". Same fix: rewrite the spoken line.
+4. Hook font size. At the old size it clipped a long second line (d75). The renderer's minimum font size was lowered and the line now sits fully on screen.
+5. End-card recap line. In the d76 render it went outside the frame on both sides; it was shortened and checked by eye.
+6. Source strip. It must name the source the claim comes from, not just the company: d74 became "Black Forest Labs · press release" because the nine-figure number is in the press release, not in the post. Matching rule: names the company did not name, like the apps HomeView shows, carry a REPORTED label with the outlets' names, never the company label.
+7. Card and voice carry the same level of caution. Any claim that shows on a card is in the voice with the same hedging, and the other way round.
+
+Still open, checked before every handoff:
+
+- TTS on numbers and names is not solved, only worked around by rewriting the line. The voice rule in channel-playbook 0.1 already demands full clarity on numbers and company names, so the check happens on the wav, not on the script: read the wav against the script line by line, and re-record rather than ship a wrong word.
 - Length: the two durations I logged from the channel are 52.8 s (d73) and 56.57 s (d75). Both came in under a minute.
 - The published minute is never guessed. d73 was logged at 08:35 and corrected to 08:31 the same morning; d75 was logged at 13:37 from the publish confirmation and is still waiting on Studio. Every row's minute comes from Studio or the publish confirmation, and a same-day correction is normal.
-- FLAG: I have no record in this lane of renderer-side fixes made between d70 and d75. The render happens with حسن, and nothing about those fixes reached these files. Until it is sent to me, this section cannot claim what was fixed in the render.
+- FLAG: I have no record in this lane of renderer-side fixes made between d70 and d75 beyond the seven above, which Main sent on 11 Dec. The render happens with حسن; anything else that was fixed has to be sent to me before it goes in this file.
