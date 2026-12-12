@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:32:15.232566+02:00",
+ "updated": "2026-12-12T15:51:46.972158+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -12,14 +12,12 @@
    "preview": "ملخص النهارده: اشتغلنا على سكربتين — GPT-6.3 Astra (العنصر الرئيسي d77) وشركة أوبن أيه أي في الصين مع تأجيل الهاردوير — لكن QA ما تشتغلش لأن"
   },
   "content": {
-   "person": "Yousef",
-   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-12T08:32:15.232566+02:00",
-   "preview": "**سكربت 1 — GPT-6.3 Astra (العنصر الرئيسي d77)**  **هوك (0-2 ث):**   \"أوبن أيه أي نزّلت GPT-6.3 Astra.. أول موديل بيسمع الصوت ويشوف الفيديو "
+   "at": "2026-12-12T15:51:46.972158+02:00",
+   "preview": "**سكربت 1 — GPT-6.3 Astra (زاوية جديدة: الاستخدام المُضاعف والسعر)**   **هوك (0-2 ث):**   \"تخيل موديل بيسمع ويشوف.. ومجاني 3 أضعاف للكمالة!\""
   },
   "qa": {
    "flagged": [],
