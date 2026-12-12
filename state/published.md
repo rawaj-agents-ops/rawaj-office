@@ -2,6 +2,8 @@
 
 Newest first. One line per Short, five fields separated by " | ":
 `YYYY-MM-DD HH:MM | video id | link | news in 6 words | strongest number`
+Time is the publish time YouTube records (microformat publishDate), not the moment Publish was clicked. Convert to Cairo and check the offset on the timestamp itself.
+The timestamp arrives with an offset attached, not bare UTC: a +02:00 stamp is already Cairo and a -08:00 stamp is Pacific, so read the offset that is on the stamp and never assume the clock time is UTC.
 
 The rule is publish as soon as a Short is ready, not a daily batch. Every team member reads this file before their next turn, so nobody repeats a story or re-publishes one. meeting.html and meeting3d.html build their "آخر اللي نزل" list from this file, so keep the five fields exact and put the real link third.
 
