@@ -22,6 +22,7 @@ The channel publishes **news and product updates or additions. Not stories.** Th
 - **A news script says what happened, the number, who it affects, and the source.** Nothing else is required, and nothing may be added to make it feel like a story.
 - The closing question stays as it is (the user's design). It is a question, not a narrative hook.
 - One-line brief for every role: we publish news, updates and product additions, not stories.
+- **Every time in the log is YouTube's time.** Any time taken from the feed is UTC and must be converted to Cairo, with the conversion stated.
 
 ---
 
