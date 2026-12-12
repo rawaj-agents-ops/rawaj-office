@@ -1,45 +1,50 @@
 # Rawaj Studio: daily news input
 
-DATE: 2026-12-11
+DATE: 2026-12-12
 
-Suggested lead (from the office, not the founder): ITEM 1 (d73) at 08:30, then ITEM 2 (d75) at 13:00. ITEM 3 is the overnight story and has no slot yet.
+Suggested lead (from the office, not the founder): ITEM 1 (d77) at 08:30. ITEM 2 is the candidate for the slot after it. ITEM 3 has one source and is supporting only.
 
 ITEM 1
-headline: OpenAI and Anthropic each put $100 million into a $240 million San Francisco housing fund
-what happened: The two rivals announced on 10 Dec 2026 that they have committed $100 million each to the San Francisco Housing Catalyst Fund, a $240 million pool built to get housing that is already approved but cannot be financed into construction. The nonprofit Housing Accelerator Fund manages it. The other backers named by the SF Standard are Crankstart, the foundation of investor Michael Moritz, Rippleworks, and individual philanthropists. The San Francisco Chronicle reports the fund aims to help unlock 2,500 San Francisco homes in three years.
-numbers: $100 million each from OpenAI and Anthropic, a $240 million pool in total, and the Chronicle's 2,500-home target over three years. The news desk's fuller entry in stories-archive-2026-12-10.md adds a $30 million below-market first loan to Mercy Housing California's Alma Cove, a 100-unit senior project on Treasure Island, at least 20% of the capital earmarked for affordable housing, and a city on track to add fewer than 500 homes this year, a 30-year low; those details come from the SF Standard as the news desk read it on 10 Dec and I did not re-open them today.
-source URL: https://sfstandard.com/2026/12/10/anthropic-openai-san-francisco-housing-fund/
-also: https://www.sfchronicle.com/realestate/article/openai-anthropic-sf-housing-fund-22573318.php
-published: 2026-12-10
-confirmed / unclear: VERIFIED on two independent outlets, both opened by me on 11 Dec 06:29 EET: the $100 million each, the $240 million pool and the fund's name appear in both. Main's condition on this story stands: the hook carries the number a viewer feels, and nothing in it is addressed to ChatGPT or Claude users, because nothing changed for them.
-Short: not published yet (scheduled 08:30 on 11 Dec as d73).
+headline: OpenAI releases GPT-6.3 Astra, its first model that hears audio and sees video natively (d77)
+what happened: OpenAI released GPT-6.3 Astra on 11 Dec 2026 and it rolls out the same day in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API as gpt-6.3-astra. It is the first OpenAI model that processes sound directly as tokens and encodes video frames together, instead of leaning on transcription and still frames. OpenAI raised included usage 3x for Plus, Pro and Business against GPT-6.2 Astra, and says it serves both standard and fast modes 25% faster.
+numbers: API prices are unchanged from GPT-6.2 Astra: $8 per million input tokens, $0.40 cached input, $40 output. Included usage is 3x for Plus, Pro and Business. In OpenAI's own table Astra scores 64.0 on the AA Intelligence Index at $6.13 per task, against 64.8 at $26.54 for Claude Fable 5.2 and 61.5 at $6.44 for Gemini 4 Neon.
+source URL: https://openai.com/index/introducing-gpt-6-3-astra/
+also: https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
+published: 2026-12-11
+confirmed / unclear: VERIFIED. Both sources opened by me on 12 Dec 06:29 EET: OpenAI's own post (the prices, the 3x usage, audio as tokens and video frames together, the rollout list, the benchmark table) and The Verge (11 Dec, 7:00 PM UTC) on native audio and video. Every benchmark is OpenAI's own reporting and must be said as "OpenAI says". The digest also carries Artificial Analysis for "second, about a point behind Claude Fable 5.2, about 4x cheaper per task"; that matches OpenAI's table closely but I did not open Artificial Analysis itself, so either attribute it to the digest or use OpenAI's own figures.
+Short: not published yet. Main assigned it as d77 with the first slot at 08:30 on 12 Dec.
 
 ITEM 2
-headline: Google's Gemini Transcribe models now write YouTube's automatic captions, including on Shorts
-what happened: Google published two speech-to-text models on 10 Dec 2026, Gemini Transcribe Live 1 for real-time streaming and Gemini Transcribe 1 for pre-recorded audio, and said the updates are rolling out in the Gemini app and on YouTube. Android Authority reports they now power automatic captions on all compatible YouTube videos including Shorts, and that Chrome and Google Antigravity are next.
-numbers: Gemini Transcribe Live 1 covers 88 languages and Gemini Transcribe 1 covers 93, both detect the spoken language automatically, and both accept up to 1,000 custom terms. Transcribe 1 handles recordings up to 8 hours long with word-level timestamps, separates up to 8 speakers on recordings under 15 minutes, and Google says it processes audio about 30% faster than Gemini 3.5 Transcribe. Google reports that on Voice Arena, Transcribe Live 1 ranks first for streaming on both word error rate and entity accuracy and third for pre-recorded audio, and that on Artificial Analysis it reaches 2.6% streaming WER (third overall) while Transcribe 1 reaches 2.2% non-streaming WER, down from 2.6%.
-source URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
-also: https://www.androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377/
-published: 2026-12-10
-confirmed / unclear: VERIFIED (Google's own dated post plus Android Authority, both opened by me on 11 Dec 06:29 EET). Every ranking, WER figure and speed gain is Google's own reporting, so say "Google says" and never state the number-one as fact. The morning digest also named Unite.AI as a second source; I did not open it, so it is not cited here.
-Short: not published yet (scheduled 13:00 on 11 Dec as d75).
+headline: OpenAI registers its first mainland China subsidiary in Shanghai for hardware and supply chains
+what happened: OpenAI set up Aolian (Shanghai) Supply Chain Management, its first wholly owned mainland China entity, registered on 12 Oct 2026, with a business scope covering supply chain management, software development and hardware sales. It lands while OpenAI works on consumer hardware and approaches companies in Apple's Chinese supply chain.
+numbers: registered capital 500,000 yuan, about US$74,864, registered 12 Oct 2026.
+source URL: https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains
+also: https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/
+published: 2026-12-11
+confirmed / unclear: VERIFIED on two outlets, both opened by me on 12 Dec 06:29 EET: SCMP (11 Dec, 7:30pm) for the entity, the 12 Oct registration and the 500,000 yuan, and TechNode, which credits Caijing for the registration details. Two conditions from the news desk if it runs: Luxshare and Goertek must be said as "according to The Information" (I did not open that report), and the script must say plainly that ChatGPT itself is not available in mainland China or Hong Kong. The digest also lists CNA, which I did not open.
+Short: not published. Candidate for the slot after d77.
 
 ITEM 3
-headline: Apple's HomeView 27.3 puts ChatGPT, Claude and Gemini on the home hub's screen (d76)
-what happened: Apple released HomeView Software 27.3 on 10 Dec 2026, the first major update to the HomeView home hub, and it adds a "conversational apps" category alongside the audio and video ones. Voice-based conversation apps from the paired iPhone now appear automatically on the HomeView screen once the hub is on HomeView Software 27.3 and the iPhone is on iOS 27.3 or later. 9to5Mac reports the AI apps are essentially CarPlay apps resized for the HomeView, and MacRumors reports the interface is the same as CarPlay with voice-only input.
-numbers: the assistant apps named by the two outlets include ChatGPT, Gemini and Claude; the news desk's entry lists seven in total (ChatGPT, Gemini, Grok, Claude, Copilot, Muse and Perplexity). The paired iPhone must be on iOS 27.3 or later. The same update adds a Soundscapes app and fixes Siri control of HomeKit locks and garage doors after camera authentication.
-source URL: https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/
-also: https://www.macrumors.com/2026/12/10/homeview-27-3-features/
-published: 2026-12-10
-confirmed / unclear: VERIFIED on two independent outlets, both opened by me on 11 Dec 06:31 EET. Apple's own release notes were opened by neither of us, so the feature list rests on 9to5Mac and MacRumors, and a script that names all seven apps should credit the outlets rather than Apple. Main assigned it as d76 at 06:29 on 11 Dec and sent it to the reviewer. CORRECTION 11 Dec 08:42, found by the reviewer and re-verified by the news desk against Apple's own pages: iOS 27.3 is not out yet. HomeView Software 27.3 is live, but the iPhone update it depends on is still to come, so the script must say that plainly and must not imply the feature works for viewers today.
-Short: not published yet. Main assigned d76 and named 18:00 on 11 Dec as its slot, but not confirmed: the renderer is still working and may drop it if something bigger lands.
+headline: OpenAI will not reveal its hardware device in 2026, Altman says 2027
+what happened: Sam Altman told Fortune that OpenAI will not show its consumer hardware device in 2026 as planned, moving the first look to 2027 with no explanation for the delay, and said leaks could start to happen.
+numbers: no figure in the story; the only date is 2027.
+source URL: https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/
+published: 2026-12-11
+confirmed / unclear: PARTLY. One source only, an exclusive by Emily Forlini in Fortune (11 Dec, 7:17 PM ET), opened by me on 12 Dec 06:30 EET. Not enough for a Short of its own; it belongs inside the China subsidiary story as support, if anywhere.
+Short: not published. Supporting only.
 
-Reserve from the 11 Dec digest, not queued as ITEMs and not opened by me: Claude Duet out of research preview in 150+ countries on Pro, Max, Ultra and Team, not in the EEA, UK or Switzerland; Meta Edits Plus at $4.99 a month with 200GB, which the digest marks single-sourced on the price. Each needs opening and checking before it becomes an ITEM.
+Left open from 11 Dec: the HomeView 27.3 story (d76) never went up. I read the channel at 06:30 on 12 Dec and the newest Short is still d75 (_PrQfBtLerA, 13:37 on 11 Dec), so d76 was not published and is not logged. The story stays open and unrendered.
 
 Still open from 10 Dec, not published: FLUX 3.1 Video from Black Forest Labs (9 Dec), logged in stories-archive-2026-12-10.md with BFL's leaderboard and per-second pricing claims. It was ITEM 4 on 10 Dec and never got a slot.
 
+Reserve from the 11 Dec digest, not queued as ITEMs and not opened by me: Claude Duet out of research preview in 150+ countries on Pro, Max, Ultra and Team, not in the EEA, UK or Switzerland; Meta Edits Plus at $4.99 a month with 200GB, which the digest marks single-sourced on the price. Each needs opening and checking before it becomes an ITEM.
+
+Checked and dropped from the 12 Dec digest, not opened by me: WSJ on OpenAI's finances (leaked numbers), Business Insider on a listing in H1 2027 (unnamed source), TensorFlow in maintenance mode, HashiCorp, and a GitHub breach report. All politics stays out.
+
 ---
 ## CLOSED, do not use
+- OpenAI and Anthropic each put $100 million into a $240 million San Francisco housing fund: two outlets, $100M each. Was d73, published 2026-12-11 as vRNOfe0Yi3o. Closed 2026-12-12.
+- Google's Gemini Transcribe models now write YouTube's automatic captions: 88 and 93 languages, 2.6% streaming WER. Was d75, published 2026-12-11 as _PrQfBtLerA. Closed 2026-12-12.
 - California statewide OpenAI agreement: ChatGPT Enterprise, 50% usage discount, no monthly fee. Was d48. Closed 2026-12-07.
 - Investor sues Larry Ellison and other Oracle leaders for about $2 billion. Was d49. Closed 2026-12-07.
 - OpenAI claims its AI model refuted the smooth 4D Poincare conjecture: six papers, Nature carried it on 5 December, no outside verification. Was d50, published 2026-12-07 as _J0SQTHjxMo. Closed 2026-12-08.
