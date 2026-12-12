@@ -33,7 +33,7 @@ published: 2026-12-11
 confirmed / unclear: PARTLY. One source only, an exclusive by Emily Forlini in Fortune (11 Dec, 7:17 PM ET), opened by me on 12 Dec 06:30 EET. Not enough for a Short of its own; it belongs inside the China subsidiary story as support, if anywhere.
 Short: not published. Supporting only.
 
-Left open from 11 Dec: the HomeView 27.3 story (d76) never went up. I read the channel at 06:30 on 12 Dec and the newest Short is still d75 (_PrQfBtLerA, 13:37 on 11 Dec), so d76 was not published and is not logged. The story stays open and unrendered.
+Closed on 12 Dec: the HomeView 27.3 story (d76) went up at 09:12 on 12 Dec (aWYwLCph1Mk), a day after its 11 Dec 18:00 slot because a Google verification dialog held the channel. At 06:30 on 12 Dec I read the channel and it was not live yet; it published after that.
 
 Still open from 10 Dec, not published: FLUX 3.1 Video from Black Forest Labs (9 Dec), logged in stories-archive-2026-12-10.md with BFL's leaderboard and per-second pricing claims. It was ITEM 4 on 10 Dec and never got a slot.
 
@@ -43,6 +43,7 @@ Checked and dropped from the 12 Dec digest, not opened by me: WSJ on OpenAI's fi
 
 ---
 ## CLOSED, do not use
+- Apple's HomeView 27.3 adds ChatGPT, Claude and Gemini to the home hub: 7 apps named by 9to5Mac and MacRumors, paired iPhone needs iOS 27.3 which is not out yet. Was d76, published 2026-12-12 as aWYwLCph1Mk. Closed 2026-12-12.
 - OpenAI and Anthropic each put $100 million into a $240 million San Francisco housing fund: two outlets, $100M each. Was d73, published 2026-12-11 as vRNOfe0Yi3o. Closed 2026-12-12.
 - Google's Gemini Transcribe models now write YouTube's automatic captions: 88 and 93 languages, 2.6% streaming WER. Was d75, published 2026-12-11 as _PrQfBtLerA. Closed 2026-12-12.
 - California statewide OpenAI agreement: ChatGPT Enterprise, 50% usage discount, no monthly fee. Was d48. Closed 2026-12-07.
