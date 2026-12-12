@@ -5,6 +5,7 @@ Newest first. One line per Short, five fields separated by " | ":
 
 The rule is publish as soon as a Short is ready, not a daily batch. Every team member reads this file before their next turn, so nobody repeats a story or re-publishes one. meeting.html and meeting3d.html build their "آخر اللي نزل" list from this file, so keep the five fields exact and put the real link third.
 
+2026-12-12 08:28 | inwgR3GPnJg | https://www.youtube.com/shorts/inwgR3GPnJg | GPT-6.3 Astra now watches video natively | 78.5% internal math eval (67.3% at max effort, same model)
 2026-12-11 13:37 | _PrQfBtLerA | https://www.youtube.com/shorts/_PrQfBtLerA | Google's speech models caption YouTube Shorts | 2.6% streaming WER (from 4.0%)
 2026-12-11 08:31 | vRNOfe0Yi3o | https://www.youtube.com/shorts/vRNOfe0Yi3o | OpenAI and Anthropic commit $100M each to SF housing | $100M each
 2026-12-10 16:03 | f63fGDiSg54 | https://www.youtube.com/shorts/f63fGDiSg54 | Black Forest Labs buys robotics startup mimic | nine figures, price undisclosed (BFL's claim)
