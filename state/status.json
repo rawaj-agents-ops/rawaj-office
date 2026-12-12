@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:11:04.479979+02:00",
+ "updated": "2026-12-12T08:32:15.232566+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -8,16 +8,18 @@
    "state": "done",
    "task": "daily report",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-10T08:49:42.754203+02:00",
-   "preview": "ملخص النهارده: اشتغلنا على سكربتين (Dotmail و MiniCPM5) ومفيش QA اتعمل لأن الموديلات المجانية وقعت قبل المراجعة.  الأخبار اللي اشتغلنا عليها"
+   "at": "2026-12-12T08:32:15.232566+02:00",
+   "preview": "ملخص النهارده: اشتغلنا على سكربتين — GPT-6.3 Astra (العنصر الرئيسي d77) وشركة أوبن أيه أي في الصين مع تأجيل الهاردوير — لكن QA ما تشتغلش لأن"
   },
   "content": {
+   "person": "Yousef",
+   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-11T16:11:04.479979+02:00",
-   "preview": "# سكربت ١ — OpenAI و Anthropic يموّلوا إسكان سان فرانسيسكو (d73)  **الهدف:** ٣٠ ثانية | **الهوك:** ٠-٢ ثانية | **اللغة:** عامية مصرية  ---  "
+   "at": "2026-12-12T08:32:15.232566+02:00",
+   "preview": "**سكربت 1 — GPT-6.3 Astra (العنصر الرئيسي d77)**  **هوك (0-2 ث):**   \"أوبن أيه أي نزّلت GPT-6.3 Astra.. أول موديل بيسمع الصوت ويشوف الفيديو "
   },
   "qa": {
    "flagged": [],
@@ -27,7 +29,7 @@
    "state": "failed",
    "task": "review",
    "model": null,
-   "at": "2026-12-10T08:49:42.754203+02:00",
+   "at": "2026-12-12T08:32:15.232566+02:00",
    "preview": ""
   }
  }
