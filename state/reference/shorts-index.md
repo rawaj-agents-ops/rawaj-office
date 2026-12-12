@@ -1,6 +1,6 @@
 # Shorts index
 
-آخر تحديث: 2026-12-11 13:40 (القاهرة). كل شورت نزل على القناة، سطر واحد، الأحدث فوق.
+آخر تحديث: 2026-12-12 08:33 (القاهرة). كل شورت نزل على القناة، سطر واحد، الأحدث فوق.
 
 من فين جت الأرقام: التصنيفات (نوع الموضوع ونوع الهوك) للـ46 شورت من 29 نوفمبر لـ6 ديسمبر مأخوذة زي ما هي من تقرير AI Pulse عن الـ46 شورت (تصنيف من العنوان، أول فريم). الشورتس اللي نزلت بعد كده (d50 لحد الشورت الأخير) اتاخدت من state/published.md واتصنّفت على نفس السبعة أنواع ونفس أنواع الهوك الأربعة. أرقام الـviews والـengaged والـsubs في التقرير ده من قراءة YouTube Studio بتاريخ 7 ديسمبر 2026، 2:42 م القاهرة، ومفيش قراءة أحدث من ساعتها: الأرقام محتاجة قراءة جديدة من هالة، والخانات اللي مش مقروءة سايبها فاضية.
 
@@ -8,6 +8,7 @@
 
 | d-number | التاريخ | Short id | اللينك | العنوان | نوع الموضوع | نوع الهوك |
 |---|---|---|---|---|---|---|
+| 77 | 2026-12-12 08:28 | inwgR3GPnJg | https://www.youtube.com/shorts/inwgR3GPnJg | OpenAI's GPT-6.3 Astra watches and listens to video natively | إصدار موديل | شركة أول |
 | 75 | 2026-12-11 13:37 | _PrQfBtLerA | https://www.youtube.com/shorts/_PrQfBtLerA | Google's new speech models reach YouTube's automatic captions | إصدار موديل | شركة أول |
 | 73 | 2026-12-11 08:31 | vRNOfe0Yi3o | https://www.youtube.com/shorts/vRNOfe0Yi3o | OpenAI and Anthropic commit $100M each to San Francisco housing | صفقة أو تمويل | شركة أول |
 | 74 | 2026-12-10 16:03 | f63fGDiSg54 | https://www.youtube.com/shorts/f63fGDiSg54 | Black Forest Labs buys mimic in a nine-figure deal | صفقة أو تمويل | شركة أول |
