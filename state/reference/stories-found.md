@@ -4,6 +4,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 7-9 December 2026 are in stories-archive-2026-12-07-09.md and 10 December 2026 is in stories-archive-2026-12-10.md; this file holds 11 December onward plus the standing notes.
 
+## 2026-12-12
+
+### 08:46 — Huawei ships more than 1 million Ascend AI chips in 2026 and expects revenue above 1 trillion yuan (CANDIDATE for Sunday 13 Dec; Main said not today)
+
+- What: Rotating chairman Xu Zhijun told Huawei's 2026 global supplier conference that Ascend AI chip shipments exceeded 1 million units in 2026, beating the company's own forecast, and that Ascend sales should grow tenfold over five years, with a new generation almost every year and computing power doubling each generation. Huawei expects 2026 revenue to surpass 1 trillion yuan, a record. He named insufficient supply as the main constraint on growth, and said restrictions on advanced manufacturing will leave China's chip industry trailing the frontier for a considerable time.
+- Numbers: more than 1M Ascend units shipped in 2026; tenfold growth targeted over five years; 2026 revenue above 1 trillion yuan, about $150B.
+- Sources (each opened and read 12 Dec 2026, 08:46-08:47 EET): https://www.chinadaily.com.cn/a/202612/12/WS6b1ce565e4b03ebf851a1d20.html (China Daily, Ma Si, updated 12 Dec 14:10 Beijing); https://www.globaltimes.cn/page/202612/1376100.shtml (Global Times, Ma Tong, 12 Dec 13:38 Beijing; notes the speech was published on Huawei's Xinsheng Community platform, and that DeepSeek open-sourced DeepInfer for Ascend and Kimi ran K3.1 Pro on a 128-card Atlas 950 SuperPOD); https://www.moneycontrol.com/news/business/huawei-says-ascend-shipments-topped-1-million-beat-expectations-14102198.html (Bloomberg's text, published by Moneycontrol, 12 Dec 11:20 IST; calls the chairman Eric Xu; bloomberg.com itself is paywalled and was not opened).
+- Status: the figures are VERIFIED but the two outlets read first are Chinese state media and the numbers come from the company's own speech; the independent Western source is Bloomberg's copy syndicated on Moneycontrol, not bloomberg.com. Main's decision 12 Dec 08:47: borderline on the picturability test, not today, held as the Sunday 13 Dec candidate because Sunday is thin. Two conditions before it is pitched again: (1) an independent Western source, which the Bloomberg copy meets in substance; (2) the hook must be the idea, China now buys its AI chips from Huawei instead of Nvidia and this time it passed a million, never the number alone.
+- Duplicate check: zero hits for Huawei or Ascend in stories-found.md, the 10 Dec archive or the 7-9 Dec archive.
+
 ## 2026-12-11
 
 ### 21:29 — OpenAI releases GPT-6.3 Astra, the first model that hears audio and sees video natively (d77 — first slot 12 Dec 08:30)
