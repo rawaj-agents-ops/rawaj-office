@@ -1,45 +1,36 @@
 # Rawaj Studio: daily news input
 
-DATE: 2026-12-12
+DATE: 2026-12-13
 
-Suggested lead (from the office, not the founder): ITEM 1 (d77) at 08:30. ITEM 2 is the candidate for the slot after it. ITEM 3 has one source and is supporting only.
+Suggested lead (from the office, not the founder): ITEM 1 (Huawei) is the reserved candidate for today. ITEM 2 is partial and stays out unless the Reuters original is opened.
 
 ITEM 1
-headline: OpenAI releases GPT-6.3 Astra, its first model that hears audio and sees video natively (d77)
-what happened: OpenAI released GPT-6.3 Astra on 11 Dec 2026 and it rolls out the same day in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API as gpt-6.3-astra. It is the first OpenAI model that processes sound directly as tokens and encodes video frames together, instead of leaning on transcription and still frames. OpenAI raised included usage 3x for Plus, Pro and Business against GPT-6.2 Astra, and says it serves both standard and fast modes 25% faster.
-numbers: API prices are unchanged from GPT-6.2 Astra: $8 per million input tokens, $0.40 cached input, $40 output. Included usage is 3x for Plus, Pro and Business. In OpenAI's own table Astra scores 64.0 on the AA Intelligence Index at $6.13 per task, against 64.8 at $26.54 for Claude Fable 5.2 and 61.5 at $6.44 for Gemini 4 Neon.
-source URL: https://openai.com/index/introducing-gpt-6-3-astra/
-also: https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
-published: 2026-12-11
-confirmed / unclear: VERIFIED. Both sources opened by me on 12 Dec 06:29 EET: OpenAI's own post (the prices, the 3x usage, audio as tokens and video frames together, the rollout list, the benchmark table) and The Verge (11 Dec, 7:00 PM UTC) on native audio and video. Every benchmark is OpenAI's own reporting and must be said as "OpenAI says". The digest also carries Artificial Analysis for "second, about a point behind Claude Fable 5.2, about 4x cheaper per task"; that matches OpenAI's table closely but I did not open Artificial Analysis itself, so either attribute it to the digest or use OpenAI's own figures.
-Short: not published yet. Main assigned it as d77 with the first slot at 08:30 on 12 Dec.
+headline: Huawei says its Ascend AI chip shipments topped 1 million in 2026 and expects 2026 revenue above 1 trillion yuan
+what happened: Huawei's rotating chairman Xu Zhijun said at the company's 2026 global core supplier conference that shipments of its Ascend AI chips exceeded 1 million units in 2026, beating the company's initial forecast for the year, and that Huawei expects 2026 revenue to surpass its previous record and top 1 trillion yuan. He said insufficient supply will remain Huawei's main constraint and asked suppliers to expand capacity and develop domestic alternatives. He said Ascend shipments are expected to grow tenfold over the next five years, with the chips moving at nearly one generation per year and computing power doubling each generation.
+numbers: more than 1 million Ascend units shipped in 2026; 2026 revenue expected above 1 trillion yuan, about $150 billion (China Daily prints $149.7 billion); previous revenue record 891 billion yuan in 2020 and more than 880 billion yuan in 2025. The tenfold figure is a five-year forecast from here, not growth that has already happened.
+source URL: https://www.chinadaily.com.cn/a/202612/12/WS6b1ce565e4b03ebf851a1d20.html
+also: https://www.globaltimes.cn/page/202612/1376100.shtml, https://www.moneycontrol.com/news/business/huawei-says-ascend-shipments-topped-1-million-beat-expectations-14102198.html (Bloomberg copy), https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls
+published: 2026-12-12
+confirmed / unclear: VERIFIED on the figures. Four outlets opened by me on 13 Dec 06:29 to 06:30 EET: China Daily (Ma Si, updated 12 Dec 14:10), Global Times (Ma Tong, 12 Dec 13:38), Moneycontrol carrying Bloomberg (12 Dec 11:20 IST), and SCMP (Ann Cao, 12 Dec 15:19). All four carry the 1 million 2026 shipments, the tenfold five-year expectation and the 1 trillion yuan revenue expectation. COMPANY-STATED: every number is Huawei's own, from its rotating chairman's speech; no independent audit. China Daily and Global Times are Chinese state media, so the Bloomberg copy at Moneycontrol is the independent-ish confirmation of the same speech. Keep "Huawei says" in the same sentence as the number. No market-share figure, no Nvidia comparison and no "ditching" language in any of the four.
+Short: not published yet. Main reserved it as today's candidate (d78).
 
 ITEM 2
-headline: OpenAI registers its first mainland China subsidiary in Shanghai for hardware and supply chains
-what happened: OpenAI set up Aolian (Shanghai) Supply Chain Management, its first wholly owned mainland China entity, registered on 12 Oct 2026, with a business scope covering supply chain management, software development and hardware sales. It lands while OpenAI works on consumer hardware and approaches companies in Apple's Chinese supply chain.
-numbers: registered capital 500,000 yuan, about US$74,864, registered 12 Oct 2026.
-source URL: https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains
-also: https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/
-published: 2026-12-11
-confirmed / unclear: VERIFIED on two outlets, both opened by me on 12 Dec 06:29 EET: SCMP (11 Dec, 7:30pm) for the entity, the 12 Oct registration and the 500,000 yuan, and TechNode, which credits Caijing for the registration details. Two conditions from the news desk if it runs: Luxshare and Goertek must be said as "according to The Information" (I did not open that report), and the script must say plainly that ChatGPT itself is not available in mainland China or Hong Kong. The digest also lists CNA, which I did not open.
-Short: not published. Candidate for the slot after d77.
+headline: Character.AI's court-appointed privacy ombudsman says the company collected data on 190 million users and that more than 100 million may be under 18
+what happened: The consumer privacy ombudsman appointed in Character.AI's Chapter 11 case filed her first report, saying the company collected data on 190 million users since 2021 and that more than 100 million of them may have been under 18, and recommending conditions on the platform's sale, including opt-in consent from adult users before their accounts and chats transfer to a buyer.
+numbers: 190 million users since 2021; more than 100 million possibly under 18.
+source URL: https://www.techmeme.com/261212/p17 (Reuters, Dietrich Knauth)
+also: https://ppc.land/ask-first-sell-later-character-ai-ombudsman-wants-opt-in-for-chats/ (12 Dec), https://siliconnoon.com/characterai-data-sale-100m-of-its-190m-users-may-be-minors/
+published: 2026-12-12
+confirmed / unclear: PARTLY. The Reuters original was not opened. What I saw on 13 Dec 06:30 EET was Techmeme's summary crediting Dietrich Knauth at Reuters, plus two secondary write-ups. The 190 million and 100 million+ figures are the ombudsman's findings as reported, so they stay REPORTED until the filing or the Reuters piece is opened. Not enough for a Short.
+Short: not published. Out unless the Reuters original or the filing is opened and checked.
 
-ITEM 3
-headline: OpenAI will not reveal its hardware device in 2026, Altman says 2027
-what happened: Sam Altman told Fortune that OpenAI will not show its consumer hardware device in 2026 as planned, moving the first look to 2027 with no explanation for the delay, and said leaks could start to happen.
-numbers: no figure in the story; the only date is 2027.
-source URL: https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/
-published: 2026-12-11
-confirmed / unclear: PARTLY. One source only, an exclusive by Emily Forlini in Fortune (11 Dec, 7:17 PM ET), opened by me on 12 Dec 06:30 EET. Not enough for a Short of its own; it belongs inside the China subsidiary story as support, if anywhere.
-Short: not published. Supporting only.
-
-Closed on 12 Dec: the HomeView 27.3 story (d76) went up at 09:12 on 12 Dec (aWYwLCph1Mk), a day after its 11 Dec 18:00 slot because a Google verification dialog held the channel. At 06:30 on 12 Dec I read the channel and it was not live yet; it published after that.
+Nothing closed on 13 Dec: no Short has gone out since d76 at 09:12 on 12 Dec.
 
 Still open from 10 Dec, not published: FLUX 3.1 Video from Black Forest Labs (9 Dec), logged in stories-archive-2026-12-10.md with BFL's leaderboard and per-second pricing claims. It was ITEM 4 on 10 Dec and never got a slot.
 
 Reserve from the 11 Dec digest, not queued as ITEMs and not opened by me: Claude Duet out of research preview in 150+ countries on Pro, Max, Ultra and Team, not in the EEA, UK or Switzerland; Meta Edits Plus at $4.99 a month with 200GB, which the digest marks single-sourced on the price. Each needs opening and checking before it becomes an ITEM.
 
-Checked and dropped from the 12 Dec digest, not opened by me: WSJ on OpenAI's finances (leaked numbers), Business Insider on a listing in H1 2027 (unnamed source), TensorFlow in maintenance mode, HashiCorp, and a GitHub breach report. All politics stays out.
+Checked and dropped from the 13 Dec digest, reported in the digest and not opened by me: akm.ru on Opus 5.5 being cheaper (an aggregator, not a primary outlet), an Anthropic survey, Kaon at $265M, and the rest of the river was politics, which stays out.
 
 ---
 ## CLOSED, do not use
