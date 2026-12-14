@@ -3,7 +3,7 @@
 Verbatim archive of the 12 December 2026 section of stories-found.md, moved on 14 December 2026 at 16:15 EET. Nothing was reworded or removed.
 
 - Holds the Huawei Ascend candidate: more than 1 million chips shipped in 2026, VERIFIED, never run.
-- It is still live and still in the queue, third, behind Project Vellum and the OpenAI maths manuscripts.
+- Main moved it out of the queue on 14 December 16:17 to a backup candidate: the number alone is weaker than the three ahead of it, and DeepSeek now says what it was meant to say, more strongly.
 - Main's corrected hook rules for it are inside its entry and must be read before any re-pitch: the hook is scale, the number is Huawei's own, no Nvidia-share claim, and no claim that the million were sold inside China.
 - The main file, stories-found.md, now holds 14 December onward plus the standing notes.
 
