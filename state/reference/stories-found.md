@@ -31,6 +31,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - Main's decision 14 Dec 19:30: log it, do not put it in the queue now.
 - Duplicate check: Perplexity has not appeared on the channel. Channel last read live 14 Dec 16:13 EET, 45 Shorts.
 
+### 20:30 — Claude now builds custom phone widgets from a description, beta on paid plans (CANDIDATE, VERIFIED, logged not queued)
+
+- What: Anthropic let Claude build custom Home Screen widgets for iPhone, iPad and Android. You describe what you want to see and how it should look, Claude builds it, and it can pull details from an app you connect. On Android the widgets can also be scrolled and typed into. Beta on Pro, Max and Ultra plans.
+- Numbers: beta on three plans (Pro, Max, Ultra); widgets refresh every 15 to 60 minutes even with the app closed, and requests count toward usage limits; iOS 26.4 or later.
+- Sources (opened and read 14 Dec 2026, 20:30 EET): https://claude.com/resources/articles/make-widgets (Anthropic's own post, dated 2026-12-14, with the example prompts); https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/ (9to5Mac, Zac Hall, 14 Dec 2026 9:58 am PT, carrying the refresh interval, the usage-limit note and the iOS 26.4 requirement).
+- Status: VERIFIED, primary on Anthropic's own domain plus an independent outlet. Everything about how it behaves is Anthropic's and goes out as "Anthropic says". 9to5Mac notes it follows Claude for Apple Watch and Claude Duet for CarPlay earlier this month, which matters so it is not described as the first time Claude reaches the phone.
+- Duplicate check: the channel's nearest is "Anthropic's Explore page lets you copy a coworker's artifact", a different feature. Widgets have not been covered. Channel last read live 14 Dec 16:13 EET.
+- Why not queued: it is a real product addition but it is a paid-plan beta feature, not breaking-grade, and the queue already holds four items. Flag it in the next digest rather than interrupt.
+- Hook if it is ever used: "You describe the widget you want, and Claude builds it and puts it on your home screen. It refreshes every 15 to 60 minutes, and it is in beta on the paid plans."
+
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
 - Policy and security items are out of scope entirely, so they are not logged here.
