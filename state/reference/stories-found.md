@@ -6,6 +6,19 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 14 December 2026 is in stories-archive-2026-12-14.md, moved unfinished at 17:45 EET under the incomplete-day archive rule. It holds all three live queue items in Main's order: Meta Project Vellum (14:41), DeepSeek V4.1-Flash-1214 (16:13) and the OpenAI maths manuscripts (01:25), plus the Huawei Ascend backup pointer. Read it before any build.
 
+## 2026-12-14 (continued after the archive move)
+
+### 19:28 — Google launches the new Gemini agent: one continuous conversation that runs errands in the background, free, starting in four countries (CANDIDATE, VERIFIED, fresh)
+
+- What: Google introduced the new Gemini agent, a single continuous conversation in a new Agent tab across mobile, web, macOS and Windows. It gives a morning rundown of priorities, schedule clashes and inbox updates, flags an unpaid invoice before a late fee or a double-booking, and handles errands in the background: organizing Google Calendar, drafting Gmail replies, comparing prices on the web and calling businesses. It is free, starting in the US, Canada, Australia and South Korea, and Gemini Live gains agentic capabilities globally across 70+ languages.
+- Numbers: free; four launch countries (US, Canada, Australia, South Korea); 70+ languages for the Gemini Live additions; Google says Gemini already handles everyday tasks free in 190+ countries.
+- Independent detail from Ars Technica: with permission it can read and send email, access Drive files and manage the calendar through Personal Intelligence; on Android it connects to Google Messages in beta; at a login screen it can, after checking with the user, fill credentials from Google Password Manager; it can use Google Pay to buy something when directed or when a price drops to a set level. Calling and Google Pay are US-only for now, and the new Gemini Live background features are not available in the UK or Europe. Ars notes Google tried an agent called Spark earlier this year, later folded into a Tasks header.
+- Sources (opened and read 14 Dec 2026, 19:28 EET): https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/ (Google's own post, Josh Woodward, VP Labs, Gemini app and AI Studio, dated 2026-12-14); https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/ (Ars Technica, Ryan Whitwam, 14 Dec 2026 12:00 pm).
+- Status: VERIFIED, primary on Google's own domain, which is one of the approved primary domains, plus an independent outlet. Every capability claim is Google's and goes out as "Google says".
+- Duplicate check: the channel's nearest are "Google puts mini agents with their own email inside Chat and Docs", which is a Workspace product and not this one, and "Google's new speech models reach YouTube's automatic captions". The Gemini agent itself has not been covered. Channel last read live 14 Dec 16:13 EET, 45 Shorts; read it again before any build.
+- Hook, 15-20s: "Google's new agent reads your email and your calendar, and it will pay a bill for you before the late fee hits. It is free, and it starts rolling out in the US, Canada, Australia and South Korea today."
+- Queue note, my read only: a free consumer product from a named company that a viewer can picture themselves using is the profile the digest guidance ranks first, so this belongs at or near the top alongside Vellum. Main decides where.
+
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
 - Policy and security items are out of scope entirely, so they are not logged here.
