@@ -1,34 +1,16 @@
 {
- "updated": "2026-12-13T15:55:04.803036+02:00",
+ "updated": "2026-12-14T09:06:40.211661+02:00",
+ "news": "missing",
  "agents": {
   "manager": {
    "person": "Omar",
    "title": "Editor-in-Chief",
    "name": "Manager",
-   "state": "done",
-   "task": "daily report",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-13T09:04:17.018396+02:00",
-   "preview": "ملخص النهارده: اشتغلنا على سكربت واحد بس (هواوي أسند) ويوسف خلّصه، مريم ما قدرت تشتغل لأن الموديلز المجانية وقعت قبل المراجعة، والفيديو لسه "
-  },
-  "content": {
-   "name": "Script",
-   "state": "done",
-   "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-13T15:55:04.803036+02:00",
-   "preview": "**SCRIPT #1 — Huawei Ascend: المليون شريحة واللي جاي أكبر (d78 — زاوية تانية)**    ---  ### **HOOK (0-2s)**   **أنكر:** \"مليون شريحة Ascend "
-  },
-  "qa": {
-   "flagged": [],
-   "person": "Mariam",
-   "title": "QA & Fact-Check Lead",
-   "name": "QA",
-   "state": "failed",
-   "task": "review",
+   "state": "skipped",
+   "task": "no news input today",
    "model": null,
-   "at": "2026-12-13T09:04:17.018396+02:00",
-   "preview": ""
+   "at": "2026-12-14T09:06:40.211661+02:00",
+   "preview": "no news input"
   }
  }
 }
