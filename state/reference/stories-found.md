@@ -41,6 +41,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - Why not queued: it is a real product addition but it is a paid-plan beta feature, not breaking-grade, and the queue already holds four items. Flag it in the next digest rather than interrupt.
 - Hook if it is ever used: "You describe the widget you want, and Claude builds it and puts it on your home screen. It refreshes every 15 to 60 minutes, and it is in beta on the paid plans."
 
+### 21:51 — OpenAI launches Skydive: talk to your Mac and ChatGPT clicks and types for you (CANDIDATE, VERIFIED, fresh)
+
+- What: OpenAI released Skydive, a new interface in the ChatGPT desktop app for macOS that turns speech or typing into actions on the computer. It sees what is on screen, clicks, types and navigates across apps, and can draw or annotate on an overlay on top of your screen while it works. You can interrupt, redirect, or switch between voice and text mid-session, and stop it with an on-screen button, a double escape or the same shortcut.
+- Numbers: OpenAI says Skydive runs at over 10x the speed of ChatGPT's existing computer use. Axios and TechCrunch report OpenAI put it at 17x faster than its existing voice offering, and an OpenAI researcher said that in the fastest mode it clicks 300 times a minute, about 26x faster than the Terra model in ChatGPT. Cost, per TechCrunch: on the $100-a-month plan it consumes the whole allowance in about 5 hours a week, and on the $500-a-month plan, 25 hours a week.
+- Availability: rolling out today to all Pro users outside the European Economic Area, the UK and Switzerland, and to all Business Premium users globally, macOS only. Windows and the excluded Pro regions come later.
+- Sources (each opened and read 14 Dec 2026, 21:51 EET): https://openai.com/index/meet-skydive/ (OpenAI's own post, dated 2026-12-14); https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/ (TechCrunch, Tim Fernholz, 14 Dec 2026 11:38 AM PST); Axios (Ina Fried, 14 Dec 2:10 PM) and The Deep View (2:15 PM) were read through Techmeme only.
+- Status: VERIFIED, primary on OpenAI's own domain, which is on the approved primary list, plus independent outlets. The speed numbers are OpenAI's and the 10x and 17x compare different things, so any script has to say which: "over 10x faster than its existing computer use" is OpenAI's own wording, and 17x is against the existing voice offering. TechCrunch also reports a new two-stage safety stack, with a probe on the model's internal activations and a second reasoning system for anything it flags.
+- Duplicate check: Skydive has never been on the channel. The nearest are the Astra Short, which mentioned persistent mode in Codex, and "OpenAI's cyber models are now on Amazon Bedrock"; neither is this. Channel last read live 14 Dec 16:13 EET, 45 Shorts, so read the grid again before any build.
+- Hook, 15-20s: "You talk, and ChatGPT clicks and types on your Mac for you, about 300 clicks a minute. OpenAI says it is more than ten times faster than the computer use it had before, and it starts rolling out today."
+
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
 - Policy and security items are out of scope entirely, so they are not logged here.
