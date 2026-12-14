@@ -42,7 +42,12 @@ def model_reply(aid, msgs):
         except Exception as e:
             last = str(e)[:60]; print("model", m, "failed:", last, file=sys.stderr); time.sleep(8 if "429" in last else 2)
     return None, last
-ups = tg("getUpdates", offset=S["offset"], timeout=0).get("result", [])
+for _try in range(3):
+    try:
+        ups = tg("getUpdates", offset=S["offset"], timeout=0).get("result", []); break
+    except Exception:
+        if _try == 2: raise
+        time.sleep(1)
 if not os.path.exists(SF):   # first ever run: skip old backlog so nothing stale is answered
     S["offset"] = (ups[-1]["update_id"] + 1) if ups else 0
     json.dump(S, open(SF, "w")); print("initialized, skipped", len(ups)); sys.exit(0)
