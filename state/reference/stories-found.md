@@ -54,6 +54,17 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - Hook, 15-20s, corrected by Main 15 Dec 06:29: "You talk, and ChatGPT clicks and types on your Mac for you. OpenAI says it is more than ten times faster than the computer use it had before, and it starts rolling out today."
 - The 300-clicks-a-minute figure is OUT, and stays out of the stored hook and of every script. Main had it removed from the render on 15 Dec 06:29 because it is not supportable from OpenAI's post: it came from a researcher's remark at the demo, as reported by TechCrunch, not from the post itself. Recorded here because the hook I had stored contradicted my own rule for this story.
 
+## 2026-12-15
+
+### 08:32 — Nvidia tells Chinese customers it is suspending shipments of AI chips that still comply with US export rules (CANDIDATE, PARTLY, not queued)
+
+- What: Reuters reports, citing two people familiar, that Nvidia told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, a reversal of its long-held strategy of maximising sales to China. The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, and Nvidia also cancelled planned December small-scale shipments of its newly developed RTX Pro 5500. The people did not say why Nvidia paused the shipments or how long the halt would last, and Nvidia did not respond to a request for comment.
+- Numbers: four products; ByteDance, Alibaba and Tencent had ordered more than 3 million RTX Pro 5500 cards with a collective sticker price above $35B, per Reuters in October; revenue from China and Hong Kong customers rose to $11.05B in the quarter ended 25 October 2026, from $2.97B a year earlier.
+- Sources (opened and read 15 Dec 2026, 08:32 EET): https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html (CNBC carrying the Reuters exclusive, published 15 Dec 2026 12:26 AM EST); https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html (Reuters via Yahoo, 15 Dec 2026 12:09 AM EST).
+- Status: PARTLY. It is one exclusive carried by several outlets, resting on two unnamed people, with no Nvidia comment and no stated reason or duration. Every sentence needs "Reuters reports, citing two people familiar". It reaches VERIFIED only with an Nvidia statement or a genuinely independent outlet.
+- Duplicate check: nothing on the channel about Nvidia halting China shipments. The nearest are the Nvidia SEC filing Short and the smuggled-chips Short. Channel read live 15 Dec 06:28 EET, 45 Shorts.
+- Not queued: the queue holds five items and this one is PARTLY. Flagged to Main as available rather than pitched.
+
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
 - Policy and security items are out of scope entirely, so they are not logged here.
