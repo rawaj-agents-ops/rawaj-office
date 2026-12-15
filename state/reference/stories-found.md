@@ -15,7 +15,7 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - Sources (opened and read 15 Dec 2026, 17:42 EET): https://variety.com/2026/digital/news/new-york-times-strikes-ai-partnership-with-google-1236975099/ (Variety, Corbin Bolies, 15 Dec 2026 7:05 AM PT); https://www.niemanlab.org/reading/the-new-york-times-will-license-content-to-google-for-ai-products-and-services/ (Nieman Journalism Lab, 15 Dec 2026, quoting the Times' release).
 - Status: VERIFIED for the deal itself: the Times' own announcement plus Variety plus Nieman Lab. PARTLY for the terms, which are one sourced report from TheWrap.
 - Duplicate check: nothing on the channel about a Times-Google deal. The nearest is "The New York Times sues Musk's SpaceXSI over Grok", a different story. The 74-title list was pulled 15 Dec 09:10.
-- Not queued: Main sets the queue. Flagged as available.
+- Queue position 6 (Main, 15 Dec 17:44): the order is Vellum, Gemini, Skydive, Anthropic, Oracle, NYT, DeepSeek, maths. The angle that earns the place is the contrast in the hook: it licenses to Google days after suing another AI company. The audio stays on what the Times statement says and on that contrast. The multiyear term and the training rights stay out of the script entirely: one unnamed source at TheWrap, and Google would not comment. They go in the description marked as reported, not confirmed.
 - Hook (15-20s), verified ground only: "The New York Times just signed an AI licensing deal with Google. Its second one, and it lands days after the Times sued another AI company."
 
 ### 15:10 — Anthropic says it runs about 43,000 internal agents against about 5,300 employees (CANDIDATE, VERIFIED as the company's claim, not queued)
