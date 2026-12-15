@@ -10,6 +10,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-15 (continued after the archive move)
 
+### 20:46 — Google launches Lyria 4, a music model that plans the song before it generates (CANDIDATE, VERIFIED, not queued)
+
+- What: Google announced Lyria 4 on 15 December. Before generating audio it maps out a structured, timestamped song plan: sections from intro and build-up through verse, chorus, bridge and outro, with BPM, instrumentation, styling and lyrics for each. Because the plan is timestamped, a user can revise one section, one instrument or one lyric without regenerating the whole song. It also builds around the user's own recordings and does stem editing: extract, swap or re-orchestrate instruments around vocals, or make a cover that keeps the exact vocal and replaces the backing.
+- Numbers: tracks from 45 seconds up to five minutes, up from a three-minute maximum in earlier versions per The Verge. Rolling out in Google Flow Music, the Gemini API, Google AI Studio and the Gemini app for Google AI Ultra subscribers, plus a private preview in Gemini for business via the API.
+- Sources (opened and read 15 Dec 2026, 20:46 EET): https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/ (Google, The Lyria Team, 15 Dec 2026); https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music (The Verge, Stevie Bonifield, 15 Dec 2026 6:12 PM UTC).
+- Status: VERIFIED. Google's own post plus The Verge, and Google's page confirms Lyria 4 is the model released today, which satisfies the model-name rule.
+- Duplicate check: nothing on the channel about Lyria or a Google music model. The nearest are Suno's human-authored badge and Alibaba's HappyWan video model.
+- Not queued: Main sets the queue. Flagged as available rather than pitched.
+- Hook (15-20s): "Google's new music model writes the plan of the song before it writes the song. Then you change one verse without touching the rest."
+
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
 - Policy and security items are out of scope entirely, so they are not logged here.
@@ -21,6 +31,7 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - MODEL-NAME RULE (Main, 14 Dec 20:01): before any new model name goes into a script, confirm it is the model released today and not an earlier one. A model name that enters a video wrong stays wrong for years. Recorded after the Gemini 4 Live check: Google announced Gemini 4 Live on 2 December, and today's Gemini Live news is about features rather than the model, so the name was correctly left out of the script (Main checked d80 segment 5, which says only that the new Gemini Live features are global in 70+ languages).
 - FILE OWNERSHIP (Main, 15 Dec 06:34): I am the only writer of story entries in stories-found.md, including the hook and script-rule lines. The build agent writes only the PUBLISHED mark and the archive moves in that file, and it rebases immediately before writing. published.md, shorts-index.md and the archive files belong to the build agent alone. news_input.md is mine alone. If I hold a stale copy while the build agent is mid-write, I wait and re-pull rather than write over it. Consequence for the archive rules above: when a size threshold triggers, the move itself is the build agent's now, so I flag it and stop creating archive files myself.
 - WRITE PROTOCOL (Main, 15 Dec 06:39): before any write to stories-found.md, read the file's blob sha and size from the contents API (https://api.github.com/repos/rawaj-agents-ops/rawaj-office/contents/state/reference/stories-found.md), not from raw.githubusercontent, which served stale copies twice on 15 Dec and nearly caused a rewrite over existing work. After the write, confirm with the contents API again and compare bytes against the intended text.
+
 
 
 
