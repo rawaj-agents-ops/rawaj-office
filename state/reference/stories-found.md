@@ -10,6 +10,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-15 (continued after the archive move)
 
+### 01:21 — SemiAnalysis benchmark puts OpenAI's Jalapeño at up to 17x Nvidia's Vera Rubin NVL72 on performance per watt (CANDIDATE, PARTLY, not queued)
+
+- What: SemiAnalysis's public InferenceX benchmark, updated 14 December, reports that on Meta's Muse Spark 1.3/Open 816B in its AgentX agentic test at FP4, OpenAI's Jalapeño delivered 22.1 million tokens per second per megawatt of provisioned utility power at 4.36 s P90 end-to-end latency, against 1.29 million tokens/s per MW at 4.39 s for Nvidia's Vera Rubin NVL72. That is about 17x on that one comparison.
+- What it is not: one benchmark, one model, one precision, matched on latency. It is not a general claim that Jalapeño is 17x more efficient. OpenAI's own post on Jalapeño's first results (25 August 2026) gives 1.5 to 1.9 times more AI work per watt at peak throughput and 1.7 to 3.6 times lower end-to-end latency against "the comparison systems", a much smaller and different claim. Do not mix the two.
+- Sources (opened and read 16 Dec 2026, 01:21 EET): https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark (SemiAnalysis InferenceX, updated 14 Dec 2026, with the workload and the two throughput figures); https://openai.com/index/jalapeno-first-results/ (OpenAI, 25 Aug 2026, for the older smaller figures).
+- Status: PARTLY. The 17x is one benchmark operator's own measurement, published with its method, and neither OpenAI nor Nvidia has responded to it. Every use needs "SemiAnalysis's benchmark shows", the workload named, and the fact that it is one comparison.
+- Duplicate check: nothing on the channel about Jalapeño or Vera Rubin. The nearest is "Nvidia misses its SEC filing deadline", a different story.
+- Not queued: flagged to Main for a decision on framing before anyone pitches it. Hook only if Main wants one: "One benchmark says OpenAI's own chip does 17 times more work per watt than Nvidia's flagship. On one model, at one precision, at the same latency."
+
 ### 20:46 — Google launches Lyria 4, a music model that plans the song before it generates (CANDIDATE, VERIFIED, not queued)
 
 - What: Google announced Lyria 4 on 15 December. Before generating audio it maps out a structured, timestamped song plan: sections from intro and build-up through verse, chorus, bridge and outro, with BPM, instrumentation, styling and lyrics for each. Because the plan is timestamped, a user can revise one section, one instrument or one lyric without regenerating the whole song. It also builds around the user's own recordings and does stem editing: extract, swap or re-orchestrate instruments around vocals, or make a cover that keeps the exact vocal and replaces the backing.
