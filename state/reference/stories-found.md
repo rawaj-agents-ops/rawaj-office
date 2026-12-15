@@ -17,7 +17,7 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - Sources (opened and read 15 Dec 2026, 20:46 EET): https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/ (Google, The Lyria Team, 15 Dec 2026); https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music (The Verge, Stevie Bonifield, 15 Dec 2026 6:12 PM UTC).
 - Status: VERIFIED. Google's own post plus The Verge, and Google's page confirms Lyria 4 is the model released today, which satisfies the model-name rule.
 - Duplicate check: nothing on the channel about Lyria or a Google music model. The nearest are Suno's human-authored badge and Alibaba's HappyWan video model.
-- Not queued: Main sets the queue. Flagged as available rather than pitched.
+- Queue position 7 (Main, 15 Dec 20:48): the order is Vellum, Gemini, Skydive, Anthropic, Oracle, NYT, Lyria, DeepSeek, maths. The hook is the whole story: the model plans the song first, so one verse can change without touching the rest. The script keeps the five-minute limit and the stem editing; the product-surface list (Flow Music, Gemini API, AI Studio, the Gemini app) drops to the description.
 - Hook (15-20s): "Google's new music model writes the plan of the song before it writes the song. Then you change one verse without touching the rest."
 
 ## Standing notes
