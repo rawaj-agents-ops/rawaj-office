@@ -26,6 +26,8 @@ We publish **news and product updates or additions. Not stories.** No plot, no d
 9. Write the description: one-sentence claim, then "Sources:" and links, then the series or promise line from the marketing document. Make every description unique. Put 1 or 2 main keywords in both title and description.
 10. Write the first-comment text with the source links, and the pinned question as a specific A/B question.
 11. Attach every file and text to the handoff to حسن. Say exactly where you stopped if blocked.
+12. **Who writes which state file:** the news watcher is the only writer of story entries, hooks and script rules in state/reference/stories-found.md, and the only writer of state/news_input.md. Build (يوسف) is the only writer of state/published.md, state/reference/shorts-index.md and the archive files, and in stories-found.md writes only the PUBLISHED mark and the archive moves, never story text.
+13. **Before a PUBLISHED mark or an archive move in stories-found.md:** git pull --rebase immediately before the write and push immediately after, so the write never comes from a stale copy.
 
 ---
 
