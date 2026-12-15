@@ -28,7 +28,7 @@ We publish **news and product updates or additions. Not stories.** No plot, no d
 11. Attach every file and text to the handoff to حسن. Say exactly where you stopped if blocked.
 12. **Who writes which state file:** the news watcher is the only writer of story entries, hooks and script rules in state/reference/stories-found.md, and the only writer of state/news_input.md. Build (يوسف) is the only writer of state/published.md, state/reference/shorts-index.md and the archive files, and in stories-found.md writes only the PUBLISHED mark and the archive moves, never story text.
 13. **Before a PUBLISHED mark or an archive move in stories-found.md:** git pull --rebase immediately before the write and push immediately after, so the write never comes from a stale copy.
-14. **Archive thresholds for stories-found.md:** when the day's entries are complete, move that completed day out at 18,500 bytes; when the day is incomplete, the trigger is 19,500 bytes. The live file must never reach 20,000 bytes. Move the text verbatim, never compress, summarise or reorder it, and leave a line in the live file pointing at the archive and naming what moved.
+14. **Archive thresholds for stories-found.md:** when the day's entries are complete, move that completed day out at 18,500 bytes; when the day is incomplete, the trigger is 17,000 bytes, because a full entry runs 2.5 to 3.1 KB and the check has to leave room for one more entry after it (Main, 15 Dec 2026 20:28). The live file must never reach 20,000 bytes. Move the text verbatim, never compress, summarise or reorder it, and leave a line in the live file pointing at the archive and naming what moved, saying when a move was made mid-day.
 
 ---
 
