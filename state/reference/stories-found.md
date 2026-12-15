@@ -8,6 +8,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-15
 
+### 15:10 — Anthropic says it runs about 43,000 internal agents against about 5,300 employees (CANDIDATE, VERIFIED as the company's claim, not queued)
+
+- What: Anthropic published "Evidence from scaling agents at Anthropic" on 15 December. It says that by October 2026 its most-used internal agent platform had about 43,000 agents running at any one time, against about 5,300 employees, and that about three-quarters of those agents work in teams of 10 or more. It also says the share of agent output that is work a person would need a workweek or more for rose from 4% in March to about 70% in October, and that work with no clear specification rose from 5% to 41% of the sessions where agents successfully collaborated with people.
+- Numbers, all Anthropic's own: ~43,000 agents against ~5,300 employees; about three-quarters of agents in teams of 10+; week-or-longer work 4% to ~70%; unspecified work 5% to 41%; agents author over 90% of the changes merged into the main codebase; Claude led 26% of AI R&D in August, up from under 1% in February; and a team of 1,000 agents formalized a proof of Fermat's Last Theorem in 30 hours.
+- Sources (opened and read 15 Dec 2026, 15:10 EET): https://www.anthropic.com/institute/scaling-agents (Anthropic, The Anthropic Institute, published 15 Dec 2026).
+- Status: VERIFIED as Anthropic's own account of its own internal usage, under the primary-source exception for Anthropic. Every figure is the company's claim about itself and has to be spoken as "Anthropic says". There is no independent check of internal agent counts, and none is possible.
+- Duplicate check: nothing on the channel about internal agent counts. The full 74-title list was pulled at 09:10 EET today; the nearest Anthropic items are the Explore page, the math papers and the January training delay.
+- Not queued: Main sets the queue. Flagged as available rather than pitched.
+- Hook (15-20s): "Anthropic says it now runs 43,000 AI agents for 5,300 employees. Three quarters of them work in teams."
+
 ### 13:10 — Oracle delivered OpenAI's Abilene campus ahead of schedule: 455,000 GB200 GPUs across 832 MW (CANDIDATE, VERIFIED, merged into queue position 4)
 
 - What: On Oracle's fiscal Q2 2027 earnings call on 14 December, co-CEO Clay Magouyrk said Oracle had delivered the Abilene, Texas campus for OpenAI ahead of schedule, with 455,000 Nvidia GB200 GPUs across 832 megawatts of IT load. OpenAI president and co-founder Greg Brockman thanked Oracle publicly the same day: "Grateful for our partnership with Oracle", a post on X. The site is a flagship of OpenAI's Stargate build-out and is designed for up to 1.2 gigawatts once complete.
@@ -50,6 +60,7 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - MODEL-NAME RULE (Main, 14 Dec 20:01): before any new model name goes into a script, confirm it is the model released today and not an earlier one. A model name that enters a video wrong stays wrong for years. Recorded after the Gemini 4 Live check: Google announced Gemini 4 Live on 2 December, and today's Gemini Live news is about features rather than the model, so the name was correctly left out of the script (Main checked d80 segment 5, which says only that the new Gemini Live features are global in 70+ languages).
 - FILE OWNERSHIP (Main, 15 Dec 06:34): I am the only writer of story entries in stories-found.md, including the hook and script-rule lines. The build agent writes only the PUBLISHED mark and the archive moves in that file, and it rebases immediately before writing. published.md, shorts-index.md and the archive files belong to the build agent alone. news_input.md is mine alone. If I hold a stale copy while the build agent is mid-write, I wait and re-pull rather than write over it. Consequence for the archive rules above: when a size threshold triggers, the move itself is the build agent's now, so I flag it and stop creating archive files myself.
 - WRITE PROTOCOL (Main, 15 Dec 06:39): before any write to stories-found.md, read the file's blob sha and size from the contents API (https://api.github.com/repos/rawaj-agents-ops/rawaj-office/contents/state/reference/stories-found.md), not from raw.githubusercontent, which served stale copies twice on 15 Dec and nearly caused a rewrite over existing work. After the write, confirm with the contents API again and compare bytes against the intended text.
+
 
 
 
