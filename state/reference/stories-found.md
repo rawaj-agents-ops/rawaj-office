@@ -8,6 +8,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-15
 
+### 17:42 — The New York Times signs an AI content-licensing deal with Google (CANDIDATE, VERIFIED for the deal, PARTLY for the terms, not queued)
+
+- What: The Times announced on 15 December a content-licensing deal with Google that lets its journalism power Google's AI platforms. Its own release calls it "an expansion" of the "existing commercial partnership with Google". It is the Times' second content-licensing deal, after Amazon last year, and it lands days after the paper sued OpenAI and, last week, SpaceXSI. The Times: "This new A.I. content agreement aligns with our approach to engaging in these partnerships when they are consistent with our strategy and recognize the value of our journalism." Google did not respond to a request for comment.
+- Terms, reported not confirmed: TheWrap says, citing a source, that the multiyear deal lets Google train models on Times text and show real-time summaries and excerpts. That is not in the Times' release and Google has not commented.
+- Sources (opened and read 15 Dec 2026, 17:42 EET): https://variety.com/2026/digital/news/new-york-times-strikes-ai-partnership-with-google-1236975099/ (Variety, Corbin Bolies, 15 Dec 2026 7:05 AM PT); https://www.niemanlab.org/reading/the-new-york-times-will-license-content-to-google-for-ai-products-and-services/ (Nieman Journalism Lab, 15 Dec 2026, quoting the Times' release).
+- Status: VERIFIED for the deal itself: the Times' own announcement plus Variety plus Nieman Lab. PARTLY for the terms, which are one sourced report from TheWrap.
+- Duplicate check: nothing on the channel about a Times-Google deal. The nearest is "The New York Times sues Musk's SpaceXSI over Grok", a different story. The 74-title list was pulled 15 Dec 09:10.
+- Not queued: Main sets the queue. Flagged as available.
+- Hook (15-20s), verified ground only: "The New York Times just signed an AI licensing deal with Google. Its second one, and it lands days after the Times sued another AI company."
+
 ### 15:10 — Anthropic says it runs about 43,000 internal agents against about 5,300 employees (CANDIDATE, VERIFIED as the company's claim, not queued)
 
 - What: Anthropic published "Evidence from scaling agents at Anthropic" on 15 December. Its own sentence, verbatim: "As of October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, up from about 30,000 in August. By comparison, we had about 5,300 employees this fall." The post defines an agent as one of "many instances of Claude that carry out tasks largely by coordinating among themselves", so the 43,000 is concurrent Claude instances on one internal platform, not distinct agents over a period. It also says "About three-quarters of agents now work in teams of 10 or more", that work a person would need a workweek or more for rose from 4% in March to about 70% of agents' output in October, and that work with no clear specification rose from 5% to 41% of the sessions where agents successfully collaborated with people.
