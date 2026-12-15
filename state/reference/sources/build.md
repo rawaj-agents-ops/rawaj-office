@@ -92,3 +92,10 @@ Still open, checked before every handoff:
 - Length: the two durations I logged from the channel are 52.8 s (d73) and 56.57 s (d75). Both came in under a minute.
 - The published minute is never guessed. d73 was logged at 08:35 and corrected to 08:31 the same morning; d75 was logged at 13:37 from the publish confirmation and is still waiting on Studio. Every row's minute comes from Studio or the publish confirmation, and a same-day correction is normal.
 - FLAG: I have no record in this lane of renderer-side fixes made between d70 and d77 beyond the eight above, which Main sent on 11 Dec. The render happens with حسن; anything else that was fixed has to be sent to me before it goes in this file.
+
+## Writing to the repo: encoding and cache (added 15 Dec 2026, after I damaged role-briefs.md)
+
+- Repo content comes back through base64. Decode it in Python (base64.b64decode(...).decode("utf-8")) or read it through the git blobs API, and never treat the response as latin-1 text. Reading role-briefs.md that way on 15 Dec 2026 turned "أحمد" into mojibake, and two commits went in with the Arabic broken before I caught it.
+- Before any write, confirm the Arabic characters are intact, not just the English markers: the file must still contain a known Arabic string such as "أحمد" or "يوسف", and no U+00D8 character (the tell of UTF-8 read as latin-1) may appear. Checking only for English headings is what let the damage through.
+- The commits list from the API is cached. Add a nonce query parameter when you need the newest state, and verify a commit by reading its file blob through the git blobs API rather than by re-querying the list.
+- After a write, compare the committed blob to the file you prepared: fetch the commit, take files[].sha, read /git/blobs/<sha>, base64-decode it and compare byte for byte.
