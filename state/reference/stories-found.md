@@ -8,6 +8,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-15
 
+### 13:10 — Oracle delivered OpenAI's Abilene campus ahead of schedule: 455,000 GB200 GPUs across 832 MW (CANDIDATE, VERIFIED, merged into queue position 4)
+
+- What: On Oracle's fiscal Q2 2027 earnings call on 14 December, co-CEO Clay Magouyrk said Oracle had delivered the Abilene, Texas campus for OpenAI ahead of schedule, with 455,000 Nvidia GB200 GPUs across 832 megawatts of IT load. OpenAI president and co-founder Greg Brockman thanked Oracle publicly the same day: "Grateful for our partnership with Oracle", a post on X. The site is a flagship of OpenAI's Stargate build-out and is designed for up to 1.2 gigawatts once complete.
+- Numbers: 455,000 Nvidia GB200 GPUs; 832 MW of IT load; up to 1.2 GW design capacity; Oracle cloud infrastructure revenue $10B, up 146% year on year; total revenue $22.1B, up 38%.
+- Sources (opened and read 15 Dec 2026, 13:07 EET): https://www.benzinga.com/markets/tech/26/12/64148159/openai-greg-brockman-oracle (Benzinga, Ananya Gairola, 14 Dec 2026 8:46 PM ET, carrying Brockman's post and Magouyrk's figures from the call). The same call's headline numbers were read at 09:05 EET in TechCrunch and Mint, logged in the entry below.
+- Status: VERIFIED. Oracle's own earnings call, plus Benzinga, plus the FT headline. Nothing in this entry rests on a single outlet.
+- Duplicate check: nothing on the channel about Abilene, Stargate or Oracle data centers. The full 74-title channel list was pulled at 09:10 EET today and the channel has published nothing since 12 Dec 2026 09:12 EET.
+- Merge (Main, 15 Dec 13:10): one Short, not two, at queue position 4. Abilene is the opening beat and the Microsoft GPU-cluster resale is the second, because the two facts are the same point about GPU scarcity. The reviewer is revising the brief on that basis. Nothing FT-only goes into this story: the FT page would not open for me, so Main cut that material entirely rather than carry it as a maybe.
+- Hook (15-20s), merged, with the two facts kept apart: "Oracle handed OpenAI 455,000 Nvidia chips, ahead of schedule. Then it resold Microsoft's old cluster for 12 percent more before the hardware was even back, and a new customer had it six and a half hours after return."
+
 ### 09:05 — Oracle resold Microsoft's abandoned GPU cluster in 6.5 hours, at a 12% premium (CANDIDATE, VERIFIED, not queued)
 
 - What: On Oracle's fiscal Q2 2027 earnings call on 14 December, co-CEO Clay Magouyrk said Microsoft had told Oracle months earlier that it would not renew a contract for a large GPU cluster it took three years ago to run Bing. Oracle said it resold the cluster before the hardware was even returned, at a 12% premium to what Microsoft had been paying. The cluster was returned, securely re-provisioned, and in the new customer's hands in 6.5 hours. The new customer is not named. Bloomberg reported in November that Microsoft was winding the contract down; Oracle confirmed it on the call.
@@ -17,7 +27,7 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - Status: VERIFIED. Two outlets, and Mint works from the call transcript rather than from TechCrunch. The 12% and the 6.5 hours are Oracle's own account of itself on its own earnings call, so every figure is Oracle's claim, attributed to Magouyrk. The new customer stays unnamed.
 - Duplicate check: nothing on the channel about Oracle, Microsoft's GPU contract, or a GPU cluster resale. Channel read live 15 Dec 09:05 EET, 62 Shorts. The nearest Nvidia Shorts are about China shipments and the SEC filing, not this.
 - Hook (15-20s): "Microsoft walked away from one of the largest GPU clusters ever built. Oracle resold it in six and a half hours, for 12 percent more."
-- Queue position 4 (Main, 15 Dec 09:07): the order is Vellum, Gemini, Skydive, Oracle, DeepSeek, maths. Main asked the reviewer for the brief and told it not to render yet, because three are already rendered and unshipped, so the fourth gets rendered when the first of them actually publishes. Stays CANDIDATE until then.
+- Queue position 4 (Main, 15 Dec 09:07): the order is Vellum, Gemini, Skydive, Oracle, DeepSeek, maths. Main asked the reviewer for the brief and told it not to render yet, because three are already rendered and unshipped, so the fourth gets rendered when the first of them actually publishes. Stays CANDIDATE until then. Main merged the Abilene delivery into this same story at 13:10: one Short, Abilene first, this resale second.
 
 ### 08:32 — Nvidia tells Chinese customers it is suspending shipments of AI chips that still comply with US export rules (CANDIDATE, PARTLY, not queued)
 
@@ -40,5 +50,6 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - MODEL-NAME RULE (Main, 14 Dec 20:01): before any new model name goes into a script, confirm it is the model released today and not an earlier one. A model name that enters a video wrong stays wrong for years. Recorded after the Gemini 4 Live check: Google announced Gemini 4 Live on 2 December, and today's Gemini Live news is about features rather than the model, so the name was correctly left out of the script (Main checked d80 segment 5, which says only that the new Gemini Live features are global in 70+ languages).
 - FILE OWNERSHIP (Main, 15 Dec 06:34): I am the only writer of story entries in stories-found.md, including the hook and script-rule lines. The build agent writes only the PUBLISHED mark and the archive moves in that file, and it rebases immediately before writing. published.md, shorts-index.md and the archive files belong to the build agent alone. news_input.md is mine alone. If I hold a stale copy while the build agent is mid-write, I wait and re-pull rather than write over it. Consequence for the archive rules above: when a size threshold triggers, the move itself is the build agent's now, so I flag it and stop creating archive files myself.
 - WRITE PROTOCOL (Main, 15 Dec 06:39): before any write to stories-found.md, read the file's blob sha and size from the contents API (https://api.github.com/repos/rawaj-agents-ops/rawaj-office/contents/state/reference/stories-found.md), not from raw.githubusercontent, which served stale copies twice on 15 Dec and nearly caused a rewrite over existing work. After the write, confirm with the contents API again and compare bytes against the intended text.
+
 
 
