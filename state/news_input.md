@@ -1,54 +1,59 @@
 # Rawaj Studio: daily news input
 
-DATE: 2026-12-13
+DATE: 2026-12-15
 
-Suggested lead (from the office, not the founder): ITEM 1 (Huawei) is the reserved candidate for today. ITEM 2 is partial and stays out unless the Reuters original is opened.
+Suggested lead (from the office, not the founder): five verified stories, in Main's order. Publishing has been blocked since 13 December on YouTube verification, so nothing here is publishable until that clears. ITEM 1 and ITEM 2 are already rendered and are the first two the moment it opens.
 
 ITEM 1
-headline: Huawei says its Ascend AI chip shipments topped 1 million in 2026 and expects 2026 revenue above 1 trillion yuan
-what happened: Huawei's rotating chairman Xu Zhijun said at the company's 2026 global core supplier conference that shipments of its Ascend AI chips exceeded 1 million units in 2026, beating the company's initial forecast for the year, and that Huawei expects 2026 revenue to surpass its previous record and top 1 trillion yuan. He said insufficient supply will remain Huawei's main constraint and asked suppliers to expand capacity and develop domestic alternatives. He said Ascend shipments are expected to grow tenfold over the next five years, with the chips moving at nearly one generation per year and computing power doubling each generation.
-numbers: more than 1 million Ascend units shipped in 2026; 2026 revenue expected above 1 trillion yuan, about $150 billion (China Daily prints $149.7 billion); previous revenue record 891 billion yuan in 2020 and more than 880 billion yuan in 2025. The tenfold figure is a five-year forecast from here, not growth that has already happened.
-source URL: https://www.chinadaily.com.cn/a/202612/12/WS6b1ce565e4b03ebf851a1d20.html
-also: https://www.globaltimes.cn/page/202612/1376100.shtml, https://www.moneycontrol.com/news/business/huawei-says-ascend-shipments-topped-1-million-beat-expectations-14102198.html (Bloomberg copy), https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls
-published: 2026-12-12
-confirmed / unclear: VERIFIED on the figures. Four outlets opened by me on 13 Dec 06:29 to 06:30 EET: China Daily (Ma Si, updated 12 Dec 14:10), Global Times (Ma Tong, 12 Dec 13:38), Moneycontrol carrying Bloomberg (12 Dec 11:20 IST), and SCMP (Ann Cao, 12 Dec 15:19). All four carry the 1 million 2026 shipments, the tenfold five-year expectation and the 1 trillion yuan revenue expectation. COMPANY-STATED: every number is Huawei's own, from its rotating chairman's speech; no independent audit. China Daily and Global Times are Chinese state media, so the Bloomberg copy at Moneycontrol is the independent-ish confirmation of the same speech. Keep "Huawei says" in the same sentence as the number. No market-share figure, no Nvidia comparison and no "ditching" language in any of the four.
-Short: not published yet. Main reserved it as today's candidate (d78).
+headline: Meta bought books in bulk, cut the spines off and scanned them to train its AI
+what happened: Politico reports, from newly unsealed documents in the author and publisher lawsuits against Meta, that after a judge ruled last summer that downloading pirated books for AI training was probably illegal, Meta moved to buying physical books, cutting off their spines and scanning the text. Internal documents show Meta staffers "laid out an aggressive strategy to acquire and scan up to 20 million books within months", and at one point Meta contemplated spending as much as $80 million on 1 million books in roughly two weeks, with a staff memo saying "We're also starting to impact global supply of scanners". Both figures are plans, not purchases. Meta's own interrogatory responses in Entrepreneur Media v. Meta name the people who decided: Chris Cox, Nat Friedman, Aparna Ramani and Susan Li, with Alexandr Wang added in September and Susan Li identified as approving funding. The plaintiffs' filing of 11 December states that "Meta has admitted that books acquired and scanned through Project Vellum were used to train the Muse Spark family of models".
+numbers: up to 20 million books planned within months; up to $80 million for 1 million books in roughly two weeks. Both are plans, not completed purchases.
+source URL: https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors
+also: https://torrentfreak.com/images/meta-rog-responses.pdf (Meta's second supplemental interrogatory responses, Doc. 170-1, filed 6 Oct 2026), https://storage.courtlistener.com/recap/gov.uscourts.cand.481471/gov.uscourts.cand.481471.16.0.pdf (plaintiffs' response to the order to show cause, Doc. 16, filed 11 Dec 2026)
+published: 2026-12-14
+confirmed / unclear: VERIFIED on one outlet plus the primary documents. The program, the bulk purchase and scanning, the Muse Spark training and the named executives are in the court filings. The $80 million, the 1 million books, the 20 million and the spine-cutting are Politico's, from internal records. ATTRIBUTION IS MANDATORY: "Politico reports" is spoken in the audio for those details, the detail card carries POLITICO-REPORTED and the program card carries COURT FILING, and one line says the court filings confirm the program and name who approved it. Meta's fair-use position is its own statement to Politico, not a ruling in the file.
+Short: not published yet. Queue position 1, already rendered.
 
 ITEM 2
-headline: Character.AI's court-appointed privacy ombudsman says the company collected data on 190 million users and that more than 100 million may be under 18
-what happened: The consumer privacy ombudsman appointed in Character.AI's Chapter 11 case filed her first report, saying the company collected data on 190 million users since 2021 and that more than 100 million of them may have been under 18, and recommending conditions on the platform's sale, including opt-in consent from adult users before their accounts and chats transfer to a buyer.
-numbers: 190 million users since 2021; more than 100 million possibly under 18.
-source URL: https://www.techmeme.com/261212/p17 (Reuters, Dietrich Knauth)
-also: https://ppc.land/ask-first-sell-later-character-ai-ombudsman-wants-opt-in-for-chats/ (12 Dec), https://siliconnoon.com/characterai-data-sale-100m-of-its-190m-users-may-be-minors/
+headline: Google's new Gemini agent reads your email and calendar, and will pay a bill before the late fee hits
+what happened: Google introduced the new Gemini agent, one continuous conversation in a new Agent tab across mobile, web, macOS and Windows. It gives a morning rundown of priorities, schedule clashes and inbox updates, flags an unpaid invoice before a late fee or a double booking, and runs errands in the background: organising Google Calendar, drafting Gmail replies, comparing prices on the web, calling businesses. With permission it reads and sends email, reaches Drive and manages the calendar; on Android it connects to Google Messages in beta; at a login screen it can, after checking with the user, fill credentials from Google Password Manager; it can use Google Pay to buy something when told to or when a price drops to a level the user sets. It is free, launching in the US, Canada, Australia and South Korea, with Gemini Live gaining agentic features globally in 70+ languages.
+numbers: free; four launch countries; 70+ languages for the Gemini Live additions; Google says Gemini already handles everyday tasks free in 190+ countries.
+source URL: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+also: https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/, https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html
+published: 2026-12-14
+confirmed / unclear: VERIFIED on Google's own post, which is an approved primary source, plus two independent outlets. Calling and Google Pay are US-only for now, and the new Gemini Live background features are not available in the UK or Europe. NO MODEL NAME IN THE SCRIPT: Gemini 4 Live was announced on 2 December, not today. Spark stays in the description, never the audio.
+Short: not published yet. Queue position 2, already rendered.
+
+ITEM 3
+headline: OpenAI's Skydive lets you talk to your Mac and watch ChatGPT click and type for you
+what happened: OpenAI released Skydive, a new interface in the ChatGPT desktop app for macOS. It sees what is on screen, clicks, types and moves between apps, and can draw or annotate on an overlay on top of the screen. The user can interrupt, redirect, switch between voice and text mid-session, and stop it with an on-screen button, a double escape or the shortcut. OpenAI says it runs at over 10x the speed of ChatGPT's existing computer use, and the measurement section gives the exact comparison, quoted: "Skydive's response time is 17x faster on our Default tier, or 26x faster on our Fastest tier, compared to using the same model with existing ChatGPT computer use (GPT-6.1 Terra on the Fast tier)." Rolling out to all Pro users outside the European Economic Area, the UK and Switzerland, and to all Business Premium users globally, macOS only.
+numbers: over 10x faster than existing computer use in the opening line; 17x on the Default tier and 26x on the Fastest tier against GPT-6.1 Terra on the Fast tier. TechCrunch: on the $100-a-month plan it uses the whole allowance in about 5 hours a week, and on the $500-a-month plan, 25 hours a week.
+source URL: https://openai.com/index/meet-skydive/
+also: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
+published: 2026-12-14
+confirmed / unclear: VERIFIED on OpenAI's own post, an approved primary source, plus TechCrunch. Every speed figure compares Skydive with the same existing ChatGPT computer use on different tiers; never present 17x as faster than the voice offering. The 300-clicks-a-minute figure is out: it came from a researcher's remark reported by TechCrunch, not from OpenAI's post, and Main removed it from the render on 15 December.
+Short: not published yet. Queue position 3.
+
+ITEM 4
+headline: DeepSeek says its new model was trained on Nvidia chips and Huawei's Ascend 950DT at the same time
+what happened: DeepSeek released DeepSeek-V4.1-Flash-1214, live across its web app, phone app and API under the same model name with the API method and pricing unchanged, weights on Hugging Face under the MIT licence. Its change log states: "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214." It adds background computer use through an agent harness, uses parallel tool calls to cut waiting time, and is stronger at kernel authoring and infrastructure design.
+numbers: against V4.1-Flash-1017: Terminal-Bench 4.1 61.1 from 39.2; Terminal-Bench Science 0.1 46.5 from 11.3; SWE-sweep 13.1 from 4.9; OSWorld V2.1 83.3 from 74.9; THU-ResearchMath 65.7 from 42.7. DeepSeek says it still trails the leading proprietary models.
+source URL: https://api-docs.deepseek.com/updates
+also: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214, https://www.yicai.com/news/103481871.html
+published: 2026-12-14
+confirmed / unclear: VERIFIED on DeepSeek's own change log plus an independent outlet. Quote the joint-training sentence verbatim, name Ascend 950DT, draw no inference that anyone left Nvidia, put "DeepSeek says" on every number, and say it still trails the paid models.
+Short: not published yet. Queue position 4.
+
+ITEM 5
+headline: OpenAI published twelve maths manuscripts, including claimed proofs of abc, Schanuel and the extended Riemann hypothesis
+what happened: OpenAI added twelve manuscripts to its public openai/math repository on 12 December: eight on transcendence including Schanuel's conjecture, three Diophantine including the abc conjecture with an explicit constant, and one 145-page paper on the extended Riemann hypothesis for Dedekind zeta functions. The repository says the work came from "an unnamed internal OpenAI model", that about 42% of top-line results are formalized in Lean, and that "some of the unformalized results could have issues". Andrew Sutherland, a mathematician at MIT, built and checked the Lean code himself: all nine Schanuel challenge statements pass every check, and three of four abc challenges pass, with the fourth failing the comparator over a difference in an auxiliary proof term that every kernel accepts. His pages cover only those two families, so nothing independent covers the Riemann paper.
+numbers: 12 new manuscripts; 748 in the repository in 379 families; about 42% of top-line results formalized; abc paper 82 pages, Schanuel 21, extended Riemann hypothesis 145.
+source URL: https://raw.githubusercontent.com/openai/math/main/history.md
+also: https://math.mit.edu/~drew/abc/, https://math.mit.edu/~drew/schanuel/, https://www.businessinsider.com/openai-math-solutions-list-2026-12, https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/
 published: 2026-12-12
-confirmed / unclear: PARTLY. The Reuters original was not opened. What I saw on 13 Dec 06:30 EET was Techmeme's summary crediting Dietrich Knauth at Reuters, plus two secondary write-ups. The 190 million and 100 million+ figures are the ombudsman's findings as reported, so they stay REPORTED until the filing or the Reuters piece is opened. Not enough for a Short.
-Short: not published. Out unless the Reuters original or the filing is opened and checked.
+confirmed / unclear: VERIFIED for the release and for what the Lean checks returned; the mathematics is OpenAI's claim with partial outside checking. Never "solved" or "proved" in our own words. The Riemann hypothesis stays in the body as OpenAI's claim and never in the hook. Quote Sutherland's caveat: "The statements checked are those in OpenAI's challenge files; whether they say what the papers claim is a separate question, not settled by these checks."
+Short: not published yet. Queue position 5.
 
-Nothing closed on 13 Dec: no Short has gone out since d76 at 09:12 on 12 Dec.
+NOT QUEUED, logged and available if wanted: Huawei's Ascend shipment figures (backup), Perplexity at a $35B valuation with Nvidia backing, Claude building custom phone widgets on paid plans.
 
-Still open from 10 Dec, not published: FLUX 3.1 Video from Black Forest Labs (9 Dec), logged in stories-archive-2026-12-10.md with BFL's leaderboard and per-second pricing claims. It was ITEM 4 on 10 Dec and never got a slot.
-
-Reserve from the 11 Dec digest, not queued as ITEMs and not opened by me: Claude Duet out of research preview in 150+ countries on Pro, Max, Ultra and Team, not in the EEA, UK or Switzerland; Meta Edits Plus at $4.99 a month with 200GB, which the digest marks single-sourced on the price. Each needs opening and checking before it becomes an ITEM.
-
-Checked and dropped from the 13 Dec digest, reported in the digest and not opened by me: akm.ru on Opus 5.5 being cheaper (an aggregator, not a primary outlet), an Anthropic survey, Kaon at $265M, and the rest of the river was politics, which stays out.
-
----
-## CLOSED, do not use
-- Apple's HomeView 27.3 adds ChatGPT, Claude and Gemini to the home hub: 7 apps named by 9to5Mac and MacRumors, paired iPhone needs iOS 27.3 which is not out yet. Was d76, published 2026-12-12 as aWYwLCph1Mk. Closed 2026-12-12.
-- OpenAI and Anthropic each put $100 million into a $240 million San Francisco housing fund: two outlets, $100M each. Was d73, published 2026-12-11 as vRNOfe0Yi3o. Closed 2026-12-12.
-- Google's Gemini Transcribe models now write YouTube's automatic captions: 88 and 93 languages, 2.6% streaming WER. Was d75, published 2026-12-11 as _PrQfBtLerA. Closed 2026-12-12.
-- California statewide OpenAI agreement: ChatGPT Enterprise, 50% usage discount, no monthly fee. Was d48. Closed 2026-12-07.
-- Investor sues Larry Ellison and other Oracle leaders for about $2 billion. Was d49. Closed 2026-12-07.
-- OpenAI claims its AI model refuted the smooth 4D Poincare conjecture: six papers, Nature carried it on 5 December, no outside verification. Was d50, published 2026-12-07 as _J0SQTHjxMo. Closed 2026-12-08.
-- China's Moore Threads delivered 20,000 MTT S5000 GPUs to one AI training cluster: Bloomberg via Techmeme, customer unnamed. Was d51, published 2026-12-07 as Fj3NzxXNKxc. Closed 2026-12-08.
-- OpenAI gives every ChatGPT Dot its own email address: one address per dot, it can send without showing a draft. Was d70, published 2026-12-10 as xKwvDe8hBSU. Closed 2026-12-11.
-- Anthropic opens a Claude Explore page for artifacts shared inside a company: beta, public page not in the EU or UK. Was d71, published 2026-12-10 as tT69yvhWcDY. Closed 2026-12-11.
-- ModelBest's 15B on-device model takes official gold at China's maths olympiad: 123 of 126, IMO figure self-tested. Was d72, published 2026-12-10 as 4RMwWsQ9bT8. Closed 2026-12-11.
-- Black Forest Labs buys robotics startup mimic in a nine-figure deal: price undisclosed, over $100M by BFL's own wording. Was d74, published 2026-12-10 as f63fGDiSg54. Closed 2026-12-11.
-- Instinct moves into Google Messages and gets its own app: REJECTED by Main on 11 Dec 06:29, permanent. Instinct never appears on the channel, because the channel runs on Instinct itself, so a Short about it is self-promotion rather than news. Do not raise it again. Closed 2026-12-11.
-- Alibaba launches HappyWan, a video model that generates 45 seconds in one pass: 70 references per request, API from 0.3 yuan per second. Was d58, published 2026-12-08 as Na2UJ-3B3yg. Closed 2026-12-10.
-- Anthropic mathematician claims Claude-aided results on the abc conjecture: 41 Lean files, proofs withheld. Was d59, published 2026-12-08 as WX4zXGRuI0c. Closed 2026-12-10.
-- Suno plans a human-authored badge and Liner Notes, and backs YouTube's AI demonetization: announced, nothing live. Was d60, published 2026-12-08 as hpWv2_Hf8CY. Closed 2026-12-10.
-- Samsung buys Modexus Solutions for $14.5 billion in cash, its largest acquisition ever: $267.35 per share, closes mid-2027. Was d66, published 2026-12-09 as 1auYRvuUp0s. Closed 2026-12-10.
-- Niantic Spatial launches Vega, turning photos and drone footage into 3D maps machines can use: 15x faster reconstruction, company's own numbers. Was d67, published 2026-12-09 as EU30clDn1Ak. Closed 2026-12-10.
-- A PhD student's single Claude prompt turned up a dwarf planet candidate in under five hours: candidate only, MIT preprint not peer reviewed. Was d68, published 2026-12-09 as E7aleSahvTc. Closed 2026-12-10.
+CHANNEL STATE, read live 15 December 06:28 EET: 45 Shorts, unchanged since the afternoon of 14 December. None of the five items above is on the channel.
