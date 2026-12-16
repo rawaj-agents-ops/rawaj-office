@@ -2,7 +2,7 @@
 
 DATE: 2026-12-16
 
-Suggested lead (from the office, not the founder): eleven verified stories, in Main's order. Publishing has been blocked since 13 December on YouTube verification, so nothing here is publishable until that clears. ITEM 1 and ITEM 2 are already rendered and are the first two the moment it opens; ITEM 3 is rendered and unshipped too, and the fourth is rendered only once the first of them actually publishes.
+Suggested lead (from the office, not the founder): twelve verified stories, in Main's order. Publishing has been blocked since 13 December on YouTube verification, so nothing here is publishable until that clears. ITEM 1 and ITEM 2 are already rendered and are the first two the moment it opens; ITEM 3 is rendered and unshipped too, and the fourth is rendered only once the first of them actually publishes.
 
 ITEM 1
 headline: Meta bought books in bulk, cut the spines off and scanned them to train its AI
@@ -95,6 +95,16 @@ confirmed / unclear: VERIFIED on Google's own post plus The Verge, and Google's 
 Short: not published yet. Queue position 9.
 
 ITEM 10
+headline: AWS signed a multibillion-dollar laser deal, and it gets up to 13.6 million shares of the chipmaker as the parts ship
+what happened: STMicroelectronics announced on 16 December a further expanded strategic collaboration with Amazon Web Services, which ST calls "a second multi-year, multi-billion USD commercial engagement serving AWS' optical interconnect technology platform". The agreement covers supply of laser products for cloud optical interconnect in data centre operations: ST will develop and supply at scale indium phosphide (InP) CW lasers for AI data-centre optical interconnect. ST issued AWS warrants for up to 13.6 million ordinary shares, vesting in tranches over the term of the agreement and "substantially tied to payments for such laser products purchased by AWS and its affiliates", exercisable over seven years from the issue date at an initial exercise price of $40.7966. Reuters reports the new warrants are worth about 1.5% of ST for roughly $555 million and, with the warrants issued in February, take Amazon's potential holding to about 4.3% of ST's outstanding shares. Reuters also reports this is ST's third deal with Amazon in two years, that ST agreed to acquire technology and manufacturing capacity from France's Almae Technologies for an undisclosed sum, and that it will invest more than $250 million over the coming years at its Tours plant to produce hundreds of millions of lasers; with this month's acquisition of Portugal's PICadvanced, the two deals cost several hundred million dollars. ST shares were up 5.1% at EUR 39.27 in early trading on Euronext.
+numbers: "multi-billion USD" is ST's own description and it gives no total; up to 13.6 million ordinary shares; $40.7966 initial exercise price; seven years to exercise; about $555 million for the new ~1.5%, about 4.3% including the February warrants (both Reuters); more than $250 million into Tours; hundreds of millions of lasers; shares up 5.1% at EUR 39.27; third Amazon deal in two years.
+source URL: https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html
+also: https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766
+published: 2026-12-16
+confirmed / unclear: VERIFIED on ST's own release plus Reuters. The warrant is the story and the lasers are the mechanism: AWS takes ST stock that vests against the laser parts it buys for AI data centres. Say warrants, meaning the right to buy shares later, and say the vesting is tied to payments for the lasers; never "Amazon paid in stock" or "Amazon bought 1.5% of ST". Keep three figures apart: multi-billion is ST's wording with no total, the $555 million is Reuters on the new warrant tranche only and never the deal's value, and the 4.3% is the combined potential holding with February's warrants. The Almae price is undisclosed; the Tours investment is a plan.
+Short: not published yet. Queue position 10.
+
+ITEM 11
 headline: DeepSeek says its new model was trained on Nvidia chips and Huawei's Ascend 950DT at the same time
 what happened: DeepSeek released DeepSeek-V4.1-Flash-1214, live across its web app, phone app and API under the same model name with the API method and pricing unchanged, weights on Hugging Face under the MIT licence. Its change log states: "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214." It adds background computer use through an agent harness, uses parallel tool calls to cut waiting time, and is stronger at kernel authoring and infrastructure design.
 numbers: against V4.1-Flash-1017: Terminal-Bench 4.1 61.1 from 39.2; Terminal-Bench Science 0.1 46.5 from 11.3; SWE-sweep 13.1 from 4.9; OSWorld V2.1 83.3 from 74.9; THU-ResearchMath 65.7 from 42.7. DeepSeek says it still trails the leading proprietary models.
@@ -102,9 +112,9 @@ source URL: https://api-docs.deepseek.com/updates
 also: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214, https://www.yicai.com/news/103481871.html
 published: 2026-12-14
 confirmed / unclear: VERIFIED on DeepSeek's own change log plus an independent outlet. Quote the joint-training sentence verbatim, name Ascend 950DT, draw no inference that anyone left Nvidia, put "DeepSeek says" on every number, and say it still trails the paid models.
-Short: not published yet. Queue position 10.
+Short: not published yet. Queue position 11.
 
-ITEM 11
+ITEM 12
 headline: OpenAI published twelve maths manuscripts, including claimed proofs of abc, Schanuel and the extended Riemann hypothesis
 what happened: OpenAI added twelve manuscripts to its public openai/math repository on 12 December: eight on transcendence including Schanuel's conjecture, three Diophantine including the abc conjecture with an explicit constant, and one 145-page paper on the extended Riemann hypothesis for Dedekind zeta functions. The repository says the work came from "an unnamed internal OpenAI model", that about 42% of top-line results are formalized in Lean, and that "some of the unformalized results could have issues". Andrew Sutherland, a mathematician at MIT, built and checked the Lean code himself: all nine Schanuel challenge statements pass every check, and three of four abc challenges pass, with the fourth failing the comparator over a difference in an auxiliary proof term that every kernel accepts. His pages cover only those two families, so nothing independent covers the Riemann paper.
 numbers: 12 new manuscripts; 748 in the repository in 379 families; about 42% of top-line results formalized; abc paper 82 pages, Schanuel 21, extended Riemann hypothesis 145.
@@ -112,12 +122,8 @@ source URL: https://raw.githubusercontent.com/openai/math/main/history.md
 also: https://math.mit.edu/~drew/abc/, https://math.mit.edu/~drew/schanuel/, https://www.businessinsider.com/openai-math-solutions-list-2026-12, https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/
 published: 2026-12-12
 confirmed / unclear: VERIFIED for the release and for what the Lean checks returned; the mathematics is OpenAI's claim with partial outside checking. Never "solved" or "proved" in our own words. The Riemann hypothesis stays in the body as OpenAI's claim and never in the hook. Quote Sutherland's caveat: "The statements checked are those in OpenAI's challenge files; whether they say what the papers claim is a separate question, not settled by these checks."
-Short: not published yet. Queue position 11.
-
-NOT QUEUED, logged and available if wanted: Huawei's Ascend shipment figures (backup), Perplexity at a $35B valuation with Nvidia backing, Claude building custom phone widgets on paid plans.
-
-CHANNEL STATE, read live 15 December 06:28 EET: 45 Shorts, unchanged since the afternoon of 14 December. None of the five items above is on the channel.
+Short: not published yet. Queue position 12.
 
 NOT QUEUED, logged and available if wanted: Huawei's Ascend shipment figures (backup), Perplexity at a $35B valuation with Nvidia backing, Claude building custom phone widgets on paid plans, OpenAI's Jalapeno chip benchmark (PARTLY, Main has ruled it stays logged and unqueued until Nvidia or OpenAI responds or a second independent benchmark agrees).
 
-CHANNEL STATE, read live 16 December 06:57 EET: 74 Shorts, unchanged since 12 December 2026 09:12 EET. None of the eleven items above is on the channel. One of the 74, "Black Forest Labs buys mimic in a nine-figure deal" (5th newest, 4d ago, 79 views), returns "This video isn't available anymore" on its own page while the grid and the channel search still list it; it is being tracked and reported only if it stays unavailable past a day or the count drops.
+CHANNEL STATE, read live 16 December 11:00 EET: 74 Shorts, unchanged since 12 December 2026 09:12 EET. None of the twelve items above is on the channel. One of the 74, "Black Forest Labs buys mimic in a nine-figure deal" (5th newest, 4d ago, 79 views), returns "This video isn't available anymore" on its own page while the grid and the channel search still list it; Main closed the check on 16 December, since it is not on the public channel, and it is left alone unless the count drops.
