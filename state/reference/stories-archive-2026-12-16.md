@@ -2,6 +2,15 @@
 
 Verbatim archive of the 16 December 2026 entries of stories-found.md, moved at 07:45 EET on 16 December 2026 under the incomplete-day archive rule: the live file reached 18,622 bytes and the day is still running, so later 16 December entries go in the live file under its continued heading. Three entries, newest first: Meta's Muse agent in India on WhatsApp (07:28), TSMC's Brazos County campus (03:23) and the SemiAnalysis benchmark on OpenAI's Jalapeño (01:21). No edits.
 
+## The day in parts
+
+- Part one, 07:45 EET: three entries, the day's first section, moved under the incomplete-day rule with the live file at 18,622 bytes.
+- Part two, 13:38 EET: three entries, incomplete-day rule, live file at 16,120 bytes.
+- Part three, 15:07 EET: two entries, moved below the 17,000 trigger because the file was within about 150 bytes of the 20,000 cap.
+- Part four, 15:09 EET: one entry, the Blacklight Science story that landed while part three was being written.
+- Part five, 17:09 EET: three entries, size-plus-largest-entry trigger, live file at 15,315 bytes.
+- Part six, 18:44 EET: three entries, size-plus-largest-entry trigger, live file at 16,359 bytes.
+
 ## 2026-12-16
 
 ### 07:28 — Meta launches its Muse agent in India on WhatsApp, with about 20 local partners (CANDIDATE, VERIFIED, DUPLICATE TOPIC / NEW DEVELOPMENT, not queued)
@@ -40,7 +49,7 @@ Verbatim archive of the 16 December 2026 entries of stories-found.md, moved at 0
 
 ## 2026-12-16, part two
 
-Moved out of stories-found.md on 16 December 2026, mid-afternoon, under the same incomplete-day rule: the day was still running and the live file had reached 16,120 bytes, so the next entry would have crossed the 17,000-byte trigger. Three entries, newest first: a demo claiming GPT-6.3 Astra guessed a phone PIN from video (14:03), STMicroelectronics' second laser-chip deal with AWS (11:03) and Woolworths' online services staying offline until 2027 after two cyberattacks (09:29). No edits.
+Moved out of stories-found.md on 16 December 2026 at 13:38 EET, under the same incomplete-day rule: the day was still running and the live file had reached 16,120 bytes, so the next entry would have crossed the 17,000-byte trigger. Three entries, newest first: a demo claiming GPT-6.3 Astra guessed a phone PIN from video (14:03), STMicroelectronics' second laser-chip deal with AWS (11:03) and Woolworths' online services staying offline until 2027 after two cyberattacks (09:29). No edits.
 
 ### 14:03 — A startup's demo claims GPT-6.3 Astra guessed a phone PIN from video with the screen hidden (CANDIDATE, PARTLY)
 
@@ -75,7 +84,7 @@ Moved out of stories-found.md on 16 December 2026, mid-afternoon, under the same
 
 ## 2026-12-16, part three
 
-Moved out of stories-found.md on 16 December 2026, mid-afternoon, under the same incomplete-day rule: the live file was at 14,515 bytes, under the 17,000 trigger, but the two entries in it ran 5,332 and 3,565 bytes, so one more entry of that size would have put the file within about 150 bytes of the 20,000 cap before the next check. Two entries, newest first: four state attorneys general suing OpenAI, Anthropic, Google, Meta, SpaceX and others (14:35), and OpenAI's figure that agentic products made 76% of enterprise output tokens in November (13:35). No edits.
+Moved out of stories-found.md on 16 December 2026 at 15:07 EET, under the same incomplete-day rule: the live file was at 14,515 bytes, under the 17,000 trigger, but the two entries in it ran 5,332 and 3,565 bytes, so one more entry of that size would have put the file within about 150 bytes of the 20,000 cap before the next check. Two entries, newest first: four state attorneys general suing OpenAI, Anthropic, Google, Meta, SpaceX and others (14:35), and OpenAI's figure that agentic products made 76% of enterprise output tokens in November (13:35). No edits.
 
 ### 14:35 — Four state attorneys general sue OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI companies, seeking an injunction to halt training of new frontier models (CANDIDATE, VERIFIED, not queued, flagged to Main as exceptional)
 
@@ -100,7 +109,7 @@ Moved out of stories-found.md on 16 December 2026, mid-afternoon, under the same
 
 ## 2026-12-16, part four
 
-This entry landed while part three was being written, so it is the fourth move of the day out of stories-found.md, made on 16 December 2026 mid-afternoon under the same incomplete-day rule, with the file at 18,362 bytes. One entry: Blacklight Science's AI trawl flagging about 500 papers whose data matches random numbers (15:06). No edits.
+This entry landed while part three was being written, so it is the fourth move of the day out of stories-found.md, made on 16 December 2026 at 15:09 EET under the same incomplete-day rule, with the file at 18,362 bytes. One entry: Blacklight Science's AI trawl flagging about 500 papers whose data matches random numbers (15:06). No edits.
 
 ### 15:06 — Blacklight Science's AI trawl flagged about 500 papers whose data matches random-number-generator output, including a Nature paper by Nobel laureate David Baker (CANDIDATE, VERIFIED, not queued)
 
@@ -114,7 +123,7 @@ This entry landed while part three was being written, so it is the fourth move o
 
 ## 2026-12-16, part five
 
-Moved out of stories-found.md on 16 December 2026 in the evening, under the amended trigger in role-briefs.md item 14: the file was at 15,315 bytes, under 17,000, but the day's largest entry runs 5,332 bytes, so one more of that size would have crossed 19,500. Three entries, newest first: Cloudflare's year in review on bot traffic (16:37), Adobe's switch that turns off generative AI features (16:36) and Databricks' $8 billion revenue run-rate with a $4 billion raise (15:38). No edits.
+Moved out of stories-found.md on 16 December 2026 at 17:09 EET, under the amended trigger in role-briefs.md item 14: the file was at 15,315 bytes, under 17,000, but the day's largest entry runs 5,332 bytes, so one more of that size would have crossed 19,500. Three entries, newest first: Cloudflare's year in review on bot traffic (16:37), Adobe's switch that turns off generative AI features (16:36) and Databricks' $8 billion revenue run-rate with a $4 billion raise (15:38). No edits.
 
 ### 16:37 — Cloudflare's year in review: bots made about three in five HTML requests, and Claude overtook ChatGPT among AI agents (CANDIDATE, VERIFIED, not queued)
 
@@ -148,7 +157,7 @@ Moved out of stories-found.md on 16 December 2026 in the evening, under the amen
 
 ## 2026-12-16, part six
 
-Moved out of stories-found.md on 16 December 2026 in the evening, under the amended trigger in role-briefs.md item 14: the file was at 16,359 bytes and the day's largest entry runs 5,332 bytes, so one more of that size would have crossed 19,500. Three entries, newest first: Google's Gemini Titanium security model (18:39), Google's agreement with the FTC on school and family accounts (18:40) and Samsung's raised Texas chip investment (17:38). No edits.
+Moved out of stories-found.md on 16 December 2026 at 18:44 EET, under the amended trigger in role-briefs.md item 14: the file was at 16,359 bytes and the day's largest entry runs 5,332 bytes, so one more of that size would have crossed 19,500. Three entries, newest first: Google's Gemini Titanium security model (18:39), Google's agreement with the FTC on school and family accounts (18:40) and Samsung's raised Texas chip investment (17:38). No edits.
 
 ### 18:39 — Google announced Gemini Titanium, a cybersecurity model it will not release publicly, after it found more than 100 zero-days in 48 hours (CANDIDATE, VERIFIED, not queued)
 
