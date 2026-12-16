@@ -12,6 +12,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-16 (continued after the archive move)
 
+### 22:14 — Reuters and Forbes report Physical Intelligence raised over $1.5 billion at a $20.6 billion valuation, citing a source familiar (CANDIDATE, PARTLY, not queued)
+
+- What: Reuters (Krystal Hu and Akash Sriram) and Forbes (Anna Tong) both report that Physical Intelligence, the San Francisco robot-model startup, has raised more than $1.5 billion in a round led by Avenir and Lux Capital at a $20.6 billion valuation, up from $11.5 billion earlier this year. Both attribute the figures to a source familiar with the matter, and the company has not announced the round itself. It lands the same day Physical Intelligence unveiled π1, its robot foundation model. Bloomberg reported in October that the company was in talks for a round of at least $1 billion at roughly a $20 billion valuation, with Avenir and Lux Capital in line to lead.
+- Numbers: more than $1.5 billion raised; $20.6 billion valuation; up from $11.5 billion earlier in 2026; two leads named: Avenir and Lux Capital.
+- Sources (opened and read 16 Dec 2026, 22:14 EET): https://www.streetinsider.com/Reuters/Physical+Intelligence+launches+new+model+after+raising+%241.5+billion+in+new+round%2C+source+says/27484596.html (Reuters, Krystal Hu and Akash Sriram, 16 Dec 2026 2:55 PM EST, also carried by CNA); Forbes (Anna Tong, 16 Dec, seen through Techmeme at 2:45 PM); Bloomberg (27 Oct 2026) for the earlier talks at about $20 billion.
+- Status: PARTLY. Two independent outlets report the same figures from their own sources, which is what gets it logged, but neither has the company on the record, there is no announcement, no filing and no confirmed close. Every line must be "Reuters and Forbes report, citing a source familiar", never "Physical Intelligence raised". If the company confirms or a filing appears, it upgrades to VERIFIED and the attribution comes off; until then it is not a Short on its own, and if it is ever used it is one clause inside a story about the company, not the story.
+- Duplicate check: nothing on the channel about Physical Intelligence, robot-model startups or any private valuation. The π1 entry logged at 19:42 today is the same company but a different event, a model launch rather than a funding round, and the two must not be merged.
+- NOT QUEUED (queue closed at twelve, Main 16 Dec 13:37).
+- Hook (15-20s), only if it is ever used: "Physical Intelligence, the robot-model startup, has reportedly raised more than one and a half billion dollars at a twenty billion dollar valuation."
+
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
 - SKYDIVE COST LINE (The Verge hands-on, 16 Dec; not a re-render trigger): a few hours of spreadsheet tasks used 75% of the $100 Pro allowance. Main is putting it in the description when the file goes to the owner. Skydive itself is finished and QC'd at queue position 3, so nothing about the Short changes.
