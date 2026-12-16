@@ -12,6 +12,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-16 (continued after the archive move)
 
+### 01:18 — Meta launched Muse Video 2, which makes clips up to 30 seconds with audio, and Muse Image 2, at 8 cents a second (CANDIDATE, VERIFIED, not queued)
+
+- What: Meta announced Muse Video 2 and Muse Image 2 on 16 December. Muse Video 2 generates video with sound from a text prompt and from reference images, video or audio, in clips of up to 30 seconds, and it is built for working shot by shot: a creator can make a clip, continue it into the next shot and keep characters and voices consistent by passing the same references each time. Meta published films made with it by filmmakers it gave early access to, and it is available inside Muse and through the Meta Model API. Meta lists Muse Video 2 at $0.08 per second of input and output video and Muse Image 2 at $0.01 per image. Crypto Briefing reports the API models are muse-video-2.0 and muse-image-2.0, that clips are longer with synced audio, and that output carries an invisible watermark.
+- Numbers: clips of up to 30 seconds, and 4 seconds minimum per the API docs; $0.08 per second for Muse Video 2; $0.01 per image for Muse Image 2; two models released together.
+- Sources (opened and read 17 Dec 2026, 01:18 EET): https://research.meta.ai/blog/muse-video2-and-image2 (Meta, 16 Dec 2026) for the 30-second limit, the reference inputs, the price list and the filmmaker access; https://dev.meta.ai/docs/muse-code/video-generation (Meta Model API docs) for the 4-to-30-second clip length; https://cryptobriefing.com/meta-muse-image-video-2-api/ (Crypto Briefing, 16 Dec 2026) for the model IDs, synced audio and the invisible watermark.
+- Status: VERIFIED for the launch, the clip length, the reference inputs and the prices: Meta's own blog and API documentation, which is on the primary-source exception list, plus independent coverage. MODEL-NAME RULE: the names are Muse Video 2 and Muse Image 2, announced 16 December; the API IDs are muse-video-2.0 and muse-image-2.0, and neither is the earlier Muse Video or Muse Image, so no script may drop the "2" or present this as Muse's first video model. The watermark is Crypto Briefing's report of the API behaviour, not something Meta's blog states in the part I read.
+- DUPLICATE CHECK, and this one is close: the channel already carries Muse Shorts, including the Europe rollout and the Muse Charm gadget, and Muse in India is at queue position 7. This is a different event, a model release rather than a product rollout, so it is a new development and would need "New:", but if the build agent judges that three Muse Shorts in a queue is too many, this is the one to drop, and that call is Main's.
+- NOT QUEUED (queue closed at twelve, Main 16 Dec 13:37).
+- Hook (15-20s), verified ground only: "Meta's new video model makes thirty-second clips with sound, at eight cents a second."
+
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
 - SKYDIVE COST LINE (The Verge hands-on, 16 Dec; not a re-render trigger): a few hours of spreadsheet tasks used 75% of the $100 Pro allowance. Main is putting it in the description when the file goes to the owner. Skydive itself is finished and QC'd at queue position 3, so nothing about the Short changes.
