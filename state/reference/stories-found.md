@@ -10,6 +10,17 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-15 (continued after the archive move)
 
+### 07:28 — Meta launches its Muse agent in India on WhatsApp, with about 20 local partners (CANDIDATE, VERIFIED, DUPLICATE TOPIC / NEW DEVELOPMENT, not queued)
+
+- What: Meta launched its AI agent Muse in India on 15 December, WhatsApp's largest market with more than 500 million users, about three months after its US debut. It is for users 18 and over and available through WhatsApp, a web app and a standalone iOS app, with Android to follow; Android holds over 90% of India's smartphone share. Muse has lined up nearly 20 Indian partners, among them Zomato, Swiggy, Blinkit, JioMart, BigBasket, MakeMyTrip, Ixigo, Paytm Travel, BookMyShow, Urban Company, Cult.fit, Practo and Ultrahuman, and it supports UPI for payments. It also connects to Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly and Spotify.
+- Numbers: ₹1,799 a month for the Power tier and ₹8,999 for Maximum in India, against $20 and $100 in the US; more than 500 million WhatsApp users in India; nearly 20 local partners; Muse went from eight to nearly 50 markets in about ten days.
+- Context: the launch comes days after Meta cut rival AI agents, including Instinct and Twin, off WhatsApp in most markets from 14 December.
+- Sources (opened and read 16 Dec 2026, 07:28 EET): https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/ (TechCrunch, Jagmeet Singh and Ivan Mehta, 15 Dec 2026 7:42 PM PST); https://www.moneycontrol.com/technology/meta-brings-muse-ai-agent-to-india-ropes-in-zomato-swiggy-ixigo-and-others-article-14105022.html (Moneycontrol, Vikas SN, 16 Dec 2026 10:28 IST).
+- Status: VERIFIED. Two independent outlets, both read, agreeing on the market, the iOS-first rollout, the partner list and the pricing.
+- Duplicate check: DUPLICATE TOPIC, NEW DEVELOPMENT. The channel already carries "Meta Muse opens to everyone over 18 in Europe" and "Meta's Muse Charm AI gadget costs $299", so this is a new market launch and the title would have to lead with "New:". Channel count is still 74 with nothing published since 12 Dec 2026 09:12 EET.
+- Not queued: Main sets the queue. Flagged as available.
+- Hook (15-20s): "Meta's Muse agent just landed in India, on WhatsApp, where 500 million people use the app. About 20 local partners, and it takes UPI."
+
 ### 03:23 — TSMC picks Brazos County, Texas for a $22.6B semiconductor campus (CANDIDATE, VERIFIED, not queued)
 
 - What: The Texas governor's office announced on 15 December that TSMC has selected Brazos County, near College Station, for a new semiconductor manufacturing campus: a $22.6 billion investment that the state says will create 2,099 new Texas jobs in the first phase. Texas is extending a Texas Enterprise Fund grant of $31,485,000 plus a $30,000 Veteran Created Job Bonus, and a Texas Semiconductor Innovation Fund grant of $230 million; the project also qualifies under the JETI program.
