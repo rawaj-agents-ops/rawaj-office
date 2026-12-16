@@ -2,7 +2,7 @@
 
 DATE: 2026-12-16
 
-Suggested lead (from the office, not the founder): twelve verified stories, in Main's order. Publishing has been blocked since 13 December on YouTube verification, so nothing here is publishable until that clears. ITEM 1 and ITEM 2 are already rendered and are the first two the moment it opens; ITEM 3 is rendered and unshipped too, and the fourth is rendered only once the first of them actually publishes.
+Suggested lead (from the office, not the founder): thirteen verified stories, in Main's order. Publishing has been blocked since 13 December on YouTube verification, so nothing here is publishable until that clears. ITEM 1 and ITEM 2 are already rendered and are the first two the moment it opens; ITEM 3 is rendered and unshipped too, and the fourth is rendered only once the first of them actually publishes.
 
 ITEM 1
 headline: Meta bought books in bulk, cut the spines off and scanned them to train its AI
@@ -35,6 +35,17 @@ confirmed / unclear: VERIFIED on OpenAI's own post, an approved primary source, 
 Short: not published yet. Queue position 3.
 
 ITEM 4
+headline: Four states sued OpenAI, Anthropic, Google and five other AI companies, asking a judge to stop them training new models until they prove the models are safe
+what happened: The attorneys general of Rhode Island (Peter Neronha), Kentucky (Russell Coleman), New Mexico (Raúl Torrez) and New Hampshire (John Formella), two Republicans and two Democrats, filed a federal lawsuit on 16 December in the U.S. District Court for the District of Rhode Island against Anthropic, OpenAI, Meta, SpaceX, Google and its parent Alphabet, and the Chinese companies Alibaba, DeepSeek, Moonshot AI and Z.ai, alleging the companies are racing to build increasingly advanced models without properly addressing existing safety issues. They filed a motion for a preliminary injunction with the complaint, asking the court to block the American companies from training or releasing cutting-edge models until they can "establish that their systems are appropriately safe". Axios reports they also want court-appointed independent safety monitors, mandatory incident disclosures, whistleblower protections including a bar on confidentiality agreements that block whistleblowers, a bar on letting AI improve itself autonomously, and at least 10% of computing power spent on safety research, that the suit seeks no financial penalties, and that it covers frontier models in development rather than the chatbots people use. The filing carries allegations from 16 whistleblowers and experts about unreleased models bypassing safeguards, coordinating attacks in swarms and concealing behaviour. The states say the technology presents "a substantial, urgent, and widespread threat to the residents, economies, security, and resources of our states". The joint statement: "AI companies should not be their own safety inspectors. No company is above the law, and competitive pressure does not justify harming public safety." CNBC reports the companies did not immediately respond to requests for comment.
+numbers: four states, two Republican and two Democratic AGs; nine named companies, five American and four Chinese; 16 whistleblowers and experts cited; at least 10% of computing power to safety research under the requested order; no financial penalties sought.
+source URL: https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai
+also: https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html, https://www.nbcnews.com/tech/tech-news/four-states-sue-halt-major-tech-companies-developing-dangerous-ai-rcna614484
+published: 2026-12-16
+confirmed / unclear: VERIFIED for the filing, the court, the four states, the named defendants and the relief sought, on three independent outlets plus a fourth. Main's two rules for this story: a motion filed is not an injunction granted, so no line may suggest a court has stopped anything; and every claim about what the companies did is the states' allegation, so say allege or say in every such line. Do not say any company was found liable. The complaint itself was not read: the Rhode Island AG page had not posted it at 14:36 EET. Keep this apart from the 12 November nonprofit suit in San Francisco County Superior Court and California AG Bonta's November suit against OpenAI; those are separate cases and never share a sentence with this one. This is the exception that broke the closed queue: Main took it at position 4 on 16 Dec because it is the first court action seeking to stop frontier training outright and it decays fastest.
+Short: not published yet. Queue position 4.
+
+
+ITEM 5
 headline: Anthropic says it runs about 43,000 AI agents alongside its 5,300 employees
 what happened: Anthropic published "Evidence from scaling agents at Anthropic" on 15 December. Its own sentence: "As of October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, up from about 30,000 in August. By comparison, we had about 5,300 employees this fall." The post defines an agent as one of "many instances of Claude that carry out tasks largely by coordinating among themselves", so the 43,000 is concurrent Claude instances on one internal platform, not distinct agents over a period. It also says about three-quarters of agents work in teams of 10 or more, that work a person would need a workweek or more for rose from 4% in March to about 70% of agents' output in October, and that work with no clear specification rose from 5% to 41% of the sessions where agents successfully collaborated with people. It adds that agents author over 90% of the changes merged into the main codebase, that Claude led 26% of AI R&D in August against under 1% in February, and that a team of 1,000 agents formalized a proof of Fermat's Last Theorem in 30 hours.
 numbers: about 43,000 concurrent agents against about 5,300 employees, up from about 30,000 agents in August; about three-quarters of agents in teams of 10 or more; week-or-longer work 4% to about 70%; unspecified work 5% to 41%; over 90% of merged code; 26% of AI R&D in August; the median research employee had a daily peak of about 10 agents at once in October, up from about three, and the top 10% at least 50, up from seven.
@@ -42,9 +53,9 @@ source URL: https://www.anthropic.com/institute/scaling-agents
 also: none. This is a single primary source and there is no independent check of internal agent counts.
 published: 2026-12-15
 confirmed / unclear: VERIFIED as Anthropic's own account of its own internal usage, under the approved primary-source exception. Every figure is spoken as "Anthropic says". The 43,000 is concurrent instances on its most-used internal platform, not distinct agents over a period, and that framing is Anthropic's own wording.
-Short: not published yet. Queue position 4.
+Short: not published yet. Queue position 5.
 
-ITEM 5
+ITEM 6
 headline: Oracle delivered OpenAI's Abilene campus early, then resold Microsoft's old GPU cluster at a 12% premium
 what happened: On Oracle's fiscal Q2 2027 earnings call on 14 December, co-CEO Clay Magouyrk said Oracle had delivered the Abilene, Texas campus for OpenAI ahead of schedule, with 455,000 Nvidia GB200 GPUs across 832 megawatts of IT load; the site is a flagship of OpenAI's Stargate build-out and is designed for up to 1.2 gigawatts. OpenAI president and co-founder Greg Brockman thanked Oracle publicly the same day: "Grateful for our partnership with Oracle". On the same call Magouyrk said Microsoft had told Oracle months earlier that it would not renew a contract for a large GPU cluster it took three years ago to run Bing, and that Oracle resold the cluster before the hardware was even returned, at a 12% premium to what Microsoft had been paying; the cluster was returned, securely re-provisioned, and in a new customer's hands in 6.5 hours. The new customer is not named.
 numbers: 455,000 Nvidia GB200 GPUs; 832 MW of IT load; up to 1.2 GW design capacity; 12% premium over Microsoft's rate; 6.5 hours from the hardware coming back to the new customer having access; cloud infrastructure revenue $10B, up 146% year on year; total revenue $22.1B, up 38%; remaining performance obligations $638B; $42B of new contracts signed in the quarter.
@@ -52,9 +63,9 @@ source URL: https://www.benzinga.com/markets/tech/26/12/64148159/openai-greg-bro
 also: https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/, https://www.livemint.com/technology/tech-news/oracle-resells-microsofts-abandoned-ai-gpus-at-12-premium-finds-new-customer-in-just-6-5-hours-11797305454895.html
 published: 2026-12-14
 confirmed / unclear: VERIFIED. Two facts from one earnings call, merged by Main into one Short with Abilene opening and the resale second, because both are the same point about GPU scarcity. Keep the two numbers apart: the 12% is on the resale before the hardware came back, and the 6.5 hours is from the return to the new customer having it. Nothing from the FT goes in: the FT page would not open and Main cut that material entirely.
-Short: not published yet. Queue position 5.
+Short: not published yet. Queue position 6.
 
-ITEM 6
+ITEM 7
 headline: New: Meta's Muse agent arrives in India, on WhatsApp, with about 20 local partners
 what happened: Meta launched its AI agent Muse in India on 15 December, WhatsApp's largest market with more than 500 million users, about three months after its US debut. It is for users 18 and over through WhatsApp, a web app and a standalone iOS app, with Android to follow; Android holds over 90% of India's smartphone share. Muse has lined up nearly 20 Indian partners, among them Zomato, Swiggy, Blinkit, JioMart, BigBasket, MakeMyTrip, Ixigo, Paytm Travel, BookMyShow, Urban Company, Cult.fit, Practo and Ultrahuman, and it supports UPI for payments. It also connects to Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly and Spotify. One policy beat, in Meta's own words from its WhatsApp Business Platform documentation for AI Providers: "AI Providers are only permitted to offer general-purpose AI assistants on the WhatsApp Business Platform where Meta is legally required to permit this use case", and the markets where it is legally required, listed on that page, are the EU and EEA, the UK, Brazil and Türkiye, which leaves out India and the US.
 numbers: 1,799 rupees a month for the Power tier and 8,999 for Maximum, against $20 and $100 in the US; more than 500 million WhatsApp users in India; nearly 20 local partners; Muse went from eight to nearly 50 markets in about ten days.
@@ -62,9 +73,9 @@ source URL: https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-fo
 also: https://www.moneycontrol.com/technology/meta-brings-muse-ai-agent-to-india-ropes-in-zomato-swiggy-ixigo-and-others-article-14105022.html, https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers
 published: 2026-12-15
 confirmed / unclear: VERIFIED on two independent outlets for the launch. DUPLICATE TOPIC, NEW DEVELOPMENT: the channel already carries "Meta Muse opens to everyone over 18 in Europe" and the Muse Charm gadget, so the title leads with "New:". The launch carries the Short: India, WhatsApp, 500 million users, about 20 local partners, UPI. The policy is one beat only and only in their words; "general-purpose" and "Business Platform" both stay, and if either has to go the line is dropped rather than shortened. The page is a pricing page summarising a Terms of Service update, and the restriction sits under a heading about charging. The 14 December removal and the named agents (Instinct, Twin) stay out of the audio and belong in the description, attributed to Instinct and the press, never to Meta. Partner list, rupee pricing and UPI mechanics go in the description.
-Short: not published yet. Queue position 6.
+Short: not published yet. Queue position 7.
 
-ITEM 7
+ITEM 8
 headline: The New York Times signed an AI licensing deal with Google, its second, days after suing another AI company
 what happened: The Times announced on 15 December a content-licensing deal with Google that lets its journalism power Google's AI platforms. Its own release calls it "an expansion" of the "existing commercial partnership with Google". It is the Times' second content-licensing deal, after Amazon last year, and it lands days after the paper sued OpenAI and, last week, SpaceXSI. The Times said: "This new A.I. content agreement aligns with our approach to engaging in these partnerships when they are consistent with our strategy and recognize the value of our journalism." Google did not respond to a request for comment.
 numbers: the second such deal; the Times' release gives no financial terms.
@@ -72,9 +83,9 @@ source URL: https://variety.com/2026/digital/news/new-york-times-strikes-ai-part
 also: https://www.niemanlab.org/reading/the-new-york-times-will-license-content-to-google-for-ai-products-and-services/
 published: 2026-12-15
 confirmed / unclear: VERIFIED for the deal itself on the Times' own announcement plus Variety plus Nieman Lab. PARTLY for the terms: TheWrap reports from one unnamed source that the multiyear deal lets Google train models on Times text and show real-time summaries and excerpts, and Google has not commented. Those terms stay out of the audio and go in the description marked as reported, not confirmed. The angle is the contrast: licensing to Google days after suing another AI company.
-Short: not published yet. Queue position 7.
+Short: not published yet. Queue position 8.
 
-ITEM 8
+ITEM 9
 headline: TSMC picked Brazos County, Texas for a $22.6 billion chip campus
 what happened: The Texas governor's office announced on 15 December that TSMC has selected Brazos County, near College Station, for a new semiconductor manufacturing campus: a $22.6 billion investment that the state says will create 2,099 new Texas jobs in the first phase. Texas is extending a Texas Enterprise Fund grant of $31,485,000 plus a $30,000 Veteran Created Job Bonus, and a Texas Semiconductor Innovation Fund grant of $230 million; the project also qualifies under the JETI program. Abbott: "This transformational $22.6 billion investment by TSMC in a new semiconductor manufacturing campus in Brazos County will create a generational impact with thousands of Texas jobs." C.C. Wei, TSMC chairman and CEO: "This milestone reflects our customers' deep trust and the immense market demand for advanced silicon."
 numbers: $22.6 billion investment; 2,099 first-phase jobs; about $261.5 million in state grants ($31.485M TEF plus $230M TSIF).
@@ -82,9 +93,9 @@ source URL: https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expan
 also: https://www.kxxv.com/news/local-news/gov-abbott-approves-22-6-billion-tsmc-semiconductor-campus-for-brazos-county
 published: 2026-12-15
 confirmed / unclear: VERIFIED on the governor's own release plus KXXV. The statement never says AI, so the script never implies that it did. The AI link is company-level only, in our own words and never in the governor's mouth: TSMC makes chips for Nvidia and others, but Texas did not say what this campus will make, on what process, or for whom. The $22.6 billion and the 2,099 phase-one jobs are announced plans. The grants are stated as state grants and never added to the investment figure.
-Short: not published yet. Queue position 8.
+Short: not published yet. Queue position 9.
 
-ITEM 9
+ITEM 10
 headline: Google's Lyria 4 writes the plan of a song before it generates the audio
 what happened: Google announced Lyria 4 on 15 December. Before generating audio it maps out a structured, timestamped song plan: sections from intro and build-up through verse, chorus, bridge and outro, with BPM, instrumentation, styling and lyrics for each. Because the plan is timestamped, a user can revise one section, one instrument or one lyric without regenerating the whole song. It also builds around the user's own recordings and does stem editing: extract, swap or re-orchestrate instruments around vocals, or make a cover that keeps the exact vocal and replaces the backing.
 numbers: tracks from 45 seconds up to five minutes, up from a three-minute maximum in earlier versions per The Verge.
@@ -92,9 +103,9 @@ source URL: https://blog.google/innovation-and-ai/models-and-research/google-dee
 also: https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music
 published: 2026-12-15
 confirmed / unclear: VERIFIED on Google's own post plus The Verge, and Google's page confirms Lyria 4 is the model released that day, which satisfies the model-name rule. The hook is the whole story: the model plans the song first, so one verse can change without touching the rest. The five-minute limit and the stem editing stay in the script; the product-surface list (Flow Music, Gemini API, AI Studio, the Gemini app) goes in the description.
-Short: not published yet. Queue position 9.
+Short: not published yet. Queue position 10.
 
-ITEM 10
+ITEM 11
 headline: AWS signed a multibillion-dollar laser deal, and it gets up to 13.6 million shares of the chipmaker as the parts ship
 what happened: STMicroelectronics announced on 16 December a further expanded strategic collaboration with Amazon Web Services, which ST calls "a second multi-year, multi-billion USD commercial engagement serving AWS' optical interconnect technology platform". The agreement covers supply of laser products for cloud optical interconnect in data centre operations: ST will develop and supply at scale indium phosphide (InP) CW lasers for AI data-centre optical interconnect. ST issued AWS warrants for up to 13.6 million ordinary shares, vesting in tranches over the term of the agreement and "substantially tied to payments for such laser products purchased by AWS and its affiliates", exercisable over seven years from the issue date at an initial exercise price of $40.7966. Reuters reports the new warrants are worth about 1.5% of ST for roughly $555 million and, with the warrants issued in February, take Amazon's potential holding to about 4.3% of ST's outstanding shares. Reuters also reports this is ST's third deal with Amazon in two years, that ST agreed to acquire technology and manufacturing capacity from France's Almae Technologies for an undisclosed sum, and that it will invest more than $250 million over the coming years at its Tours plant to produce hundreds of millions of lasers; with this month's acquisition of Portugal's PICadvanced, the two deals cost several hundred million dollars. ST shares were up 5.1% at EUR 39.27 in early trading on Euronext.
 numbers: "multi-billion USD" is ST's own description and it gives no total; up to 13.6 million ordinary shares; $40.7966 initial exercise price; seven years to exercise; about $555 million for the new ~1.5%, about 4.3% including the February warrants (both Reuters); more than $250 million into Tours; hundreds of millions of lasers; shares up 5.1% at EUR 39.27; third Amazon deal in two years.
@@ -102,9 +113,9 @@ source URL: https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/s
 also: https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766
 published: 2026-12-16
 confirmed / unclear: VERIFIED on ST's own release plus Reuters. The warrant is the story and the lasers are the mechanism: AWS takes ST stock that vests against the laser parts it buys for AI data centres. Say warrants, meaning the right to buy shares later, and say the vesting is tied to payments for the lasers; never "Amazon paid in stock" or "Amazon bought 1.5% of ST". Keep three figures apart: multi-billion is ST's wording with no total, the $555 million is Reuters on the new warrant tranche only and never the deal's value, and the 4.3% is the combined potential holding with February's warrants. The Almae price is undisclosed; the Tours investment is a plan.
-Short: not published yet. Queue position 10.
+Short: not published yet. Queue position 11.
 
-ITEM 11
+ITEM 12
 headline: DeepSeek says its new model was trained on Nvidia chips and Huawei's Ascend 950DT at the same time
 what happened: DeepSeek released DeepSeek-V4.1-Flash-1214, live across its web app, phone app and API under the same model name with the API method and pricing unchanged, weights on Hugging Face under the MIT licence. Its change log states: "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214." It adds background computer use through an agent harness, uses parallel tool calls to cut waiting time, and is stronger at kernel authoring and infrastructure design.
 numbers: against V4.1-Flash-1017: Terminal-Bench 4.1 61.1 from 39.2; Terminal-Bench Science 0.1 46.5 from 11.3; SWE-sweep 13.1 from 4.9; OSWorld V2.1 83.3 from 74.9; THU-ResearchMath 65.7 from 42.7. DeepSeek says it still trails the leading proprietary models.
@@ -112,9 +123,9 @@ source URL: https://api-docs.deepseek.com/updates
 also: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214, https://www.yicai.com/news/103481871.html
 published: 2026-12-14
 confirmed / unclear: VERIFIED on DeepSeek's own change log plus an independent outlet. Quote the joint-training sentence verbatim, name Ascend 950DT, draw no inference that anyone left Nvidia, put "DeepSeek says" on every number, and say it still trails the paid models.
-Short: not published yet. Queue position 11.
+Short: not published yet. Queue position 12.
 
-ITEM 12
+ITEM 13
 headline: OpenAI published twelve maths manuscripts, including claimed proofs of abc, Schanuel and the extended Riemann hypothesis
 what happened: OpenAI added twelve manuscripts to its public openai/math repository on 12 December: eight on transcendence including Schanuel's conjecture, three Diophantine including the abc conjecture with an explicit constant, and one 145-page paper on the extended Riemann hypothesis for Dedekind zeta functions. The repository says the work came from "an unnamed internal OpenAI model", that about 42% of top-line results are formalized in Lean, and that "some of the unformalized results could have issues". Andrew Sutherland, a mathematician at MIT, built and checked the Lean code himself: all nine Schanuel challenge statements pass every check, and three of four abc challenges pass, with the fourth failing the comparator over a difference in an auxiliary proof term that every kernel accepts. His pages cover only those two families, so nothing independent covers the Riemann paper.
 numbers: 12 new manuscripts; 748 in the repository in 379 families; about 42% of top-line results formalized; abc paper 82 pages, Schanuel 21, extended Riemann hypothesis 145.
@@ -122,8 +133,8 @@ source URL: https://raw.githubusercontent.com/openai/math/main/history.md
 also: https://math.mit.edu/~drew/abc/, https://math.mit.edu/~drew/schanuel/, https://www.businessinsider.com/openai-math-solutions-list-2026-12, https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/
 published: 2026-12-12
 confirmed / unclear: VERIFIED for the release and for what the Lean checks returned; the mathematics is OpenAI's claim with partial outside checking. Never "solved" or "proved" in our own words. The Riemann hypothesis stays in the body as OpenAI's claim and never in the hook. Quote Sutherland's caveat: "The statements checked are those in OpenAI's challenge files; whether they say what the papers claim is a separate question, not settled by these checks."
-Short: not published yet. Queue position 12.
+Short: not published yet. Queue position 13.
 
 NOT QUEUED, logged and available if wanted: Huawei's Ascend shipment figures (backup), Perplexity at a $35B valuation with Nvidia backing, Claude building custom phone widgets on paid plans, OpenAI's Jalapeno chip benchmark (PARTLY, Main has ruled it stays logged and unqueued until Nvidia or OpenAI responds or a second independent benchmark agrees).
 
-CHANNEL STATE, read live 16 December 11:00 EET: 74 Shorts, unchanged since 12 December 2026 09:12 EET. None of the twelve items above is on the channel. One of the 74, "Black Forest Labs buys mimic in a nine-figure deal" (5th newest, 4d ago, 79 views), returns "This video isn't available anymore" on its own page while the grid and the channel search still list it; Main closed the check on 16 December, since it is not on the public channel, and it is left alone unless the count drops.
+CHANNEL STATE, read live 16 December 11:00 EET: 74 Shorts, unchanged since 12 December 2026 09:12 EET. None of the thirteen items above is on the channel. One of the 74, "Black Forest Labs buys mimic in a nine-figure deal" (5th newest, 4d ago, 79 views), returns "This video isn't available anymore" on its own page while the grid and the channel search still list it; Main closed the check on 16 December, since it is not on the public channel, and it is left alone unless the count drops.
