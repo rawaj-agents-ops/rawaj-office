@@ -12,8 +12,19 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-16 (continued after the archive move)
 
+### 15:38 — Databricks says it passed an $8 billion revenue run-rate and raised $4 billion at a $236 billion valuation (CANDIDATE, VERIFIED, not queued)
+
+- What: Databricks announced on 16 December that it surpassed an $8 billion revenue run-rate, growing more than 70% year over year, and that it has raised $4 billion in strategic funding at a $236 billion valuation, alongside a new product it calls Unity Ontology. The Wall Street Journal reports the round was led by TPG, Clearlake, JPMorgan and T. Rowe Price and that the company crossed an $8 billion annual revenue run-rate in the third quarter; Bloomberg reports the same round and valuation.
+- Numbers: more than $8 billion revenue run-rate, up more than 70% year over year; $4 billion raised; $236 billion valuation; the previous round valued it at $134 billion; round led by TPG, Clearlake, JPMorgan and T. Rowe Price (WSJ).
+- Sources (opened and read 16 Dec 2026, 15:36 EET): https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year (Databricks, 16 Dec 2026); the Wall Street Journal (Belle Lin, 16 Dec, seen through Techmeme at 8:10 AM) and Bloomberg (Rebecca Torrence, 16 Dec 8:06 AM) for the round, its leads and the valuation.
+- Status: VERIFIED for the run-rate, the round, the valuation and the growth: the company's own release plus two outlets. THE TRAP ON THIS STORY, and it belongs in the entry rather than in a message: Databricks announced a $4 billion round at a $134 billion valuation on exactly this date one year ago, 16 December 2025, with a $4.8 billion run-rate and growth of more than 55%. Every 2026 figure sits one digit away from a real, plausible, one-year-old number, so each one has to be checked against the 2026 release before it reaches a script, and no line may mix the two rounds. The $134 billion is the prior round, not a rumour, a target or a comparison anyone asked for.
+- Duplicate check: nothing on the channel about Databricks, any funding round or any private valuation. The 74-title list was pulled 15 Dec 09:10 and the count is still 74 at 15:35.
+- NOT QUEUED (queue closed at twelve, Main 16 Dec 13:37). Logged for Main to weigh against the thirteen.
+- Hook (15-20s), verified ground only: "Databricks just raised four billion dollars at a two hundred and thirty-six billion dollar valuation, and says its revenue is growing more than seventy percent a year."
+
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
+- SKYDIVE COST LINE (The Verge hands-on, 16 Dec; not a re-render trigger): a few hours of spreadsheet tasks used 75% of the $100 Pro allowance. Main is putting it in the description when the file goes to the owner. Skydive itself is finished and QC'd at queue position 3, so nothing about the Short changes.
 - QUEUE CLOSED AT TWELVE (Main, 16 Dec 13:37): the queue stays at the twelve already set until something publishes. New stories are logged and not queued, and only a story exceptional in a way the twelve are not is brought to Main. This replaces asking Main for a position on every candidate.
 - PIN DEMO, NOT QUEUED (Main, 16 Dec 13:37): the GPT-6.3 Astra phone-PIN entry logged at 14:03 was moved into stories-archive-2026-12-16.md at 13:38 before Main ruled, so the archived copy still ends with a line saying the position was for him to set. The ruling: logged, not queued, and it stays that way unless someone with a methodology replicates it, because five clips with no published methodology and no independent replication make the hook the one number nobody has checked. Read the ruling here, not the archived line.
 - Policy and security items are out of scope entirely, so they are not logged here.
