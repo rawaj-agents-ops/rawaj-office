@@ -10,6 +10,17 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-15 (continued after the archive move)
 
+### 03:23 — TSMC picks Brazos County, Texas for a $22.6B semiconductor campus (CANDIDATE, VERIFIED, not queued)
+
+- What: The Texas governor's office announced on 15 December that TSMC has selected Brazos County, near College Station, for a new semiconductor manufacturing campus: a $22.6 billion investment that the state says will create 2,099 new Texas jobs in the first phase. Texas is extending a Texas Enterprise Fund grant of $31,485,000 plus a $30,000 Veteran Created Job Bonus, and a Texas Semiconductor Innovation Fund grant of $230 million; the project also qualifies under the JETI program.
+- Quotes: Abbott: "This transformational $22.6 billion investment by TSMC in a new semiconductor manufacturing campus in Brazos County will create a generational impact with thousands of Texas jobs." C.C. Wei, TSMC chairman and CEO: "This milestone reflects our customers' deep trust and the immense market demand for advanced silicon."
+- Numbers: $22.6B investment; 2,099 first-phase jobs; about $261.5M in state grants ($31.485M TEF plus $230M TSIF); the state's release notes TSMC makes chips for Apple, AMD, Broadcom, Nvidia and Qualcomm.
+- Sources (opened and read 16 Dec 2026, 03:23 EET): https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county (Office of the Texas Governor, press release, 15 Dec 2026); https://www.kxxv.com/news/local-news/gov-abbott-approves-22-6-billion-tsmc-semiconductor-campus-for-brazos-county (KXXV, 15 Dec 2026, confirming the $22.6B and more than 2,000 first-phase jobs).
+- Status: VERIFIED. The governor's own release plus KXXV. Bloomberg also carried it (16 Dec) but I read only its headline in the river, not the article, so it is not cited here.
+- Duplicate check: nothing on the channel about TSMC or a Texas fab. The nearest chip items are Moore Threads and Huawei's Ascend shipments.
+- Not queued: Main sets the queue. Flagged as available. Worth noting the AI link is contextual (TSMC is the foundry behind most AI accelerators); the announcement itself does not mention AI.
+- Hook (15-20s): "TSMC just picked Texas for a $22.6 billion chip campus. 2,099 jobs in phase one, and the state is putting in about $261 million."
+
 ### 01:21 — SemiAnalysis benchmark puts OpenAI's Jalapeño at up to 17x Nvidia's Vera Rubin NVL72 on performance per watt (CANDIDATE, PARTLY, not queued)
 
 - What: SemiAnalysis's public InferenceX benchmark, updated 14 December, reports that on Meta's Muse Spark 1.3/Open 816B in its AgentX agentic test at FP4, OpenAI's Jalapeño delivered 22.1 million tokens per second per megawatt of provisioned utility power at 4.36 s P90 end-to-end latency, against 1.29 million tokens/s per MW at 4.39 s for Nvidia's Vera Rubin NVL72. That is about 17x on that one comparison.
