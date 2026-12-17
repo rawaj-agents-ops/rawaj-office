@@ -7,6 +7,7 @@ Verbatim archive of the 17 December 2026 afternoon entries of stories-found.md, 
 - Part one, noon: three entries, moved at the 20,000-byte cap.
 - Part two, afternoon: two entries, moved at the 12,000-byte trigger with the file at 16,767 bytes.
 - Part three, afternoon: one entry, moved on the two-largest-entries test with the file at 11,839 bytes.
+- Part four, afternoon: one entry, moved on the two-largest-entries test with the file at 10,466 bytes.
 
 ## 2026-12-17
 
@@ -73,3 +74,16 @@ Moved out of stories-found.md on 17 December 2026 at 14:24 EET under the amended
 - Status: VERIFIED on both labs' own statements, which are approved primary sources, plus AP and TechCrunch. NOT ESTABLISHED: which schemes are affected. Neither lab names them, and Prince's RSA-or-elliptic-curve line is a CEO's post, not the labs' statement, so no script may say elliptic curve. Carry their own "aren't an immediate threat to the public", and that the methods are not published.
 - Duplicate check: never logged and never published; checked against the live stories file and the published index. This is a miss from 5 December, twelve days old, and the entry says so.
 - QUEUED AT POSITION 5 (Main, 17 Dec 13:41): the queue is fifteen, Zhang drops to 6, Anthropic to 7, Oracle to 8 and the rest follow. KEEP IT SEPARATE FROM ZHANG: folding the elliptic-curve algorithm into this statement would assert a link neither lab makes, since the statement names no schemes and explicitly says the findings are unrelated to Anthropic's lattice work. If a source turns up that connects them, Main reconsiders.
+
+## 2026-12-17, part four
+
+Moved out of stories-found.md on 17 December 2026 at 15:21 EET under the amended trigger in role-briefs.md item 14: the file was at 10,466 bytes, under the 12,000 count, but 10,466 plus the day's two largest entries (6,026 and 4,278 bytes) crosses 19,500. One entry: Foxconn's response after staff firings (14:33). No edits.
+
+### 14:33 — Foxconn fired staff and called in police after a Taiwanese report that nearly 100 Nvidia chips were stolen from its Ingrasys factory in Hsinchu and sold to Hong Kong and China (RECORD, VERIFIED for Foxconn's own actions, PARTLY for the theft details, not queued)
+
+- What: Foxconn said on 17 December that it had reported irregularities to police and dismissed staff, after TVBS reported that nearly 100 Nvidia chips had been stolen from a factory run by its subsidiary Ingrasys in Hsinchu and sold to Hong Kong and China. Foxconn, the world's largest contract electronics manufacturer and a major maker of Nvidia AI servers, said it is cooperating fully with the investigation and has strengthened its internal management and security controls. Per TVBS, the chips were worth more than NT$20 million, about US$604,833 at Reuters' conversion; at least 10 people including managers and employees are suspected of involvement; police began investigating in mid-November after a tip and raided the factory; and the value moved over about six months. Taiwanese outlets report prosecutors sought to detain 11 people and that the requests were granted. Taiwan's authorities told Reuters they are investigating and would not disclose further details.
+- Numbers: nearly 100 chips; more than NT$20 million, about US$604,833; at least 10 people suspected, with 11 detained per Taiwanese reports; investigation opened mid-November; about six months of alleged removals.
+- Sources (opened and read 17 Dec 2026, 14:33 EET): https://www.streetinsider.com/Reuters/Foxconn+cooperating+with+police+after+reported+Nvidia+chip+theft+in+Taiwan/27487253.html (Reuters, Wen-Yee Lee, 17 Dec 2026, 6:46 AM EST, carrying Foxconn's statement); https://www.yomiuri.co.jp/world/20261217-GYT1T00356/ (Yomiuri Shimbun, 17 Dec 2026, 20:19 JST, reporting TVBS); https://news.ltn.com.tw/news/society/breakingnews/5676075 (Liberty Times, 17 Dec 2026, on the 11 detentions). TVBS is the origin of the theft details in every one of them; I did not open TVBS directly.
+- Status: VERIFIED that Foxconn dismissed staff, reported to police and says it is cooperating, because that is Foxconn's own statement via Reuters. PARTLY for everything about the theft itself: the chip count, the value, the destination and the number of suspects all trace back to TVBS, and Reuters states plainly that it could not independently verify the details. The word "alleged" belongs in any script, and so does "TVBS reported". No script may say the chips reached China; the reported destination is Hong Kong and China, as an allegation.
+- Duplicate check: nothing on the channel about Foxconn, Ingrasys or chip theft. Separate from the Nvidia export-control items, which are policy and out of scope; this is a company criminal case and does not go in the export lane.
+- NOT QUEUED (queue closed at twelve, Main 16 Dec 13:37). Logged as a record.
