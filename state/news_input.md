@@ -1,8 +1,8 @@
 # Rawaj Studio: daily news input
 
-DATE: 2026-12-16
+DATE: 2026-12-17
 
-Suggested lead (from the office, not the founder): thirteen verified stories, in Main's order. Publishing has been blocked since 13 December on YouTube verification, so nothing here is publishable until that clears. ITEM 1 and ITEM 2 are already rendered and are the first two the moment it opens; ITEM 3 is rendered and unshipped too, and the fourth is rendered only once the first of them actually publishes.
+Suggested lead (from the office, not the founder): thirteen verified stories, in Main's order, rolled to 17 December with the queue unchanged because it is closed until something publishes. Publishing has been blocked since 13 December on YouTube verification, and the channel read at 07:24 today still shows 74 Shorts with nothing new since 12 December 09:12 EET, so nothing here is publishable until Main says verification cleared. ITEM 1 and ITEM 2 are already rendered and are the first two the moment it opens; ITEM 3 is rendered and unshipped too, and the fourth is rendered only once the first of them actually publishes.
 
 ITEM 1
 headline: Meta bought books in bulk, cut the spines off and scanned them to train its AI
@@ -137,4 +137,4 @@ Short: not published yet. Queue position 13.
 
 NOT QUEUED, logged and available if wanted: Huawei's Ascend shipment figures (backup), Perplexity at a $35B valuation with Nvidia backing, Claude building custom phone widgets on paid plans, OpenAI's Jalapeno chip benchmark (PARTLY, Main has ruled it stays logged and unqueued until Nvidia or OpenAI responds or a second independent benchmark agrees).
 
-CHANNEL STATE, read live 16 December 11:00 EET: 74 Shorts, unchanged since 12 December 2026 09:12 EET. None of the thirteen items above is on the channel. One of the 74, "Black Forest Labs buys mimic in a nine-figure deal" (5th newest, 4d ago, 79 views), returns "This video isn't available anymore" on its own page while the grid and the channel search still list it; Main closed the check on 16 December, since it is not on the public channel, and it is left alone unless the count drops.
+CHANNEL STATE, read live 17 December 07:24 EET: 74 Shorts, unchanged since 12 December 2026 09:12 EET. None of the thirteen items above is on the channel. One of the 74, "Black Forest Labs buys mimic in a nine-figure deal" (5th newest, 4d ago, 79 views), returns "This video isn't available anymore" on its own page while the grid and the channel search still list it; Main closed the check on 16 December, since it is not on the public channel, and it is left alone unless the count drops.
