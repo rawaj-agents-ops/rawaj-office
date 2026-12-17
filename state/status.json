@@ -1,24 +1,36 @@
 {
- "updated": "2026-12-16T15:28:45.521188+02:00",
- "news": "missing",
+ "updated": "2026-12-17T08:57:42.537251+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
    "title": "Editor-in-Chief",
    "name": "Manager",
-   "state": "skipped",
-   "task": "no news input today",
-   "model": null,
-   "at": "2026-12-16T07:43:15.386429+02:00",
-   "preview": "no news input"
+   "state": "done",
+   "task": "daily report",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "at": "2026-12-17T08:57:42.537251+02:00",
+   "preview": "ملخص اليوم: اشتغلنا على سكريبت واحد فقط (مشروع فيلوم لميتا) ومريم ما قدرت تفحصه لأن الموديلات المجانية وقعت قبل المراجعة.  الأخبار اللي اشتغ"
   },
   "content": {
+   "person": "Yousef",
+   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-16T15:28:45.521188+02:00",
-   "preview": "# Midday Scripts — 16 Dec 2026   **Rawaj Studio | Egyptian Arabic | Reels / TikTok | 20–45 sec each**    ---  ## Script A — Meta “Project Ve"
+   "at": "2026-12-17T08:57:42.537251+02:00",
+   "preview": "# سكريبت 1: مشروع \"فيلوم\" — ميتا بتشتري كتب بالملايين وتقعد تقطعها وتscanها للـ AI  **العنوان الداخلي:** Meta Project Vellum — Lead Video   "
+  },
+  "qa": {
+   "flagged": [],
+   "person": "Mariam",
+   "title": "QA & Fact-Check Lead",
+   "name": "QA",
+   "state": "failed",
+   "task": "review",
+   "model": null,
+   "at": "2026-12-17T08:57:42.537251+02:00",
+   "preview": ""
   }
  }
 }
