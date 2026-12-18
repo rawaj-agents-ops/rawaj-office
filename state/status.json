@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:31:27.721002+02:00",
+ "updated": "2026-12-18T08:58:34.007249+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -8,27 +8,31 @@
    "state": "done",
    "task": "daily report",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-17T08:57:42.537251+02:00",
-   "preview": "ملخص اليوم: اشتغلنا على سكريبت واحد فقط (مشروع فيلوم لميتا) ومريم ما قدرت تفحصه لأن الموديلات المجانية وقعت قبل المراجعة.  الأخبار اللي اشتغ"
+   "at": "2026-12-18T08:58:34.007249+02:00",
+   "preview": "ملخص اليوم: النشر متوقف من ١٣ ديسمبر بسبب تحقق يوتيوب، والكوينتشي ثابت بـ ١٦ خبر، السكربتات جاهزة لأول ٣ أخبار بس مفيش مراجعة حقائق ولا تقري"
   },
   "content": {
+   "person": "Yousef",
+   "title": "Short-Video Script Writer",
    "name": "Script",
-   "state": "done",
+   "state": "failed",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-17T15:31:27.721002+02:00",
-   "preview": "# سكريبت 2: جيميناي أجنت الجديد — بيساعدك تدفع الفواتير قبل ما تتأخر  **العنوان الداخلي:** Google Gemini Agent — Free Rollout   **الطول المس"
+   "model": null,
+   "at": "2026-12-18T08:58:34.007249+02:00",
+   "preview": ""
   },
   "qa": {
-   "flagged": [],
+   "flagged": [
+    "content"
+   ],
    "person": "Mariam",
    "title": "QA & Fact-Check Lead",
    "name": "QA",
-   "state": "failed",
+   "state": "done",
    "task": "review",
-   "model": null,
-   "at": "2026-12-17T08:57:42.537251+02:00",
-   "preview": ""
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "at": "2026-12-18T08:58:34.007249+02:00",
+   "preview": "content: FIX — No script outputs for ITEM 4 or ITEM 5 were provided to fact-check against news_input.md qa: FIX — No QA review output for IT"
   }
  }
 }
