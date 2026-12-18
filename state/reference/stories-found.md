@@ -16,6 +16,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-18 (continued after the archive move)
 
+### 05:18 — Binance laid out a post-quantum migration: infrastructure upgrades due by 31 January, single-use cold-wallet addresses by March, and $10 million in funding (RECORD, VERIFIED as the company's plan, not queued)
+
+- What: Binance set out a post-quantum security plan on 17 December: infrastructure upgrades to be complete by 31 January 2027, which CoinMarketCap reports Binance says are about 80 per cent done, and a move to single-use addresses for eligible cold-wallet operations by March 2027, along with $10 million in funding. The plan follows the cryptography disclosures and the push toward post-quantum standards in December, and it is the largest crypto exchange putting dates on a migration. Binance's own announcement is the origin of the figures; The Block reported it first and several outlets carried the same numbers.
+- Numbers: 31 January 2027 for infrastructure; March 2027 for cold-wallet addresses; about 80 per cent complete, per CoinMarketCap's account of Binance's statement; $10 million in funding.
+- Sources (read 18 Dec 2026, 05:18 EET): https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008 (The Block, Kyle Baird, 17 Dec 2026); https://coinmarketcap.com/academy/article/binance-2027-post-quantum-upgrades-cold-wallets (CoinMarketCap, 17 Dec 2026, for the 80 per cent figure); https://www.tokenpost.com/news/technology/77524 (TokenPost, 17 Dec 2026). I have not read Binance's own post, so every figure here is as the outlets report it.
+- Status: VERIFIED that Binance announced the plan and these dates, across several outlets reporting the same announcement. The 80 per cent figure and the $10 million are Binance's own, relayed by outlets; no script should state them as measured. A plan with dates is not a completed migration, and the words are "Binance says it will".
+- Duplicate check: nothing on the channel about Binance or post-quantum migration at an exchange. It sits in the same thread as the OpenAI and Anthropic cryptography statement at queue position 5, but it is a different company and a different event, and it does not go in that Short.
+- NOT QUEUED (queue closed at twelve, Main 16 Dec 13:37). Logged as a record.
+
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
 - SKYDIVE COST LINE (The Verge hands-on, 16 Dec; not a re-render trigger): a few hours of spreadsheet tasks used 75% of the $100 Pro allowance. Main is putting it in the description when the file goes to the owner. Skydive itself is finished and QC'd at queue position 3, so nothing about the Short changes.
