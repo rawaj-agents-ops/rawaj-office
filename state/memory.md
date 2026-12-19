@@ -1,5 +1,4 @@
-## 2026-11-28: pivot
-Rawaj Studio is now a short-video tech and AI news page: Instagram Reels and TikTok, fronted by an AI anchor, in Egyptian Arabic. The clinic-marketing business is archived in state/memory_clinic_archive.md and is no longer the work.
+ideo tech and AI news page: Instagram Reels and TikTok, fronted by an AI anchor, in Egyptian Arabic. The clinic-marketing business is archived in state/memory_clinic_archive.md and is no longer the work.
 
 Rules that still hold: the team does not browse the internet; the only facts are the items in state/news_input.md with their sources, and anything else is FLAG. Nothing is posted automatically, the founder posts from his own accounts. Free models only, and the scarce quota goes first to the editor, QA and the script writer.
 
@@ -35,3 +34,9 @@ QA flagged: content. Summary: ملخص اليوم: النشر متوقف من ١
 
 الأخبار اللي اشتغلنا عليها النهارده:
 ITEM 1 — Meta اشترت كتب بالجملة، قطعت الظهر وسكانتها لتدريب الذكاء الاصطناعي — المصدر: Politico + مستندات المحكمة (https://www.politico.com/news/2026/12/14/pr
+
+## 2026-12-19
+QA flagged: none. Summary: ملخص النهارده: اشتغلنا على سكربتين لفيديوهات ميتا وجوجل، ومريم ما قدرتش تعمل QA لأن الموديلات المجانية وقعت قبل المراجعة.
+
+الأخبار اللي اشتغلنا عليها النهارده:
+- ميتا اشترت كتب بالملايين وقطعت ضهرها وسكنتها لتدريب AI (مشروع فيلوم) — المصدر: Politico + مستندات محكمة (https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-a

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:26:42.835058+02:00",
+ "updated": "2026-12-19T08:50:46.089126+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -8,29 +8,29 @@
    "state": "done",
    "task": "daily report",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-18T08:58:34.007249+02:00",
-   "preview": "ملخص اليوم: النشر متوقف من ١٣ ديسمبر بسبب تحقق يوتيوب، والكوينتشي ثابت بـ ١٦ خبر، السكربتات جاهزة لأول ٣ أخبار بس مفيش مراجعة حقائق ولا تقري"
+   "at": "2026-12-19T08:50:46.089126+02:00",
+   "preview": "ملخص النهارده: اشتغلنا على سكربتين لفيديوهات ميتا وجوجل، ومريم ما قدرتش تعمل QA لأن الموديلات المجانية وقعت قبل المراجعة.  الأخبار اللي اشتغ"
   },
   "content": {
+   "person": "Yousef",
+   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-18T15:26:42.835058+02:00",
-   "preview": "# Midday Scripts — 18 ديسمبر ٢٠٢٦ **ملاحظة:** النشر متوقف (يوتيوب verification). السكربتات دي بديلة/إضافية للي صبح، لنفس الـ ٣ أخبار. مفيش ح"
+   "at": "2026-12-19T08:50:46.089126+02:00",
+   "preview": "**سكربت 1 — مشروع فيلوم لميتا (القصة الرئيسية)** *الهدف: ٣٠–٣٥ ثانية*  **الهوك (٠–٢ ثانية)** أنكر على الكاميرا، قرب، نظرة مباشرة:   \"ميتا اش"
   },
   "qa": {
-   "flagged": [
-    "content"
-   ],
+   "flagged": [],
    "person": "Mariam",
    "title": "QA & Fact-Check Lead",
    "name": "QA",
-   "state": "done",
+   "state": "failed",
    "task": "review",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-18T08:58:34.007249+02:00",
-   "preview": "content: FIX — No script outputs for ITEM 4 or ITEM 5 were provided to fact-check against news_input.md qa: FIX — No QA review output for IT"
+   "model": null,
+   "at": "2026-12-19T08:50:46.089126+02:00",
+   "preview": ""
   }
  }
 }
