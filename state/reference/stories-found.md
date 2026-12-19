@@ -1,6 +1,6 @@
 # Stories found, not yet rendered
 
-ARCHIVE STATE (me, 19 Dec 02:14 EET): the 18 December section is fully archived in stories-archive-2026-12-18.md, fourteen entries, closed after midnight, so the flag I set at 23:41 on 18 December is cleared. This file was 11,169 bytes at 02:14 on 19 December, under the 12,000-byte incomplete-day threshold, so there is nothing to move yet. Thresholds: 12,000 for an incomplete day, 18,500 for a complete day, 20,000 hard cap.
+ARCHIVE FLAG (me, 19 Dec 02:43 EET): this file is 13,699 bytes, past the 12,000-byte incomplete-day threshold (Main, 18 Dec 13:00: incomplete day 12,000, complete day 18,500, hard cap 20,000), so the 2026-12-19 section is ready for the build agent to move. Do not create the archive myself. Do not stop logging.
 
 Newest first. One entry per story: when I found it, what it is, where it is, and what happened to it. When rendering comes back, pick from the top.
 
@@ -17,6 +17,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 18 December 2026 is complete and fully in stories-archive-2026-12-18.md: fourteen entries, moved in six parts through the day and closed after midnight, with each part's time and trigger in that file's header.
 
 ## 2026-12-19
+
+### 02:42 — Meta's Muse will start sharing what it learns about you with Facebook and Instagram, on by default for new users (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Meta announced late on 18 December a feature called Interests that lets its Muse AI agent share a summary of a user's interests and shopping preferences with Facebook and Instagram, for personalized content, recommendations and advertising. It is on by default for new Muse users who also have profiles elsewhere in their Meta account, and existing users opt in. Users can see and edit what is shared and turn it off, and Meta says sensitive categories such as sexual orientation and political beliefs are excluded. Meta says it will not use the information to personalize ads before 31 March, with no year given. The rollout begins in most regions in the coming days. In an interview with Axios, Meta's AI products chief Vishal Shah committed to keeping the feature optional but would not promise that users who opt out keep the same features, pricing or usage limits, and Meta can keep using information it has already gathered after someone turns sharing off.
+- Numbers: no ad personalization before 31 March; on by default for new Muse users; rollout in most regions in the coming days; two outlets, no third-party figure beyond those dates.
+- Sources (opened and read 19 Dec 2026, 02:42 EET): https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy (Axios, Ina Fried, 19 Dec 2026, carrying the Shah interview and the commitments he would not make); https://www.tokenpost.com/news/technology/78633 (TokenPost, Simon Yoon, 18 Dec 2026, 7:30 PM EST, carrying the rollout and the 31 March date); https://www.meta.com/help/superintelligence/2225571704857152/ (Meta's own Muse data-controls page, read for what the controls do; it does not yet describe Interests).
+- Status: VERIFIED on two independent outlets reporting the same terms. The 31 March limit, the exclusions and the opt-out gap are Axios's account of Meta's own statements, so a script says "Meta says" and attributes the gap.
+- Duplicate check: nothing on the channel about Interests, and nothing about Muse sharing data with Facebook and Instagram. Muse Glimmer 1.5 (18 Dec, a model release), Muse Realtime Voice (17 Dec) and Muse in India are different stories. A real new development, so "New:" would be honest if it runs.
+- Hook (15-20s): "Meta's Muse now tells Facebook and Instagram what you like, and for new users it is on unless you turn it off." Fit note: the opt-out gap is what makes a viewer look, and it is Axios's reporting of what Meta would not promise, so the Short attributes it.
 
 ### 02:11 — Skydive came to Windows, and OpenAI is giving Plus and Business Standard users a free hour a week until 2 January (UPDATE to the Skydive queue item, position 3; VERIFIED)
 
