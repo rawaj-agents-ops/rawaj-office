@@ -1,6 +1,6 @@
 # Stories found, not yet rendered
 
-ARCHIVE STATE (me, 19 Dec 05:47 EET): the build agent moved the 19 December section again, including the 03:43, 04:44 and 05:15 entries, so that flag is cleared. This file was 10020 bytes after the correction entry at 05:47, under the 12,000-byte incomplete-day threshold, so there is nothing to move.
+ARCHIVE FLAG (me, 19 Dec 08:49 EET): this file is 13432 bytes, past the 12,000-byte incomplete-day threshold (Main, 18 Dec 13:00: incomplete day 12,000, complete day 18,500, hard cap 20,000), so the 2026-12-19 section is ready for the build agent to move. Do not create the archive myself. Do not stop logging.
 
 Newest first. One entry per story: when I found it, what it is, where it is, and what happened to it. When rendering comes back, pick from the top.
 
@@ -19,6 +19,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 19 December 2026 so far is in stories-archive-2026-12-19.md: five entries, moved in two parts before dawn, with each part's time and trigger in that file's header.
 
 ## 2026-12-19
+
+### 08:48 — Alibaba's AI revenue passed a 30 billion yuan annualized run rate, three months ahead of its own target, and a video model did it (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Alibaba told Chinese media on 17 December that annualized recurring revenue from its AI models and application services had passed 30 billion yuan, about US$4.47 billion, hitting its target for the fiscal year ending March 2027 three months early. The company's own progression: 8 billion yuan disclosed in May with the 30 billion target set, 16 billion in August, 30 billion now. Most of it comes from enterprises paying for API calls to Alibaba's own models. The driver is HappyWan, the video generation model launched on 8 December, billed as the first able to produce a 45-second clip in one continuous run, priced from 0.3 yuan a second at 480p, with more than 40 creative platforms integrating it on launch day; daily revenue from Alibaba's video models rose 250% in the week after launch, per 36Kr. Alibaba's CEO Eddie Wu had said on the 19 November earnings call that recent model launches from the company and its partners had fallen short of expectations and that a new-generation video model was coming.
+- Numbers: 30 billion yuan, about $4.47 billion annualized; target for the fiscal year ending March 2027; from 8 billion in May to 16 billion in August to 30 billion now; 250% more daily video-model revenue within a week of launch; 45-second clips in one pass; from 0.3 yuan per second at 480p; 40+ platforms on day one.
+- Sources (opened and read 19 Dec 2026, 08:48 EET): https://www.cs.com.cn/ssgs/01/2026/12/17/detail_2026121710060047.html (China Securities Journal, Yang Jie, 17 Dec 2026, 19:48, carrying Alibaba's own disclosure with the May and August figures); https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target (South China Morning Post, Ann Cao, 18 Dec 2026, 1:27 PM, with the dollar figure and the 250%); https://en.theblockbeats.news/flash/383407 (BlockBeats, 17 Dec 2026, which states the caveat below).
+- Status: VERIFIED. Alibaba disclosed the figure itself, and two independent outlets carry it. The essential caveat, from BlockBeats: this is an annualized projection from recent revenue, not recognised revenue for a year, and the bulk is enterprise API spending. A script says "annualized run rate", never "Alibaba made $4.5 billion".
+- Duplicate check: nothing on the channel about Alibaba's revenue or about HappyWan's revenue, and Alibaba HappyWan (8 Dec) was never queued or built. New development, so "New:" would be honest if it runs.
+- Hook (15-20s): "Alibaba's AI business is on a four-and-a-half-billion-dollar-a-year run rate, three months ahead of its own target, and a video model did it." Fit note: the run-rate caveat has to be spoken, and the 8 to 16 to 30 billion curve is the part that shows the acceleration rather than asserting it.
 
 ### 05:47 — Correction to the 05:15 Codex oversight entry, which has already moved into stories-archive-2026-12-19.md (CORRECTION)
 
