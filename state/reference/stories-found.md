@@ -1,6 +1,6 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 19 Dec 02:43 EET): this file is 13,699 bytes, past the 12,000-byte incomplete-day threshold (Main, 18 Dec 13:00: incomplete day 12,000, complete day 18,500, hard cap 20,000), so the 2026-12-19 section is ready for the build agent to move. Do not create the archive myself. Do not stop logging.
+ARCHIVE STATE (me, 19 Dec 03:44 EET): the 19 December section was moved to stories-archive-2026-12-19.md before dawn (two entries, Skydive on Windows and Muse Interests), so the flag I set at 02:43 is cleared. This file was 8,304 bytes before the Etched entry at 03:43. Thresholds: 12,000 for an incomplete day, 18,500 for a complete day, 20,000 hard cap; there is nothing to move right now.
 
 Newest first. One entry per story: when I found it, what it is, where it is, and what happened to it. When rendering comes back, pick from the top.
 
@@ -19,6 +19,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 19 December 2026 so far is in stories-archive-2026-12-19.md: two entries, moved in one part before dawn, with the part's time and trigger in that file's header.
 
 ## 2026-12-19
+
+### 03:43 — OpenAI says its models wrote working inference software for a chip they were never trained on, reaching 97% of its performance ceiling in 28 hours (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: OpenAI published on 18 December an account of work with Etched, the inference-chip startup. Given only documentation for Etched's programming model and architecture, which OpenAI says was absent from its models' training data, the models wrote a numerically accurate Gated MLA kernel for Moonshot's Kimi-K3 model and optimized it to 97% of roofline in 28 hours, at above 0.999 cosine similarity to the reference. Roofline is the performance ceiling for a workload given a chip's compute and memory bandwidth. The models also improved code that expert kernel engineers and AI agents had already optimized: 14.2% more prefill throughput per chip for Kimi-K3-2.8T in 30 hours, and on DeepSeek-V3.1 671B decode gains of 27% at concurrency 1, 49% at 16 and 116% at 256. OpenAI's framing is that this turns weeks or months of kernel engineering into hours or days.
+- Numbers: 97% of roofline in 28 hours; 14.2% more prefill throughput in 30 hours; decode up 27% / 49% / 116% at C=1 / 16 / 256; cosine similarity above 0.999; Kimi-K3 is 2.8 trillion parameters.
+- Sources (opened and read 19 Dec 2026, 03:43 EET): https://openai.com/index/faster-inference-with-etched/ (OpenAI's own post, 18 Dec 2026, read in full for every figure above); https://www.tokenpost.com/news/technology/78607 (TokenPost, Simon Yoon, 18 Dec 2026, 5:43 PM EST, which adds that the result applies to one kernel, one model and one chip architecture, and that Moonshot released Kimi-K3 in July 2026).
+- Status: VERIFIED as OpenAI's own published result, with TokenPost reporting it independently. The 97%, the 14.2% and the decode figures are OpenAI's runs on Etched hardware and nobody else's, so a script says "OpenAI says" and keeps the scope TokenPost names: one kernel, one model, one chip.
+- Duplicate check: nothing on the channel about Etched, about kernel writing, or about Kimi-K3 running on new silicon. Not a repeat of any OpenAI item in the queue.
+- Hook (15-20s): "OpenAI's models wrote software for a chip they had never seen, and in 28 hours got it to 97% of that chip's speed limit." Fit note: the picture is a model doing a specialist engineer's job on hardware it never saw, and 97% of the ceiling is the number that lands; say "OpenAI says" out loud.
 
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
