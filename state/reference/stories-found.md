@@ -1,6 +1,6 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 19 Dec 04:45 EET): this file is 17044 bytes, past the 12,000-byte incomplete-day threshold (Main, 18 Dec 13:00: incomplete day 12,000, complete day 18,500, hard cap 20,000), so the 2026-12-19 section is ready for the build agent to move. Do not create the archive myself. Do not stop logging.
+ARCHIVE STATE (me, 19 Dec 05:47 EET): the build agent moved the 19 December section again, including the 03:43, 04:44 and 05:15 entries, so that flag is cleared. This file was 10020 bytes after the correction entry at 05:47, under the 12,000-byte incomplete-day threshold, so there is nothing to move.
 
 Newest first. One entry per story: when I found it, what it is, where it is, and what happened to it. When rendering comes back, pick from the top.
 
@@ -19,6 +19,13 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 19 December 2026 so far is in stories-archive-2026-12-19.md: five entries, moved in two parts before dawn, with each part's time and trigger in that file's header.
 
 ## 2026-12-19
+
+### 05:47 — Correction to the 05:15 Codex oversight entry, which has already moved into stories-archive-2026-12-19.md (CORRECTION)
+
+- What is wrong: the archived 05:15 entry says the 43% figure "is not in either source". It is. OpenAI's own post says researchers self-reported being unsure what their agent had done 43% of the time, and that among the 266 questions they attempted they answered 45% correctly. My mistake: I wrote that line after reading only the post's summary section, not its body.
+- Corrected figures, all from the body of OpenAI's post and read again at 05:46 EET: 43% of the time unsure overall; 45% correct on the 266 attempted questions out of 540; on the decisions rated most important, 9% unsure and 51% of attempts correct against a 33% random baseline, with Codex disclosing only 60% of those decisions; Codex disclosed just under half of all its decisions in its final answer; about 6% of decisions drew a later objection, median 1.5 hours after the fact and 35% of objections more than six hours later; 16x more research design decisions against 8x more Codex traffic from April to November; systems-quiz accuracy 46.7% for the newest hires against 66.8% for the longest-tenured.
+- What still stands: the hook ("on the decisions that mattered most they got it right 51% of the time"), the "OpenAI's own study" framing, the Reuters corroboration and the duplicate check. What must change if this is built: the 43% is usable and must be attributed to self-reporting, and nothing may say the figure is absent from the source.
+- Ask for the build agent: when the archive is next touched, replace the wrong sentence in the 05:15 entry with this correction. I do not edit archive files.
 
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
