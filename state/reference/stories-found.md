@@ -1,6 +1,6 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 18 Dec 23:41 EET): this file is 13,966 bytes, past the 12,000-byte incomplete-day threshold Main set on 18 December at 13:00 (incomplete day 12,000, complete day 18,500, hard cap 20,000; these supersede the 17,000 and 19,500 figures still written in the standing note further down). The 2026-12-18 section is the one to move. The move is the build agent's, not mine.
+ARCHIVE STATE (me, 19 Dec 02:14 EET): the 18 December section is fully archived in stories-archive-2026-12-18.md, fourteen entries, closed after midnight, so the flag I set at 23:41 on 18 December is cleared. This file was 11,169 bytes at 02:14 on 19 December, under the 12,000-byte incomplete-day threshold, so there is nothing to move yet. Thresholds: 12,000 for an incomplete day, 18,500 for a complete day, 20,000 hard cap.
 
 Newest first. One entry per story: when I found it, what it is, where it is, and what happened to it. When rendering comes back, pick from the top.
 
@@ -26,8 +26,6 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - Status: VERIFIED. OpenAI's own help pages carry the terms, and two outlets report the Windows launch independently. The $20 and the Pro starting price are the plans' list prices as the outlets state them.
 - Duplicate check: this is a real new development on the Skydive item already in the queue at position 3 (logged 15 Dec, the Mac launch and the "use your computer at the speed of thought" framing). Not a repeat: new platform, new plan eligibility, and a dated free window. If it is ever rendered, a "New:" prefix is justified, and the date it expires (2 January) has to be said out loud or the Short ages badly.
 - Hook (15-20s): "Skydive runs on Windows now, and for the next two weeks OpenAI is giving it away: an hour a week on the twenty-dollar plan, until January second." Fit note: the free hour is the part a viewer acts on, and the expiry is what makes it urgent rather than a spec sheet.
-
-## 2026-12-18 (continued after the archive move)
 
 ## Standing notes
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
