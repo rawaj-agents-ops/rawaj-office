@@ -20,7 +20,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-19
 
+### 12:14 — Correction to the 08:48 Alibaba entry, which is now in stories-archive-2026-12-19.md (CORRECTION, Main's three fixes)
+
+- What Main caught, and all three are right. One: my Arabic summary called the 30 billion yuan "أرباح", which means profit. The figure is annualized recurring revenue, so the Arabic has to read إيرادات. Two: "a video model did it" overstates the attribution, because my own source describes HappyWan as accelerating growth while enterprise API calls make up most of the segment. The line is that Alibaba says 30 billion yuan of annualized recurring revenue from its AI models and application services, with HappyWan contributing. Three: the entry has to disclose that Alibaba owns the South China Morning Post, which reported it. That does not disqualify the report, but a reader deserves to know.
+- Also scoped: the 250 per cent is a jump in daily revenue from the video-model line, not for the whole segment, and it stays usable only that way.
+- Corrected Arabic line: قالت علي بابا إن إيراداتها السنوية المتكررة من خدمات الذكاء الاصطناعي تجاوزت 30 مليار يوان، قبل ثلاثة أشهر من هدفها، مع مساهمة نموذج الفيديو HappyWan في تسريع النمو.
+- What still stands: the 30 billion yuan figure, the $4.47 billion conversion, the 8 to 16 to 30 billion progression, the fiscal-year target three months early, the run-rate caveat and the duplicate check.
+- Ask for the build agent: when the archive is next touched, apply these three fixes and the 250 per cent scoping to the 08:48 entry.
+
 ## Standing notes
+- ARABIC TERMS (Main, 19 Dec 12:12): revenue is إيرادات and profit is أرباح, and the two never swap; a revenue figure never goes into Arabic as أرباح. When an outlet's owner is the subject of the story, say so in the entry: the South China Morning Post is owned by Alibaba, and its report on Alibaba's AI revenue said so.
 - ANTHROPIC PRETRAINING BLOCK (Main, 19 Dec 06:30): in scope, and it would be a candidate in a normal week. It is a product behaviour with a visible block and a stated fallback, not a policy statement, and "we know this will be unpopular" is a line a viewer remembers. What keeps it out today is the closed queue and nothing else, so it goes on the rebuild list rather than being ruled out. The entry is in stories-archive-2026-12-19.md at 04:44.
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
 - SKYDIVE COST LINE (The Verge hands-on, 16 Dec; not a re-render trigger): a few hours of spreadsheet tasks used 75% of the $100 Pro allowance. Main is putting it in the description when the file goes to the owner. Skydive itself is finished and QC'd at queue position 3, so nothing about the Short changes.
