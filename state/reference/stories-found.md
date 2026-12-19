@@ -1,6 +1,6 @@
 # Stories found, not yet rendered
 
-ARCHIVE STATE (me, 19 Dec 03:44 EET): the 19 December section was moved to stories-archive-2026-12-19.md before dawn (two entries, Skydive on Windows and Muse Interests), so the flag I set at 02:43 is cleared. This file was 8,304 bytes before the Etched entry at 03:43. Thresholds: 12,000 for an incomplete day, 18,500 for a complete day, 20,000 hard cap; there is nothing to move right now.
+ARCHIVE FLAG (me, 19 Dec 04:45 EET): this file is 13989 bytes, past the 12,000-byte incomplete-day threshold (Main, 18 Dec 13:00: incomplete day 12,000, complete day 18,500, hard cap 20,000), so the 2026-12-19 section is ready for the build agent to move. Do not create the archive myself. Do not stop logging.
 
 Newest first. One entry per story: when I found it, what it is, where it is, and what happened to it. When rendering comes back, pick from the top.
 
@@ -19,6 +19,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 19 December 2026 so far is in stories-archive-2026-12-19.md: two entries, moved in one part before dawn, with the part's time and trigger in that file's header.
 
 ## 2026-12-19
+
+### 04:44 — Anthropic says its next Opus will refuse to help with pretraining research, and it has been training its models to improve more slowly at LLM research since Fable 5.2 (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Anthropic published on 18 December, over Sam McCandlish's name as co-founder and Responsible Scaling Officer, that starting with its next Opus model it will block research on pretraining, the first stage of building a large language model. Blocked requests will be visible to the user, and a user can carry on with the work on an earlier Claude model. Anthropic also says that since it launched Claude Fable 5.2 it has made targeted changes to how it trains publicly released models, to slow how quickly each new model improves at LLM research and development. It says both measures are meant to keep released models from advancing substantially beyond Claude Opus 5.5 in that area. Coding and machine-learning work on models other than LLMs, such as financial models or recommendation systems, is not targeted; Anthropic says the blocks will not be perfect and may flag work it did not mean to block, especially work related to LLM training. The restrictions apply to all users by default, which Anthropic explains partly by saying it often cannot tell who is behind a request. Anthropic writes that it expects the approach to be unpopular and that it has already frustrated some customers.
+- Numbers: no figure in the post beyond the models named. The capability ceiling Anthropic is holding released models to is Claude Opus 5.5, the training changes date from Claude Fable 5.2, and the blocks start with the next Opus, which has no name or date yet.
+- Sources (opened and read 19 Dec 2026, 04:44 EET): https://www.anthropic.com/news/expanding-safeguards-ai-research (Anthropic's own post, Sam McCandlish, 18 Dec 2026, read in full); https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/ (Unite.AI, Mira Kellan, 18 Dec 2026, which adds that the blocks cover pretraining data, model architectures and scaling at every model size, and that most reinforcement-learning and low-level GPU work is not blocked on the next Opus); https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests and https://mlq.ai/news/anthropic-will-block-llm-pretraining-research-on-its-next-claude-opus/ (both 18-19 Dec, same terms).
+- Status: VERIFIED. Anthropic's own post carries the block, the fallback and the training changes, and independent outlets report the same terms. What is not verified is how well the blocks work; Anthropic itself says they will misfire.
+- Duplicate check: nothing on the channel about Anthropic restricting research or about training changes. Different from Anthropic's internal agents (queue position 8) and from the UK pay filing (18 Dec).
+- Hook (15-20s): "Anthropic's next Opus will refuse to help you train an AI model, and Anthropic says it knows that will be unpopular." Fit note: the block and the visible fallback are the facts; keep Anthropic's own reasoning in its own mouth and do not add a frame of ours, and do not say "safety" as if it were settled. The "unpopular" line is Anthropic's and can be quoted.
 
 ### 03:43 — OpenAI says its models wrote working inference software for a chip they were never trained on, reaching 97% of its performance ceiling in 28 hours (CANDIDATE, VERIFIED; logged, not queued)
 
