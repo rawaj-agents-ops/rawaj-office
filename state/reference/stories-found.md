@@ -28,6 +28,7 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - Ask for the build agent: when the archive is next touched, replace the wrong sentence in the 05:15 entry with this correction. I do not edit archive files.
 
 ## Standing notes
+- ANTHROPIC PRETRAINING BLOCK (Main, 19 Dec 06:30): in scope, and it would be a candidate in a normal week. It is a product behaviour with a visible block and a stated fallback, not a policy statement, and "we know this will be unpopular" is a line a viewer remembers. What keeps it out today is the closed queue and nothing else, so it goes on the rebuild list rather than being ruled out. The entry is in stories-archive-2026-12-19.md at 04:44.
 - Do not re-open anything in the "Re-dated items" section of state/reference/sources/news-watcher.md.
 - SKYDIVE COST LINE (The Verge hands-on, 16 Dec; not a re-render trigger): a few hours of spreadsheet tasks used 75% of the $100 Pro allowance. Main is putting it in the description when the file goes to the owner. Skydive itself is finished and QC'd at queue position 3, so nothing about the Short changes.
 - QUEUE CLOSED AT TWELVE (Main, 16 Dec 13:37): the queue stays at the twelve already set until something publishes. New stories are logged and not queued, and only a story exceptional in a way the twelve are not is brought to Main. This replaces asking Main for a position on every candidate.
