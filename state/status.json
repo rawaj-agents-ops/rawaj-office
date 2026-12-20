@@ -1,23 +1,25 @@
 {
- "updated": "2026-12-19T15:15:19.088026+02:00",
+ "updated": "2026-12-20T08:52:54.627708+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
    "title": "Editor-in-Chief",
    "name": "Manager",
-   "state": "done",
+   "state": "failed",
    "task": "daily report",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-19T08:50:46.089126+02:00",
-   "preview": "ملخص النهارده: اشتغلنا على سكربتين لفيديوهات ميتا وجوجل، ومريم ما قدرتش تعمل QA لأن الموديلات المجانية وقعت قبل المراجعة.  الأخبار اللي اشتغ"
+   "model": null,
+   "at": "2026-12-20T08:52:54.627708+02:00",
+   "preview": ""
   },
   "content": {
+   "person": "Yousef",
+   "title": "Short-Video Script Writer",
    "name": "Script",
-   "state": "done",
+   "state": "failed",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-19T15:15:19.088026+02:00",
-   "preview": "# Rawaj Studio — Midday Scripts (19 Dec 2026) **Two fresh angles on today's lead stories — different hooks, same facts.**  ---  ## سكربت ١ —"
+   "model": null,
+   "at": "2026-12-20T08:52:54.627708+02:00",
+   "preview": ""
   },
   "qa": {
    "flagged": [],
@@ -27,7 +29,7 @@
    "state": "failed",
    "task": "review",
    "model": null,
-   "at": "2026-12-19T08:50:46.089126+02:00",
+   "at": "2026-12-20T08:52:54.627708+02:00",
    "preview": ""
   }
  }
