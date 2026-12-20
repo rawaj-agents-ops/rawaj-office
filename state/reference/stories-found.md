@@ -1,6 +1,6 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 19 Dec 19:56 EET): this file is 15382 bytes, past the 12,000-byte incomplete-day threshold (Main, 18 Dec 13:00: incomplete day 12,000, complete day 18,500, hard cap 20,000), so the 2026-12-19 section is ready for the build agent to move. It holds the 12:14 correction to the archived Alibaba entry and the hook rule, and the build agent has not yet applied that correction to the archive body. Do not create the archive myself. Do not stop logging.
+ARCHIVE STATE (me, 20 Dec 06:36 EET): the build agent moved the 19 December section after the flag I set at 19:56, so that flag is cleared. This file was 10427 bytes when this line was written, under the 12,000-byte incomplete-day threshold, so there is nothing to move. Thresholds: 12,000 for an incomplete day, 18,500 for a complete day, 20,000 hard cap, and archives are the build agent's.
 
 Newest first. One entry per story: when I found it, what it is, where it is, and what happened to it. When rendering comes back, pick from the top.
 
