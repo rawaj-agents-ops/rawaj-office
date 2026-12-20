@@ -5,6 +5,7 @@ Verbatim archive of the 20 December 2026 entries of stories-found.md, moved at 0
 ## The day in parts
 
 - Part one, morning: one entry, moved on the 12,000-byte count with the file at 13,199 bytes.
+- Part two, night: one entry, moved on the 12,000-byte count with the file at 13,956 bytes.
 
 ## 2026-12-20
 
@@ -16,3 +17,17 @@ Verbatim archive of the 20 December 2026 entries of stories-found.md, moved at 0
 - Status: VERIFIED that the deal is announced and what Clutch does, on Palo Alto's own release and SecurityWeek. The $500 million is NOT confirmed by either party and must always be said as reported; the script says "reported at about half a billion" or leaves the price out.
 - Duplicate check: nothing on the channel about Palo Alto Networks, Clutch, or non-human identity. Logged three days after the announcement because it reached the river on 20 December, which the entry says plainly rather than pretending it is new.
 - Hook (15-20s): "Palo Alto is buying a company whose whole job is finding the AI agents inside your network and the passwords they are using, for a reported half a billion dollars." Fit note: the picture is invisible agents with real credentials, and the price has to be marked as reported.
+
+## 2026-12-20, part two
+
+### 21:00 — Anthropic's Bun 1.5 makes ahead-of-time compilation a stable release, the same compiler that cut Claude Code's memory and CPU use by 40% each (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Bun, the JavaScript runtime Anthropic acquired in December 2025, shipped Bun 1.5 with `bun compile`, an ahead-of-time compiler that turns JavaScript and TypeScript, npm packages included, into a native executable before it runs. It is the first stable release to carry AOT compilation; The New Stack reported the Claude Code binaries earlier in December when they were only a preview and Anthropic had no dates. Bun says the compiler is already in production inside Anthropic: Claude Code moved from Bun's JIT to the AOT compiler in version 2.1.339, and Bun measures that as 40% less memory, 40% less CPU, 20% faster startup and a 22% smaller binary against 2.1.337. Bun also says a compiled Express server starts 3.5x faster than on its JIT and uses 39% less memory, that apps start up to 4.7x faster compiled, and, against the obvious reading, that AOT is 11% slower than the JIT on requests per second on one core after warm-up, so the gains are memory, CPU and startup rather than throughput. Bun's creator Jarred Sumner argues that AI agents doing more of the writing makes resource efficiency matter more for server-side JavaScript. The release also adds a built-in type checker, linter and formatter.
+- Numbers: 40% less memory and 40% less CPU for Claude Code 2.1.339 against 2.1.337; 20% faster startup; 22% smaller binary; 3.5x faster start and 39% less memory for a compiled Express server; up to 4.7x faster startup; 11% slower on requests per second on one core.
+- Sources (opened and read 20 Dec 2026, 20:58 EET): https://bun.com/blog/bun-v1.5 (Bun's own release notes, 20 Dec 2026, with the per-platform Claude Code table: Linux 254 MiB, Windows 239 MiB, macOS 135 MiB, measured on interactive sessions under 19 hours old on each release's busiest day); https://thenewstack.io/bun-javascript-aot-compiler/ (The New Stack, Paul Sawers, 20 Dec 2026, 9:58 AM ET, which carries the Anthropic ownership, the December 2025 acquisition and the May memory-leak complaints).
+- Status: VERIFIED on Bun's own release notes plus The New Stack. Every figure is Bun measuring its own compiler, so a script attributes them ("Bun says") and never states them flat. The 40% pair is memory and CPU each, not a combined 40%, and the comparison base is 2.1.337.
+- Duplicate check: nothing on the channel about Bun, Claude Code or ahead-of-time compilation. The New Stack already reported the Claude Code 40% cut earlier in December as a preview, so the news in this entry is the stable release, and a script must lead with Bun 1.5 shipping, not with 40% as though it were new.
+- Appeal note for Main: this is developer-tool news, solid and verified but narrower than the queue items; logged, not queued, and Main decides whether it is worth a Short at all.
+- Hook (15-20s): "Anthropic's Bun just shipped the compiler that cut Claude Code's memory and CPU use by 40% each, and now any developer can use it." Fit note: the number keeps its nouns (memory and CPU, each), and "Anthropic's Bun" carries the ownership in the first second.
+
+## 2026-12-19
