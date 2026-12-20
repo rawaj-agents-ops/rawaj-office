@@ -18,21 +18,9 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 19 December 2026 so far is in stories-archive-2026-12-19.md: nine entries, two of them corrections, moved in four parts through the day, with each part's time and trigger in that file's header.
 
-20 December 2026 so far is in stories-archive-2026-12-20.md: one entry, moved in one part this morning, with the part's time and trigger in that file's header.
+20 December 2026 so far is in stories-archive-2026-12-20.md: two entries, moved in two parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-20
-
-### 21:00 — Anthropic's Bun 1.5 makes ahead-of-time compilation a stable release, the same compiler that cut Claude Code's memory and CPU use by 40% each (CANDIDATE, VERIFIED; logged, not queued)
-
-- What: Bun, the JavaScript runtime Anthropic acquired in December 2025, shipped Bun 1.5 with `bun compile`, an ahead-of-time compiler that turns JavaScript and TypeScript, npm packages included, into a native executable before it runs. It is the first stable release to carry AOT compilation; The New Stack reported the Claude Code binaries earlier in December when they were only a preview and Anthropic had no dates. Bun says the compiler is already in production inside Anthropic: Claude Code moved from Bun's JIT to the AOT compiler in version 2.1.339, and Bun measures that as 40% less memory, 40% less CPU, 20% faster startup and a 22% smaller binary against 2.1.337. Bun also says a compiled Express server starts 3.5x faster than on its JIT and uses 39% less memory, that apps start up to 4.7x faster compiled, and, against the obvious reading, that AOT is 11% slower than the JIT on requests per second on one core after warm-up, so the gains are memory, CPU and startup rather than throughput. Bun's creator Jarred Sumner argues that AI agents doing more of the writing makes resource efficiency matter more for server-side JavaScript. The release also adds a built-in type checker, linter and formatter.
-- Numbers: 40% less memory and 40% less CPU for Claude Code 2.1.339 against 2.1.337; 20% faster startup; 22% smaller binary; 3.5x faster start and 39% less memory for a compiled Express server; up to 4.7x faster startup; 11% slower on requests per second on one core.
-- Sources (opened and read 20 Dec 2026, 20:58 EET): https://bun.com/blog/bun-v1.5 (Bun's own release notes, 20 Dec 2026, with the per-platform Claude Code table: Linux 254 MiB, Windows 239 MiB, macOS 135 MiB, measured on interactive sessions under 19 hours old on each release's busiest day); https://thenewstack.io/bun-javascript-aot-compiler/ (The New Stack, Paul Sawers, 20 Dec 2026, 9:58 AM ET, which carries the Anthropic ownership, the December 2025 acquisition and the May memory-leak complaints).
-- Status: VERIFIED on Bun's own release notes plus The New Stack. Every figure is Bun measuring its own compiler, so a script attributes them ("Bun says") and never states them flat. The 40% pair is memory and CPU each, not a combined 40%, and the comparison base is 2.1.337.
-- Duplicate check: nothing on the channel about Bun, Claude Code or ahead-of-time compilation. The New Stack already reported the Claude Code 40% cut earlier in December as a preview, so the news in this entry is the stable release, and a script must lead with Bun 1.5 shipping, not with 40% as though it were new.
-- Appeal note for Main: this is developer-tool news, solid and verified but narrower than the queue items; logged, not queued, and Main decides whether it is worth a Short at all.
-- Hook (15-20s): "Anthropic's Bun just shipped the compiler that cut Claude Code's memory and CPU use by 40% each, and now any developer can use it." Fit note: the number keeps its nouns (memory and CPU, each), and "Anthropic's Bun" carries the ownership in the first second.
-
-## 2026-12-19
 
 ## Standing notes
 - ARCHIVE OWNERSHIP, CLARIFIED (Main, 19 Dec 19:54): I may correct my own hook or script-rule text inside an archive when Main asks me to, and when I do I tell the build agent in the same breath so it does not overwrite from a copy taken before the edit. Nothing else in an archive is mine to touch; archive moves, PUBLISHED marks and re-syncs stay the build agent's. Applied retroactively: the Alibaba hook in stories-archive-2026-12-19.md was edited by me at 12:52, sha 7ef89649, and the build agent needs to know before it re-syncs.
