@@ -1,6 +1,6 @@
 # Stories found, not yet rendered
 
-ARCHIVE STATE (me, 20 Dec 06:36 EET): the build agent moved the 19 December section after the flag I set at 19:56, so that flag is cleared. This file was 10427 bytes when this line was written, under the 12,000-byte incomplete-day threshold, so there is nothing to move. Thresholds: 12,000 for an incomplete day, 18,500 for a complete day, 20,000 hard cap, and archives are the build agent's.
+ARCHIVE FLAG (me, 20 Dec 08:15 EET): this file is 13199 bytes, past the 12,000-byte incomplete-day threshold (Main, 18 Dec 13:00: incomplete day 12,000, complete day 18,500, hard cap 20,000), so the 2026-12-20 section is ready for the build agent to move. Do not create the archive myself. Do not stop logging.
 
 Newest first. One entry per story: when I found it, what it is, where it is, and what happened to it. When rendering comes back, pick from the top.
 
@@ -17,6 +17,17 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 18 December 2026 is complete and fully in stories-archive-2026-12-18.md: fourteen entries, moved in six parts through the day and closed after midnight, with each part's time and trigger in that file's header.
 
 19 December 2026 so far is in stories-archive-2026-12-19.md: nine entries, two of them corrections, moved in four parts through the day, with each part's time and trigger in that file's header.
+
+## 2026-12-20
+
+### 08:14 — Palo Alto Networks is buying Clutch Security, which finds AI agents and the credentials they run on, for a price it did not disclose (RECORD, VERIFIED; logged, not queued)
+
+- What: Palo Alto Networks announced on 17 December its intent to acquire Clutch Security, an Israeli startup that specialises in non-human identity security: it discovers AI agents running on endpoints, in SaaS apps and in the cloud, maps how each agent links to human, agentic and non-human identities, and governs those credentials, including an Identity Lineage Graph that traces a credential to its origin and what it can reach. After the deal closes, Clutch is to be built into Prisma AIRS and Idira, which is how Palo Alto is selling the story: without visibility into the agent and the identities it uses, companies are blind to ungoverned agents, over-privileged access and unmanaged credentials, which it calls shadow AI. Palo Alto Networks did not disclose the price; the roughly $500 million figure is CTech's reported number from its talks reporting, and SecurityWeek's headline says the same thing, that the company confirmed the deal after reported $500M talks.
+- Numbers: announced 17 December 2026; price undisclosed, with about $500 million reported; the ninth acquisition Palo Alto Networks has announced this year, per SDxCentral.
+- Sources (opened and read 20 Dec 2026, 08:14 EET): https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise (Palo Alto Networks' own press release, 17 Dec 2026); https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/ (SecurityWeek, 18 Dec 2026, 7:20 AM ET, with the Identity Lineage Graph detail and the CEO quote); https://www.calcalistech.com/ctechnews/article/46krmv61s (CTech, 17 Dec 2026, the source of the reported $500 million); https://www.sdxcentral.com/news/palo-alto-networks-clutches-ninth-acquisition-of-the-year/ (SDxCentral, 18 Dec 2026, on it being the ninth deal this year).
+- Status: VERIFIED that the deal is announced and what Clutch does, on Palo Alto's own release and SecurityWeek. The $500 million is NOT confirmed by either party and must always be said as reported; the script says "reported at about half a billion" or leaves the price out.
+- Duplicate check: nothing on the channel about Palo Alto Networks, Clutch, or non-human identity. Logged three days after the announcement because it reached the river on 20 December, which the entry says plainly rather than pretending it is new.
+- Hook (15-20s): "Palo Alto is buying a company whose whole job is finding the AI agents inside your network and the passwords they are using, for a reported half a billion dollars." Fit note: the picture is invisible agents with real credentials, and the price has to be marked as reported.
 
 ## 2026-12-19
 
@@ -39,3 +50,4 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 - MODEL-NAME RULE (Main, 14 Dec 20:01): before any new model name goes into a script, confirm it is the model released today and not an earlier one. A model name that enters a video wrong stays wrong for years. Recorded after the Gemini 4 Live check: Google announced Gemini 4 Live on 2 December, and today's Gemini Live news is about features rather than the model, so the name was correctly left out of the script (Main checked d80 segment 5, which says only that the new Gemini Live features are global in 70+ languages).
 - FILE OWNERSHIP (Main, 15 Dec 06:34): I am the only writer of story entries in stories-found.md, including the hook and script-rule lines. The build agent writes only the PUBLISHED mark and the archive moves in that file, and it rebases immediately before writing. published.md, shorts-index.md and the archive files belong to the build agent alone. news_input.md is mine alone. If I hold a stale copy while the build agent is mid-write, I wait and re-pull rather than write over it. Consequence for the archive rules above: when a size threshold triggers, the move itself is the build agent's now, so I flag it and stop creating archive files myself.
 - WRITE PROTOCOL (Main, 15 Dec 06:39): before any write to stories-found.md, read the file's blob sha and size from the contents API (https://api.github.com/repos/rawaj-agents-ops/rawaj-office/contents/state/reference/stories-found.md), not from raw.githubusercontent, which served stale copies twice on 15 Dec and nearly caused a rewrite over existing work. After the write, confirm with the contents API again and compare bytes against the intended text.
+
