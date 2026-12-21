@@ -22,19 +22,9 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 20 December 2026 so far is in stories-archive-2026-12-20.md: two entries, moved in two parts through the day, with each part's time and trigger in that file's header.
 
-21 December 2026 so far is in stories-archive-2026-12-21.md: one entry, moved in one part before dawn, with the part's time and trigger in that file's header.
+21 December 2026 so far is in stories-archive-2026-12-21.md: two entries, moved in two parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-21
-
-### 12:50 — Epic Games will bar anyone from using its code and content to train AI models from 21 January 2027, across Fortnite, Rocket League and Fall Guys (CANDIDATE, VERIFIED; logged, not queued)
-
-- What: Epic Games has begun sending users notices of an updated Terms of Service that takes effect on 21 January 2027 and applies to all of its licensed products, including Fortnite, Rocket League and Fall Guys. The preview's Article 3 adds a prohibition: users may not "Use code or content extracted from the Licensed Products as training input for any Generative AI Program or as prompt-based input where the Generative AI Program trains on input data." The same article defines a Generative AI Program as "artificial intelligence, machine learning, deep learning, neural networks, or similar technologies designed to automate the generation of or aid in the creation of new content, including but not limited to audio, visual, or text-based content." Digital Trends reports that conventional uses such as image upscaling and content classification are exempt. The terms published on Epic's legal site are still the version dated and effective 10 September 2026, so the AI clause is a preview of the January text rather than something in force today. The coverage frames it against Epic's own use of generative AI, with Polygon quoting CEO Tim Sweeney saying "anything we can make better and faster with AI, we'll do it"; that framing belongs to the outlets and stays out of a script's own voice.
-- Numbers: effective 21 January 2027; one new prohibition covering AI training and prompt-based input that trains on the input; the currently published terms are dated 10 September 2026.
-- Sources (opened and read 21 Dec 2026, 12:44 and 12:45 EET): https://www.polygon.com/epic-games-terms-of-service-update-ai-training/ (Polygon, Ashely Claudino, 20 Dec 2026, 4:03 PM EST, quoting the Article 3 clause and the Sweeney line); https://www.digitaltrends.com/gaming/epic-games-ai-training-ban-gta-6-hypocrisy/ (Digital Trends, Varun Mirchandani, 20 Dec 2026, 2:02 PM, with the upscaling and classification exemption); https://dataconomy.com/2026/12/21/epic-games-to-ban-ai-training-on-its-content-from-january-21/ (Dataconomy, 21 Dec 2026, on the same date). Epic's own terms page, still the September version: https://legal.epicgames.com/epicgames/tos
-- Status: VERIFIED that Epic is telling users its terms change on 21 January 2027 and that the preview carries this clause, on two outlets quoting the same text. The final terms are not published yet, so a script says "Epic says" and "from 21 January", never that the ban is in force now. The hypocrisy framing is Polygon's and Digital Trends', not ours.
-- Duplicate check: nothing on the channel about Epic, Fortnite, Rocket League or training bans on game content.
-- Appeal note for Main: a games company closing its content to AI training, with a date and a quotable clause. Mid-weight for a general AI audience, and it decays less than a launch because the effective date is a month out.
-- Hook (15-20s): "Epic says that from the 21st of January, nobody can use Fortnite's code or content to train an AI model, with image upscaling and content sorting exempt." Fit note: the date carries the story, and "Epic says" plus "from" keeps it a notice of future terms rather than a rule in force.
 
 ## 2026-12-20
 
