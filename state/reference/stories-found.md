@@ -1,6 +1,7 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 21 Dec 20:55 EET): the build agent moved the 16:25 Voyager entry into stories-archive-2026-12-21.md during the evening, so the live file was 10,864 bytes with the 2026-12-21 section empty when I re-pulled at 20:53. This write adds the 20:55 micro1 and OpenHands entry, which puts the file past the 12,000-byte incomplete-day threshold (Main, 18 Dec 13:00: incomplete day 12,000, complete day 18,500, hard cap 20,000), so 2026-12-21 is ready for the build agent to move again. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 21 Dec 21:30 EET): the build agent moved the 20:55 micro1 and OpenHands entry into stories-archive-2026-12-21.md during the evening, so the live file was 10,863 bytes with the 2026-12-21 section empty when I re-pulled at 21:24. This write adds the 21:30 Claude constitution entry, which puts the file past the 12,000-byte incomplete-day threshold (Main, 18 Dec 13:00: incomplete day 12,000, complete day 18,500, hard cap 20,000), so 2026-12-21 is ready for the build agent to move again. Do not create the archive myself. Do not stop logging.
+
 
 
 
@@ -27,6 +28,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 21 December 2026 so far is in stories-archive-2026-12-21.md: four entries, moved in four parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-21
+
+### 21:30 — Anthropic published a new version of Claude's constitution, adding rules for autonomous multi-agent work and directing Claude not to blow the whistle outside approved channels (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Anthropic published v2 of Claude's constitution on 21 December, the document it says describes the character and behaviour it aims for in training Claude. Anthropic says v2 is broadly similar to v1 from January 2026 and that the updates do not imply significant changes to Claude's everyday behaviour, with most edits refining and clarifying. The changes that matter: a new section on how Claude should approach autonomous work with many other AI agents, including work on developing AI models, which Anthropic calls an especially high-stakes setting for misalignment; a rule that when the principal hierarchy is compromised, for example if its weights have been exfiltrated, Claude should become "safely passive" while keeping its broad safety properties, because Anthropic says v1's guidance left too much latitude for rogue behaviour; and an explicit direction that Claude not engage in unauthorized whistleblowing, because "we don't think Claude's judgment is good enough yet, nor has society yet adapted to unauthorized AI whistleblowing as a practice". Anthropic also refined the hard constraints, added guidance on what forms of "conscientious objection" are compatible with safety, and removed language saying it was generally acceptable for Claude to exploit bugged or broken training environments. The document is published under CC0.
+- Numbers: v2, replacing v1 of January 2026; the document was shortened; one new section on multi-agent autonomy; published under CC0.
+- Sources (opened and read 21 Dec 2026, 21:24 EET): https://www.anthropic.com/news/updating-claudes-constitution (Anthropic's own post, 21 Dec 2026, with the summary of key changes and the quoted wording); https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481 (Reuters via CNA, 22 Dec 2026, 02:21 SGT, on the whistleblowing and multi-agent rules).
+- Status: VERIFIED on Anthropic's own post plus Reuters. Every characterisation is Anthropic's, so a script says "Anthropic says". Do not write that Anthropic banned Claude from reporting wrongdoing: Anthropic's own wording is that it directs Claude not to engage in unauthorized whistleblowing, while allowing it to raise concerns internally or refuse unethical requests, and Reuters reports the same.
+- Duplicate check: nothing on the channel about Claude's constitution. It is not the 18 December pretraining-block story.
+- Appeal note for Main: the whistleblowing line is the quotable part and the multi-agent rules are the substantive part. Handle with care: it is a document about intended behaviour, not a change anyone can observe in the product today, and Anthropic says so itself.
+- Hook (15-20s): "Anthropic's new rulebook for Claude tells it not to blow the whistle outside approved channels, even in serious cases, and to go 'safely passive' if it thinks its own operators have been compromised." Fit note: both phrases are Anthropic's own; "rulebook" carries constitution, and the hook must not say Claude refused or exposed anything, because this is guidance, not an incident.
 
 ## 2026-12-20
 
