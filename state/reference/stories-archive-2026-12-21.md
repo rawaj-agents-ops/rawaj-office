@@ -7,6 +7,7 @@ Verbatim archive of the 21 December 2026 entries of stories-found.md, moved at 0
 - Part one, small hours: one entry, moved on the 12,000-byte count with the file at 15,126 bytes.
 - Part two, midday: one entry, moved on the 12,000-byte count with the file at 14,184 bytes.
 - Part three, late afternoon: one entry, moved on the 12,000-byte count with the file at 14,637 bytes.
+- Part four, evening: one entry, moved on the 12,000-byte count with the file at 14,138 bytes.
 
 ## 2026-12-21
 
@@ -42,3 +43,15 @@ Verbatim archive of the 21 December 2026 entries of stories-found.md, moved at 0
 - Separate and weaker, keep out of the main facts: Axios reported from sources that OpenAI and Anthropic are pitching access to unreleased frontier models and that some deals run into nine figures. That is Axios's sourcing, not OpenAI's, and it is not corroborated here.
 - Duplicate check: nothing on the channel about Voyager or GPT-Ada. It is not the GPT-6.3 Astra story, and not the Etched kernel story.
 - Hook (15-20s): "OpenAI's new model GPT-Ada more than doubled the best score on a circuit-board design benchmark, and it is not open to the public: a hand-picked group of companies gets it first." Fit note: the number keeps its noun, and "not open to the public" is the part a viewer feels.
+
+## 2026-12-21, part 4
+
+### 20:55 — micro1 agreed to buy OpenHands, the open-source agent platform, in a deal it values at more than $100 million, with the stock involved putting micro1 at $8 billion (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: micro1, which sells human and workplace data to frontier labs, announced on 21 December that it has entered into an agreement to acquire OpenHands, the open-source platform for building and running AI agents. micro1 puts the deal at "more than $100 million, including retention packages". Business Insider, which broke it, reports that the stock issued in the transaction values micro1 at $8 billion, and that CEO Ali Ansari confirmed the deal to it. OpenHands brings a team of 28, including co-founder and CEO Robert Brennan and co-founder Graham Neubig, who joins micro1 as VP of Research; Brennan will lead bringing OpenHands and micro1's Cortex together. micro1 says OpenHands has more than 95,000 GitHub stars and over 60 million downloads. The data angle is explicit on both sides: OpenHands says its SaaS and open-source users will be able to opt into free tokens in exchange for sharing data back with micro1, and Ansari told Business Insider that some users' data will be used for model training in return for a free product and free tokens.
+- Numbers: more than $100 million including retention packages, micro1's figure; $8 billion valuation implied by the stock, per Business Insider and the company; a team of 28; 95,000+ GitHub stars and 60M+ downloads for OpenHands.
+- Sources (opened and read 21 Dec 2026, 20:53 EET): https://www.micro1.ai/blog/micro1-acquires-openhands (micro1's own announcement, 21 Dec 2026, with the deal value and the OpenHands figures); https://www.openhands.dev/blog/openhands-joins-micro1 (Robert Brennan's post, 21 Dec 2026, with the team size, the Cortex plan and the opt-in data-for-tokens arrangement); https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12 (Business Insider, Stephen Council and Charles Rollet, 21 Dec 2026, 16:31 UTC, with the $8 billion valuation and Ansari's quotes). Press release: https://www.businesswire.com/news/home/20261221824553/en/micro1-Acquires-OpenHands
+- Status: VERIFIED that the acquisition is agreed and that micro1 values it at more than $100 million, on both companies' own posts plus Business Insider. The $8 billion is the valuation implied by the stock, stated by the company to Business Insider, and must be said as such rather than as a funding round. "Agreed to acquire" is the state: the posts say an agreement, not a completed close.
+- Duplicate check: nothing on the channel about micro1, OpenHands or agent-data acquisitions.
+- Appeal note for Main: a real M&A deal with two numbers, and the data-for-free-tokens trade is the part a viewer feels. Mid-weight, and the open-source agent angle gives it a developer audience.
+- Hook (15-20s): "An AI data company called micro1 is buying the open-source agent platform OpenHands for more than a hundred million dollars, and OpenHands users can now get free tokens if they share their coding data." Fit note: the deal size and the data trade are both in the first sentence, and the valuation stays out of the audio unless it is marked as the company's own figure.
