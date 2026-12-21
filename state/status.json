@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:22:52.882100+02:00",
+ "updated": "2026-12-21T15:34:15.983587+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -12,13 +12,11 @@
    "preview": ""
   },
   "content": {
-   "person": "Yousef",
-   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "failed",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": null,
-   "at": "2026-12-21T09:22:52.882100+02:00",
+   "at": "2026-12-21T15:34:15.983587+02:00",
    "preview": ""
   },
   "qa": {
