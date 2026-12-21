@@ -1,6 +1,7 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 21 Dec 21:55 EET): the 2026-12-21 section still holds the 21:30 Claude constitution entry; the build agent had moved the earlier entries of the day into stories-archive-2026-12-21.md, so the live file was 14,191 bytes when I re-pulled at 21:55. This write adds the 21:55 Opus 5.6 and Sonnet 5.6 launch entry at the top of the 2026-12-21 section, newest first, which takes the file past the 12,000-byte incomplete-day threshold and toward the 18,500 complete-day one (Main, 18 Dec 13:00: incomplete day 12,000, complete day 18,500, hard cap 20,000), so 2026-12-21 is ready for the build agent to move again. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 21 Dec 23:30 EET): the build agent moved the 21:55 Opus 5.6 and 21:30 constitution entries into stories-archive-2026-12-21.md, so the live file was 10,993 bytes with the 2026-12-21 section empty when I re-pulled at 23:26. This write adds two entries at the top of 2026-12-21, newest first: OpenAI GPT-6.2 Cyber and Meta Muse Network, both 23:30. That takes the file to roughly 17.6 KB, past the 12,000-byte incomplete-day threshold and near the 18,500 complete-day one (Main, 18 Dec 13:00: incomplete day 12,000, complete day 18,500, hard cap 20,000), so 2026-12-21 is ready for the build agent to move again. Do not create the archive myself. Do not stop logging.
+
 
 
 
@@ -29,6 +30,24 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 21 December 2026 so far is in stories-archive-2026-12-21.md: six entries, moved in five parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-21
+
+### 23:30 — OpenAI released GPT-6.2 Cyber to select Daybreak customers, a model it says found exploitable chains in an operating system and a router and patched firmware directly (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: OpenAI introduced GPT-6.2 Cyber on 21 December, which it calls "our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches". It is available to select Daybreak Red customers, including through Amazon Bedrock; all Daybreak Red customers also get GPT-6.3 Astra with fewer refusals, and a larger set of Daybreak Blue individuals and companies is being invited to test GPT-6 Astra and GPT-6.1 Sol with fewer refusals. OpenAI says the model works on binaries without source code, can "scan what you ship", identify vulnerabilities in compiled software and firmware, patch binaries directly, and test its fixes on physical devices or in emulators it built itself. In internal testing OpenAI reports Greg Brockman used it to find exploitable chains in a popular operating system and a hardware security device, and remotely exploitable vulnerabilities in a router and a popular mobile phone running the latest software, patching the router's firmware directly.
+- Numbers, OpenAI's own: on ExploitBench Plus, arbitrary code execution in 82.7% of cases, against 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, using more than 5x fewer output tokens than the Gemini model. ExploitBench Plus tests whether a model can use a known vulnerability to achieve arbitrary code execution in Chrome's renderer.
+- Sources (opened and read 21 Dec 2026, 23:26 EET): https://openai.com/index/introducing-gpt-6-2-cyber/ (OpenAI's own announcement, 21 Dec 2026, with the benchmark, the access tiers and the testing anecdotes).
+- Status: VERIFIED under the primary-source exception, on OpenAI's own post. Every figure and every anecdote is OpenAI's, including the exploits it says its own staff found, so a script says "OpenAI says". The model is not generally available: access runs through Daybreak, so nothing may imply anyone can use it.
+- Duplicate check: nothing on the channel about GPT-6.2 Cyber, Daybreak or ExploitBench.
+- Hook (15-20s): "OpenAI's new GPT-6.2 Cyber got working exploits in 82.7% of ExploitBench Plus cases, against 63.5% for Gemini Titanium, and OpenAI says it patched a router's firmware by itself." Fit note: the percentage is the share of cases reaching arbitrary code execution and stays attached to the benchmark name in the script.
+
+### 23:30 — Meta launched Muse Network, letting one person's Muse agent talk to another's to compare calendars and make plans (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Meta launched Muse Network on 21 December, which lets a person's Muse agent work with the Muses of people they trust to compare calendars, pass on information and handle follow-ups. Users choose who to connect with and what their agent can share, can watch the conversation in real time, and connected agents talk over an encrypted channel, according to Meta. 9to5Mac reports you need to be Facebook friends or follow each other on Instagram and both sides have to approve the connection, and that a friend's Muse never needs to see why you are busy, only when. The Next Web reports Muse Network will also work inside WhatsApp, that users start from a Network tab in the Muse app or by asking Muse to send an invite, and that Meta is also making Muse spaces shareable, private or public. Meta's examples include parents sorting school pickups, friends planning a birthday dinner and colleagues preparing customer follow-ups.
+- Numbers: none in the launch itself; the details that matter are the consent rules, the encrypted channel and the WhatsApp rollout.
+- Sources (opened and read 21 Dec 2026, 23:26 EET): https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/ (9to5Mac, Zac Hall, 21 Dec 2026, 12:27 PM PT); https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans (The Next Web, 21 Dec 2026, 9:08 PM GMT). Meta's own newsroom post was linked by Techmeme but I could not open it, so this entry rests on the two outlets.
+- Status: VERIFIED that Meta launched Muse Network and on the features above, on two independent outlets. It is not verified from Meta's own post, so anything about what Meta promises, especially the encrypted channel and the WhatsApp rollout, is reported rather than quoted from the company.
+- Duplicate check: nothing on the channel about Muse Network. It is not the Muse Interests story of 18 December, which was a different feature.
+- Hook (15-20s): "Meta's Muse agents can now talk to each other: your agent and your friend's compare calendars and pick a night for dinner, and you can watch the whole conversation." Fit note: there is no figure here, so the hook carries the mechanic and the visibility, which is the part people react to.
 
 ## 2026-12-20
 
