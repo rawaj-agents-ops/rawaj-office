@@ -1,6 +1,7 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 22 Dec 02:00 EET): the build agent moved the 23:30 GPT-6.2 Cyber and Muse Network entries into stories-archive-2026-12-21.md, so the live file was 10,983 bytes with the 2026-12-21 section empty when I opened the editor at 01:59. This write opened the 2026-12-22 section with the 02:00 Antigravity mobile entry, and the file is now 13,119 bytes: past the 12,000 incomplete-day threshold, with 2026-12-22 holding that one entry and 2026-12-21 empty, so the move is yours. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 22 Dec 06:10 EET): the build agent moved the 02:00 Antigravity mobile entry into stories-archive-2026-12-22.md, so the live file was 11,039 bytes with the 2026-12-22 section empty when I pulled it at 06:05. This write adds the 06:10 Kimi K3.2 Flash entry to 2026-12-22. Do not create the archive myself. Do not stop logging.
+
 
 
 
@@ -33,6 +34,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 22 December 2026 so far is in stories-archive-2026-12-22.md: one entry, moved in one part before dawn, with the part's time and trigger in that file's header.
 
 ## 2026-12-22
+
+### 06:10 — Moonshot released Kimi K3.2 Flash, its first small fast model, with a million-token window and a price well under its flagship's (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Moonshot AI announced Kimi K3.2 Flash on 22 December, its first Flash model, which it calls "our first attempt to build a smaller model with a focus on speed and cost efficiency". It carries a 1M context window and native image and video input. It is live today in Kimi.ai, the Kimi apps for iOS, Android and HarmonyOS, Kimi Work and Kimi Code, with the rollout taking up to 12 hours to reach all users; API access and open weights come "in the coming weeks" and "shortly". Moonshot says the model has been adapted and optimised for domestic Chinese chips including Huawei Ascend 950DT and T-Head Zhenwu M890. The company's own caveats: within the Kimi family K3.1 Pro is still stronger on demanding tasks, a gap remains between K3.2 Flash and other frontier models, and its stated limitations are over-explaining, overthinking at Max reasoning effort and scope overreach.
+- Numbers, all Moonshot's: $0.30 per million input tokens, $1.20 per million output tokens, cached input $0.006 per million, which Moonshot puts at 98% less than uncached input; 5-minute cache writes $0.30 and 1-hour cache writes $0.60. MarketWatch's arithmetic, its own and not Moonshot's: nearly seven times cheaper on input and eight times cheaper on output than K3.1 Pro, released in October. Moonshot published benchmark results as a chart against DeepSeek-V4.1-Flash-1214, MiniMax M4, GPT 6.2 Sol and Claude Opus 5.5 with no figures in the text, so no benchmark number goes in a script.
+- Sources (opened and read 22 Dec 2026, 06:05 EET): https://www.kimi.ai/blog/kimi-k3-2-flash (Moonshot's own post, 22 Dec 2026, which has the prices, the context window, the chip adaptation and the limitations); https://www.marketwatch.com/story/china-s-moonshot-ai-launches-cheaper-faster-ai-model-3dc8b903 (MarketWatch / Dow Jones Newswires, Tracy Qu, 21 Dec 2026 22:40 ET); https://finance.yahoo.com/technology/ai/articles/moonshot-unveils-ai-model-focus-022130728.html (Bloomberg, Debby Wu, 21 Dec 2026 21:21 ET).
+- Status: VERIFIED on Moonshot's own post plus two outlets. The prices, the million-token window and the chip adaptation are the company's own statements. The "seven times" and "eight times" comparisons are MarketWatch's arithmetic and have to be attributed if they are used.
+- Duplicate check: nothing on the channel about Kimi or Moonshot. DeepSeek's flash model and MiniMax's M4 are different companies and different models.
+- Hook (15-20s): "Moonshot's first small model is out: Kimi K3.2 Flash reads a million tokens at once, takes images and video, and costs 30 cents per million input tokens, while cached input costs less than a cent." Fit note: every figure says what it buys (per million input tokens, and cached input), the million-token window is the capability that makes it usable for documents, and the flagship comparison stays in the facts because that multiple is MarketWatch's arithmetic, not Moonshot's.
 
 ## 2026-12-21
 
