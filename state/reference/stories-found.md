@@ -1,6 +1,7 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 22 Dec 18:35 EET): the build agent moved the 15:30 Arc shutdown entry into stories-archive-2026-12-22.md, so the live file was 10,924 bytes with the 2026-12-22 section empty when I pulled it at 18:30. This write adds the 18:35 Nvidia succession entry to 2026-12-22. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 22 Dec 19:45 EET): the build agent moved the 18:35 Nvidia succession entry into stories-archive-2026-12-22.md, so the live file was 10,866 bytes with the 2026-12-22 section empty when I pulled it at 19:31. This write adds the 19:45 Mistral Discovery entry to 2026-12-22. Do not create the archive myself. Do not stop logging.
+
 
 
 
@@ -40,6 +41,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 22 December 2026 so far is in stories-archive-2026-12-22.md: eight entries, moved in seven parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-22
+
+### 19:45 — Mistral launched a Bell Labs-style science team of a dozen researchers, and says its 5 Flash matched Claude Fable 5 with a perfect 42/42 at the IMO for under $1 against $51 (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Mistral announced Mistral Discovery on 22 December, a research team and partnership inside the company dedicated to scientific discovery "in the spirit of Bell Labs". It says the team has already been running for a few months, numbers a dozen scientists and will grow significantly next year, and that it has two missions: research with scientists inside and outside Mistral, and using hard scientific problems to shape the next generation of open models and tools. It names CNRS, INRIA and CERN as partners, says members already teach at Ecole Polytechnique and Ecole Normale Superieure, and says it is building an open mathematical dataset with CNRS, INRIA and outside mathematicians. It also says it releases the methods, datasets and thinking traces behind its results.
+- Numbers, all Mistral's and all to be attributed: Mistral 5 Flash and Claude Fable 5 both scored a perfect 42/42 at this year's International Mathematical Olympiad, for less than $1 for Flash against $51 for Claude, and Mistral 5 Nano cleared the gold-medal threshold of 29 points for about $2. Both solved 11 of 12 problems on the December 2026 Putnam. Nano produced four solutions to Erdos problems on a student laptop for under $3. Mistral says 5 Flash and Nano lead open-weight models on frontier physics and maths benchmarks and are ahead of Claude Fable 5.1 on CritPt and RiemannBench, and that its models are 7 times smaller than Kimi K3.1. It says the trials ran sandboxed with no web access or tools, judged by an independent frontier model, with measures to exclude training-data contamination.
+- Sources (opened and read 22 Dec 2026, 19:31 EET): https://mistral.ai/news/mistral-discovery (Mistral's own announcement, 22 Dec 2026, with the team, the partners and every benchmark and cost figure); https://cryptobriefing.com/mistral-ai-launches-mistral-discovery-science/ (Crypto Briefing, 22 Dec 2026); https://mlq.ai/news/mistral-launches-discovery-science-team-with-cern-asml-and-samsung/ (MLQ.ai, 22 Dec 2026).
+- Status: VERIFIED on Mistral's own post plus two outlets. Every benchmark, price and headcount is the company's own claim, so a script says "Mistral says" on each, and the IMO and Putnam comparisons stay attached to the specific competition.
+- Duplicate check: nothing on the channel about Mistral Discovery. Mistral 5 Nano and Flash were logged on 18 December as a model release and never covered on the channel, so this is a new development about the team, not a repeat of that release.
+- Hook (15-20s): "Mistral started a science research team of a dozen people, and says its Mistral 5 Flash scored a perfect 42 out of 42 at this year's maths olympiad for under a dollar, where Claude Fable 5 needed 51." Fit note: both figures carry their noun (the IMO score, the cost per run), and the cheaper-than-Claude comparison is Mistral's own claim, not an independent result.
 
 ## 2026-12-21
 
