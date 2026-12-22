@@ -1,6 +1,7 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 22 Dec 13:25 EET): the 12:55 SAP and Pigment entry is live in the 2026-12-22 section, which now stands at 13,559 bytes at sha 394d4d19 when I pulled it at 13:19. This write adds the 13:25 Anthropic R&D automation entry above it. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 22 Dec 15:30 EET): the build agent moved both 22 Dec entries, the 13:25 Anthropic R&D automation one and the 12:55 SAP and Pigment one, into stories-archive-2026-12-22.md, so the live file was 10,824 bytes with the 2026-12-22 section empty when I pulled it at 15:25. This write adds the 15:30 Arc shutdown entry to 2026-12-22. Do not create the archive myself. Do not stop logging.
+
 
 
 
@@ -38,6 +39,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 22 December 2026 so far is in stories-archive-2026-12-22.md: six entries, moved in five parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-22
+
+### 15:30 — The Browser Company shut Arc down today after five years, saying AI-era security work made it too costly to keep, and deletes user data within 30 days (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: The Browser Company sunset Arc on 22 December 2026, more than five years after launch. Its own farewell page says keeping a browser secure "takes constant, dedicated work that is only increasing in the age of AI", and that Dia, its newer AI-first browser, was built from the ground up to meet today's security standards, so that is where its engineering and security teams go. The company deactivates all Arc accounts today and deletes the associated personal data within 30 days; passwords, bookmarks, extensions and history import into Dia, and Arc Search for iPhone keeps working but lost tab syncing and AI features last month. CEO Josh Miller told The Verge that the rise of AI and the cybersecurity arms race it created is what killed Arc, that the company "had to fix more vulnerabilities in the past month than we did in the entire last year", and that open-sourcing or selling Arc was not an option because the Arc Development Kit underpins Dia.
+- Numbers: Arc peaked above a million weekly active users, per Miller in The Verge. Personal data is deleted within 30 days of shutdown, per the company via MacRumors.
+- Sources (opened and read 22 Dec 2026, 15:24 EET): https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy (The Verge, David Pierce, 22 Dec 2026, with Miller's quotes and the user figure); https://arc.net/farewell (The Browser Company's own farewell page, sunset date and security rationale); https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/ (MacRumors, Hartley Charlton, 22 Dec 2026, with the account deactivation, the 30-day deletion and Arc Search's status).
+- Status: VERIFIED on The Verge plus the company's own page and MacRumors. The AI link is the company's own stated reason, quoted, not our framing; the shutdown was announced in October and what is new today is that it happened, so a script must not present the announcement as today's news.
+- Duplicate check: nothing on the channel about Arc or Dia.
+- Hook (15-20s): "The Browser Company shut Arc down today after five years, and its CEO says AI-era security work killed it: more vulnerabilities fixed in the past month than in the whole previous year, with user data deleted within 30 days." Fit note: both figures say what they are, the month-against-year comparison is Miller's own, and the 30 days is the deletion window rather than a countdown to anything else.
 
 ## 2026-12-21
 
