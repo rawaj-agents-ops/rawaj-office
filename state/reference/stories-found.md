@@ -1,6 +1,7 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 22 Dec 08:15 EET): the build agent moved the 02:00 Antigravity and 06:10 Kimi K3.2 Flash entries into stories-archive-2026-12-22.md, so the live file was 10,860 bytes with the 2026-12-22 section empty when I pulled it at 08:09. This write adds the 08:15 Reflection Beam 2.0 Base entry to 2026-12-22. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 22 Dec 11:20 EET): the build agent moved the 08:15 Reflection Beam 2.0 Base entry into stories-archive-2026-12-22.md, so the live file was 10,895 bytes with the 2026-12-22 section empty when I pulled it at 11:16. This write adds the 11:20 Anthropic Model 8 waiting-period entry to 2026-12-22. Do not create the archive myself. Do not stop logging.
+
 
 
 
@@ -35,6 +36,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 22 December 2026 so far is in stories-archive-2026-12-22.md: three entries, moved in three parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-22
+
+### 11:20 — Anthropic finished training Model 8 and kept it off capabilities research for 14 days, with that work falling from 12% of usage to 0.3% (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Anthropic says it finished training a new model, which it calls Model 8, on 3 December, and ran its first 14-day waiting period on it, counted from 3 December, with the internal policy taking effect on 4 December. During the wait the model could be used for safety work but not for capabilities research: not to hunt compute multipliers, not to write kernels or training optimisations, not to build RL environments or datasets meant mainly to advance capabilities, and not to direct other models to do that work. Math and science research, security fixes, product work and evaluating Model 8 itself were allowed. Enforcement was staff attestation plus AI agents checking tasks against the rules, with a small team answering over 95% of policy questions within 24 hours and agent groups searching for violations; Anthropic says the violations it found were generally minor and unintentional. Anthropic also published a redacted version of the internal policy.
+- Numbers, Anthropic's own: 0.3% of Model 8's usage went to the paused kinds of capabilities research (95% CI 0.1% to 1.1%), against roughly 12% for Model 7 in the first 14 days of its use (95% CI 11% to 14%), measured by an agent classifying a random sample of transcripts and research jobs. In most early evaluations Model 8 was no more capable overall than Model 7, but slightly better at machine learning research and substantially better at writing kernels, and later testing gave more evidence it advances the frontier in some areas of AI research.
+- Sources (opened and read 22 Dec 2026, 11:15 EET): https://www.anthropic.com/news/piloting-a-speed-limit (Anthropic's own post, 21 Dec 2026, with both figures, the confidence intervals, the policy scope and the footnotes); https://www.firstpost.com/tech/anthropic-14-day-ai-waiting-period-self-improvement-claude-constitution-14068184.html (Firstpost, 22 Dec 2026); https://www.unite.ai/anthropic-reports-results-from-ai-self-improvement-waiting-period/ (Unite.AI, 22 Dec 2026, with the 4 to 16 December policy window).
+- Status: VERIFIED on Anthropic's own post, which counts alone under the primary-source exception, plus two outlets. Model 8 is an internal model and has not been released, so no script may imply a product launch.
+- Duplicate check: nothing on the channel about Model 8 or a waiting period. The 21:30 constitution entry is a different document about misuse safeguards, and the Opus 5.6 entry is a different model. Keep the legislation line out of the audio: Anthropic's argument about lawmakers is context, not the news.
+- Hook (15-20s): "Anthropic's newest model, Model 8, finished training on 3 December and then spent 14 days barred from the research that builds better models: 0.3% of its usage went to that capabilities work, against 12% in its predecessor's first two weeks." Fit note: the figure is a share of usage and the hook says so, the comparison is the same 14-day window on Model 7, and the 14 days are the policy, not a release date.
 
 ## 2026-12-21
 
