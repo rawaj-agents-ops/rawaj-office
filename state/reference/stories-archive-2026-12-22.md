@@ -10,6 +10,7 @@ Verbatim archive of the 22 December 2026 entries of stories-found.md, moved at 0
 - Part four, late morning: one entry, moved on the 12,000-byte count with the file at 14,076 bytes.
 - Part five, midday: two entries, moved on the 12,000-byte count with the file at 16,609 bytes.
 - Part six, afternoon: one entry, moved on the 12,000-byte count with the file at 13,536 bytes.
+- Part seven, evening: one entry, moved on the 12,000-byte count with the file at 13,883 bytes.
 
 ## 2026-12-22
 
@@ -85,3 +86,15 @@ Verbatim archive of the 22 December 2026 entries of stories-found.md, moved at 0
 - Status: VERIFIED on The Verge plus the company's own page and MacRumors. The AI link is the company's own stated reason, quoted, not our framing; the shutdown was announced in October and what is new today is that it happened, so a script must not present the announcement as today's news.
 - Duplicate check: nothing on the channel about Arc or Dia.
 - Hook (15-20s): "The Browser Company shut Arc down today after five years, and its CEO says AI-era security work killed it: more vulnerabilities fixed in the past month than in the whole previous year, with user data deleted within 30 days." Fit note: both figures say what they are, the month-against-year comparison is Miller's own, and the 30 days is the deletion window rather than a countdown to anything else.
+
+## 2026-12-22, part 7
+
+### 18:35 — Nvidia now has an "interim chief operating team" to run the company if Jensen Huang is suddenly gone, and he still refuses to name a successor (CANDIDATE, VERIFIED; logged, not queued; a follow-on to the channel's Nvidia crisis Short, so if it is ever queued it leads with "New:")
+
+- What: On the No Priors podcast, published 22 December, Jensen Huang said Nvidia had no interim organisation in place when he briefly left: "in the event I'm hit by a bus, and recently it felt like I was, and there wasn't an interim organization that was put in place". He said he has since worked with the board to create what he calls an "interim chief operating team", made up of the executives responsible for sales, for the chip and systems supply chains, and for the company's finances, designated in advance to keep Nvidia executing on its quarters "without missing a heartbeat". He says he has written up Nvidia's approach and shared it with the board and management, that it will keep evolving, and that he hopes to give a year's notice before stepping down. He defended his long opposition to naming an heir: "The problem with heir apparents is that the moment you select one, you demotivate. You didn't elevate one. You actually de-elevated 59 others."
+- Background, for the entry only: Nvidia's board accepted Huang's resignation as president, CEO and director on 12 November after revelations about his personal conduct, made CFO Colette Kress interim CEO and named Harvey Jones board chair, then reinstated Huang 11 days later, saying it had input from senior levels of the US government and was confident his return posed no national security risk. The channel already has a Short on that crisis, so this is a follow-on with a new development, not a repeat.
+- Numbers: 59 is Huang's own count of the other executives he says naming an heir would demote; 11 days is how long he was out.
+- Sources (opened and read 22 Dec 2026, 18:30 EET): https://www.calcalistech.com/ctechnews/article/gzpxqplup (CTech, 22 Dec 2026, with the quotes, the team's composition and the November timeline); https://qz.com/jensen-huang-nvidia-interim-team-succession-122226 (Quartz, 22 Dec 2026, citing Bloomberg); the No Priors interview itself, published 22 Dec 2026.
+- Status: VERIFIED on two outlets quoting the same interview, and the interview is the primary record. Every quote is Huang's own; the November sequence is background and stays out of the hook.
+- Duplicate check: the channel's Nvidia Short covers the missed SEC filing deadline and the board's investigation, not the succession plan. Nothing on the channel about an interim chief operating team.
+- Hook (15-20s): "Nvidia now has an interim chief operating team to run the company if Jensen Huang is suddenly gone, he says, and he still will not name a successor: picking one, he argues, would de-elevate 59 others." Fit note: 59 is a count of executives, said so, and the hook carries the change (a team now exists) rather than re-telling the November crisis.
