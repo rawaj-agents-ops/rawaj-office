@@ -1,6 +1,7 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 22 Dec 06:10 EET): the build agent moved the 02:00 Antigravity mobile entry into stories-archive-2026-12-22.md, so the live file was 11,039 bytes with the 2026-12-22 section empty when I pulled it at 06:05. This write adds the 06:10 Kimi K3.2 Flash entry to 2026-12-22. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 22 Dec 08:15 EET): the build agent moved the 02:00 Antigravity and 06:10 Kimi K3.2 Flash entries into stories-archive-2026-12-22.md, so the live file was 10,860 bytes with the 2026-12-22 section empty when I pulled it at 08:09. This write adds the 08:15 Reflection Beam 2.0 Base entry to 2026-12-22. Do not create the archive myself. Do not stop logging.
+
 
 
 
@@ -34,6 +35,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 22 December 2026 so far is in stories-archive-2026-12-22.md: two entries, moved in two parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-22
+
+### 08:15 — Reflection is gating the base weights of Beam 2.0, its 839B-parameter model, behind an application and a proprietary licence (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Reflection AI opened applications on 21 December for trusted, licensed access to the pretrained Beam 2.0 Base weights, for companies that want to post-train their own specialised models. Approval runs through its Trusted Access Program and is limited to companies with in-house AI research teams that can show they can post-train and safely align the model. The weights go to approved partners only once Beam 2.0, trained end-to-end, launches early next year, after all safety reviews and requirements. Pretraining is finished and the model is in post-training now. The base weights are licensed proprietary, not under Apache 2.0 as Beam 1.0 was; Reflection still plans to release the finished post-trained Beam 2.0 under a permissive licence. The application also screens sanctions and export-control exposure and government, military, intelligence or law-enforcement ties, and the form says applying does not grant access to any product.
+- Numbers: 839B total parameters, 39B active per token, pretrained on 30.7T tokens at a 32K context length (Reflection, from its 8 December pretraining post). Reflection says Beam 2.0 Base is twice as compute-efficient as Beam 1.0 Base, and that its multi-token prediction speeds reinforcement-learning and inference rollouts by 30% to 50%. Beam 1.0 was 501B total and 23B active under Apache 2.0 (VentureBeat). VentureBeat also reports Reflection disclosed hundreds of millions of dollars in bookings and added Accenture Federal Services and the NHS as customers.
+- Sources (opened and read 22 Dec 2026, 08:09 EET): https://reflection.ai/blog/beam2-base-access (Reflection's own announcement, 21 Dec 2026: applications, TAP screening, weights after launch early next year, proprietary licence); https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models (VentureBeat, Carl Franzen, 21 Dec 2026 12:40 PT, with the Apache 2.0 contrast and the architecture detail); https://www.unite.ai/reflection-ai-opens-applications-for-beam-2-0-base-model-access/ (Unite.AI, 21 Dec 2026, on the future distribution window and the screening questions).
+- Status: VERIFIED on Reflection's own post plus two outlets. Do NOT say the weights are available now: VentureBeat's headline reads that way, but Reflection's own post says approved partners get them once Beam 2.0 launches early next year, and Unite.AI says the same. Say "apply" and "approved partners, early next year".
+- Duplicate check: nothing on the channel about Reflection or Beam. Beam 1.0, its Apache 2.0 release, is a different model and was never covered.
+- Hook (15-20s): "Reflection built its name on open weights, and its new 839-billion-parameter Beam 2.0 Base sits behind an application: approved companies get the weights early next year under a proprietary licence, while the finished model is still promised under a permissive one." Fit note: the parameter count is the model's size, the licence is the change, and the hook keeps both the gate and the promise, because dropping either one makes the story wrong.
 
 ## 2026-12-21
 
