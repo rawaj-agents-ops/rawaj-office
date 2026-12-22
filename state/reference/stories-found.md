@@ -1,6 +1,7 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 22 Dec 11:20 EET): the build agent moved the 08:15 Reflection Beam 2.0 Base entry into stories-archive-2026-12-22.md, so the live file was 10,895 bytes with the 2026-12-22 section empty when I pulled it at 11:16. This write adds the 11:20 Anthropic Model 8 waiting-period entry to 2026-12-22. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 22 Dec 12:55 EET): the build agent moved the 11:20 Anthropic Model 8 entry into stories-archive-2026-12-22.md, so the live file was 10,887 bytes with the 2026-12-22 section empty when I pulled it at 12:48. This write adds the 12:55 SAP and Pigment entry to 2026-12-22. Do not create the archive myself. Do not stop logging.
+
 
 
 
@@ -36,6 +37,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 22 December 2026 so far is in stories-archive-2026-12-22.md: four entries, moved in four parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-22
+
+### 12:55 — SAP entered exclusive talks to buy Pigment, the AI planning startup valued at $2.3B in October, with CNBC's source putting the price near $3B (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: SAP and Pigment announced on 22 December that they have entered exclusive discussions for SAP to acquire Pigment, an AI-native enterprise planning platform. The deal is not signed: it is subject to consultation with Pigment's works council and to customary closing conditions including regulatory approvals, with closing expected in the first half of 2027. The companies did not disclose terms. SAP says Pigment would become its enterprise planning platform of choice, connected to SAP Business Data Cloud and Joule, with Pigment's co-CEOs Eleonore Crespo and Romain Niccoli continuing to lead the business inside SAP. Pigment's platform runs on Graphite, its compute engine, which it says supports thousands of concurrent AI agents on a single governed business model; its customers include Unilever, Siemens, Danone, Snowflake, ServiceNow, Anthropic, ElevenLabs and Uber.
+- Numbers: terms undisclosed by both companies. CNBC, citing a source, puts the price at $3 billion. Bloomberg notes Pigment was valued at $2.3 billion in an October financing round. Keep the two apart: $2.3B is the last private valuation, $3B is a reported price for a deal that has not closed.
+- Sources (opened and read 22 Dec 2026, 12:48 EET): https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/ (SAP's own announcement, 22 Dec 2026, joint with Pigment, with "terms were not disclosed" and the H1 2027 timing); https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html (CNBC, 22 Dec 2026, with the source-based $3B); https://news.bloomberglaw.com/mergers-and-acquisitions/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment (Bloomberg, Jake Rudnitsky, 22 Dec 2026, with the $2.3B October valuation).
+- Status: VERIFIED on the joint company announcement plus CNBC and Bloomberg. The price is reported, not confirmed: any script says "reported" or attributes it to CNBC's source, and says exclusive talks, never a completed deal.
+- Duplicate check: nothing on the channel about SAP or Pigment. Black Forest Labs buying mimic is a different deal in a different market.
+- Hook (15-20s): "SAP is in exclusive talks to buy Pigment, the AI planning startup valued at 2.3 billion dollars in October, with CNBC's source putting the price near 3 billion." Fit note: both figures carry their noun, the valuation is labelled as a valuation and the price as reported, and "exclusive talks" is the status, because the deal has not closed.
 
 ## 2026-12-21
 
