@@ -1,6 +1,7 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 22 Dec 12:55 EET): the build agent moved the 11:20 Anthropic Model 8 entry into stories-archive-2026-12-22.md, so the live file was 10,887 bytes with the 2026-12-22 section empty when I pulled it at 12:48. This write adds the 12:55 SAP and Pigment entry to 2026-12-22. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 22 Dec 13:25 EET): the 12:55 SAP and Pigment entry is live in the 2026-12-22 section, which now stands at 13,559 bytes at sha 394d4d19 when I pulled it at 13:19. This write adds the 13:25 Anthropic R&D automation entry above it. Do not create the archive myself. Do not stop logging.
+
 
 
 
@@ -37,6 +38,15 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 22 December 2026 so far is in stories-archive-2026-12-22.md: four entries, moved in four parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-22
+
+### 13:25 — Anthropic says about half its AI research work now runs with AI driving the task and humans supervising, up from under 1% in February (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Anthropic published "How AI is changing AI research" on 21 December, an update on its Anthropic R&D Automation Index, which sorts its AI R&D into 542 workstreams and rates each on six levels defined by Epoch AI, from no AI involvement (AL0) to fully automated (AL5). At AL4 a human gives high-level direction and supervises while AI carries the task to completion, and Anthropic says no area of its research is done fully autonomously. It also reports that the median researcher's spend on AI agents has grown about 100 times since January, that humans still decide whether most agent work is used in production, and that risk mitigation is less automated than model development. It says the data is one reason it is pacing its own development, including delaying its next major pretraining run, mainly for model-weight security and alignment.
+- Numbers, all Anthropic's: the share of AI R&D work at AL4 or above rose to about half by late November (51% in its chart), up from under 1% in February and 26% in August, with nothing at AL5. Median researcher agent spend rose from $197 to $23,000 a day at API list prices, about 100 times, with growth between 60 and 350 times depending on pricing assumptions; the 90th percentile rose from $839 to $252,000 and now spends 11 times the median, up from four to five times earlier in the year. In October, about 75% of analysis and building tasks were at AL4 or above against 14% of deciding tasks, and 78% of the most clearly defined work against 14% of the fuzziest. Code output per contributor reached about 150 times the 2021-2024 average in November.
+- Sources (opened and read 22 Dec 2026, 13:19 EET): https://www.anthropic.com/research/ai-changing-ai-research (Anthropic's own post, 21 Dec 2026, with the index, the definitions and every figure); https://cryptobriefing.com/anthropic-claude-leads-51-percent-ai-research/ (Crypto Briefing, Diego Almada Lopez, 22 Dec 2026, reporting the 51% figure).
+- Status: VERIFIED on Anthropic's own post, which counts alone under the primary-source exception, plus one outlet. All figures are the company's own estimates from internal logs, sampled work traces and model-assisted ratings, and its post says they carry wide ranges; say "Anthropic says".
+- Duplicate check: nothing on the channel about the automation index. The 11:20 Model 8 entry is the waiting-period post, a different document with different numbers; this one is the R&D automation data, and neither repeats the other.
+- Hook (15-20s): "Anthropic says about half of its AI research and development work now runs with the AI driving the task and humans supervising, up from under 1% in February and 26% in August." Fit note: the figure is a share of Anthropic's own AI R&D work at its AL4 level, the hook names the level's meaning rather than the label, and it keeps "Anthropic says" because these are the company's own estimates.
 
 ### 12:55 — SAP entered exclusive talks to buy Pigment, the AI planning startup valued at $2.3B in October, with CNBC's source putting the price near $3B (CANDIDATE, VERIFIED; logged, not queued)
 
