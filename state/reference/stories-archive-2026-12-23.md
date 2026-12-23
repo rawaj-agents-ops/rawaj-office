@@ -7,6 +7,7 @@ Verbatim archive of the 23 December 2026 entries of stories-found.md, moved at 0
 - Part one, after midnight: one entry, moved on the 12,000-byte count with the file at 13,682 bytes.
 - Part two, early hours: one entry, moved on the 12,000-byte count with the file at 14,703 bytes.
 - Part three, morning: two entries, moved on the 12,000-byte count with the file at 16,601 bytes.
+- Part four, midday: one entry, moved on the 12,000-byte count with the file at 13,557 bytes.
 
 ## 2026-12-23
 
@@ -51,3 +52,14 @@ Verbatim archive of the 23 December 2026 entries of stories-found.md, moved at 0
 - Status: VERIFIED on Ivanti's own advisory plus The Register and BleepingComputer, with Microsoft's Storm-3429 write-up for the attacker's tooling.
 - Duplicate check: nothing on the channel about Ivanti. The channel's breach coverage is other companies.
 - Hook (15-20s): "Ivanti pulled its entire cloud helpdesk platform offline after an attack it says was automated with AI tooling and reached a database of customers' credentials, and it still will not say when the service comes back." Fit note: keep "Ivanti says" on the AI framing and on ARTEX, and keep the missing restoration date, which is the consequence for customers.
+
+## 2026-12-23, part 4
+
+### 11:50 — Nvidia put at least 70 billion dollars into AI companies in 2026 across 148 funding rounds, up from 97 rounds in 2025 (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: CNBC reported on 23 December that Nvidia has invested at least $70 billion in 2026, mostly into companies in the AI boom, and that Dealroom counts it in 148 funding rounds this year against 97 in 2025. Nvidia's own filing of 9 December reports $58.1 billion of purchases of equity securities in the nine months through 25 October, against just under $5 billion in the same period a year earlier. Anthropic disclosed on 20 November that Nvidia had bought $10 billion of its shares. Analysts told CNBC that Nvidia could pull back on financing in 2027 if the AI trade stays under pressure, and Nick Patience of The Futurum Group says most of Nvidia's investments come back to it as orders, which keeps those companies on its hardware.
+- Numbers: at least $70 billion invested in 2026 (CNBC's tally); 148 funding rounds in 2026 against 97 in 2025 (Dealroom); $58.1 billion of equity purchases in the nine months to 25 October against just under $5 billion a year earlier (Nvidia's 9 December filing); $10 billion of Anthropic shares (Anthropic's 20 November disclosure).
+- Sources (opened and read 23 Dec 2026, 11:49 EET): https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html (CNBC, Kai Nicol-Schwarz, 23 Dec 2026 1:00 AM EST) and https://dealroom.co/companies/nvidia/ (Dealroom's Nvidia profile, the source of the round counts).
+- Status: VERIFIED on CNBC with Nvidia's own filing figure and Dealroom's data. KEEP THE TOTALS APART: $70 billion is CNBC's tally of the year's investments, $58.1 billion is the filing's nine-month equity-purchase figure, and 148 and 97 are counts of rounds, not dollars. The "central bank of AI" nickname is CNBC's and the analysts' framing, not a company description.
+- Duplicate check: nothing on the channel about Nvidia's investment activity; the Nvidia entries logged are the succession plan and the China export stories.
+- Hook (15-20s): "Nvidia has put at least 70 billion dollars into AI companies this year across 148 funding rounds, up from 97 rounds in 2025, and its own filing shows 58.1 billion dollars of share purchases in nine months." Fit note: the 70 billion is a tally of investments and the 58.1 billion a filing figure, both said as such, and the round counts are counts.
