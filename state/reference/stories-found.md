@@ -43,19 +43,9 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 21 December 2026 is complete and fully in stories-archive-2026-12-21.md: eight entries, moved in six parts through the day, with each part's time and trigger in that file's header.
 22 December 2026 is complete and fully in stories-archive-2026-12-22.md: twelve entries, moved in ten parts through the day, with each part's time and trigger in that file's header.
-23 December 2026 so far is in stories-archive-2026-12-23.md: five entries, moved in four parts through the day, with each part's time and trigger in that file's header.
+23 December 2026 so far is in stories-archive-2026-12-23.md: six entries, moved in five parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-23
-
-### 12:55 — The Times reports SpaceX is on track to buy about 250 billion dollars of Nvidia chips next year, roughly a third of Nvidia's projected sales, and gets discounts and priority access (CANDIDATE, PARTLY; logged, not queued)
-
-- What: The New York Times reported on 23 December, in a profile of Elon Musk's relationship with Jensen Huang by Grace Kay and Kalley Huang, that SpaceX is on track to buy about $250 billion of Nvidia chips next year, roughly a third of Nvidia's $700 billion in projected sales, according to one of the people the paper spoke to. The same reporting says SpaceX has become Nvidia's largest customer, per a person familiar with the chipmaker's finances; that Nvidia has given SpaceX discounts on its chips and other products and let it skip the line for some components, per four people familiar with the companies' relationship; that Musk calls Huang directly when something goes wrong, per two of them; and that Musk has clashed with Huang over pricing while pushing his companies toward self-reliance, including a recently announced multibillion-dollar plan to build his own chip plant, Terafab. Nine current and former employees of Nvidia, SpaceX and Tesla spoke on condition of anonymity. The piece also says SpaceX's AI unit, now called SpaceX Super Intelligence, runs about 2 million advanced Nvidia chips and leases computing power to Anthropic and Google for billions of dollars a month, and that its AI business has become its largest source of revenue.
-- Numbers: about $250 billion of Nvidia chips expected in 2027; roughly a third of Nvidia's $700 billion projected sales; about 2 million advanced Nvidia chips in SpaceX's data centres. All of these are the Times' sources' figures, not company statements.
-- Sources (opened and read 23 Dec 2026, 12:50 EET): https://thenightly.com.au/business/the-new-york-times-inside-elon-musks-relationship-with-jensen-huang-c-23335203 (the full New York Times text, syndicated, Grace Kay and Kalley Huang, 23 Dec 2026) and https://seekingalpha.com/news/4686028-spacex-on-track-to-buy-250b-nvidia-chips-next-year (Seeking Alpha, 23 Dec 2026 5:26 AM ET, restating the Times' figures). No independent outlet has its own sourcing; every other version traces to this piece.
-- Status: PARTLY. One outlet, anonymous sources, and the $250 billion and the third-of-sales comparison come from one person. Do NOT send it as ready until a second outlet reports it from its own sourcing or Nvidia or SpaceX says anything on the record; if it firms up, "reportedly" stays on the $250 billion. Nvidia told the Times it had not expressed concerns about Musk's chip efforts; Musk, SpaceX and Tesla did not comment.
-- Duplicate check: nothing on the channel about SpaceX buying Nvidia chips or about Nvidia's customer concentration. The Nvidia entries logged are the succession plan, the China export stories and the 2026 investment tally.
-- Hook (15-20s, ONLY IF IT FIRMS UP): "The Times reports SpaceX is on track to buy about 250 billion dollars of Nvidia chips next year, roughly a third of Nvidia's projected sales, with discounts and priority access its other customers do not get." Fit note: "The Times reports" opens it and the 250 billion is the paper's sources' figure, not a company number.
-
 
 ## 2026-12-22
 
