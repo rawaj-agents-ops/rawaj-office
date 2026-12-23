@@ -1,23 +1,25 @@
 {
- "updated": "2026-12-22T15:31:49.740852+02:00",
+ "updated": "2026-12-23T09:02:02.086943+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
    "title": "Editor-in-Chief",
    "name": "Manager",
-   "state": "failed",
+   "state": "done",
    "task": "daily report",
-   "model": null,
-   "at": "2026-12-22T09:02:00.336799+02:00",
-   "preview": ""
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "at": "2026-12-23T09:02:02.086943+02:00",
+   "preview": "ملخص اليوم: اشتغلنا على سكربتين جاهزين للنشر — مشروع فيلوم لميتا وجيميني أجنت الجديد من جوجل — ومريم مقدرتش تعمل مراجعة لأن الموديلات المجان"
   },
   "content": {
+   "person": "Yousef",
+   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-22T15:31:49.740852+02:00",
-   "preview": "# سيناريو ظُهر: جيميناي Agent الجديد — مساعد يقرأ الإيميل والكاليندر ويدفع الفواتير قبل الغرامة  **العنصر الإخباري:** ITEM 2 — Google's new "
+   "at": "2026-12-23T09:02:02.086943+02:00",
+   "preview": "**سكربت ١ — مشروع فيلوم لميتا (القصة الرائدة)**   **الطول المستهدف:** ٣٠ ثانية    ---  ### **هوك (٠-٢ ثانية)** **أنكور (مباشر للكاميرا):**  "
   },
   "qa": {
    "flagged": [],
@@ -27,7 +29,7 @@
    "state": "failed",
    "task": "review",
    "model": null,
-   "at": "2026-12-22T09:02:00.336799+02:00",
+   "at": "2026-12-23T09:02:02.086943+02:00",
    "preview": ""
   }
  }
