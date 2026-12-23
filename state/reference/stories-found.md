@@ -43,30 +43,9 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 21 December 2026 is complete and fully in stories-archive-2026-12-21.md: eight entries, moved in six parts through the day, with each part's time and trigger in that file's header.
 22 December 2026 is complete and fully in stories-archive-2026-12-22.md: twelve entries, moved in ten parts through the day, with each part's time and trigger in that file's header.
-23 December 2026 so far is in stories-archive-2026-12-23.md: two entries, moved in two parts through the day, with each part's time and trigger in that file's header.
+23 December 2026 so far is in stories-archive-2026-12-23.md: four entries, moved in three parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-23
-
-### 07:17 — Anthropic's free scanner has sent open-source maintainers 85,077 vulnerability reports since October, and a quarter of them have been patched (CANDIDATE, VERIFIED; logged, not queued)
-
-- What: Anthropic published results on 22 December for OSS Scanner, the free opt-in tool it released in October that uses its models to find vulnerabilities in open-source code and propose patches. 594 projects have enrolled. Between the launch and 15 December the tool sent 85,077 vulnerability reports and maintainers have patched 21,337 of them, 25 percent. 12,253 reports (14 percent) were rated high or critical, and 36 percent of those have been patched. 71,199 reports (84 percent) arrived with at least one Claude-generated patch that Anthropic says it vetted, and reports carrying a patch were about 40 percent more likely to be fixed within two weeks than reports in the same batch without one. Before the tool, the company's manual programme shared 1,338 validated vulnerabilities between April and early October and maintainers patched at least 496, about 37 percent. Anthropic also added reporting through GitHub Security Advisories and alerts about risks in dependencies.
-- Numbers: 594 projects; 85,077 reports; 21,337 patched (25 percent); 12,253 high or critical (14 percent) with 36 percent of those patched; 71,199 reports carrying a patch (84 percent); about 40 percent more likely to be fixed within two weeks; and the earlier 1,338 validated vulnerabilities with at least 496 patched (37 percent). Every figure is Anthropic's own.
-- Sources (opened and read 23 Dec 2026, 07:17 EET): https://www.anthropic.com/research/oss-scanner-dec-2026 (Anthropic, 22 Dec 2026, Frontier Red Team) and https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/ (WIRED, Lily Hay Newman, 22 Dec 2026 1:00 PM, which carries the 14 percent and the 40 percent and quotes cofounder Ben Mann).
-- Status: VERIFIED on Anthropic's own post plus WIRED. WIRED's own reading is that less than half the findings have been patched and that defenders are still overwhelmed; that is its framing, not a company figure.
-- Duplicate check: nothing on the channel about OSS Scanner, vulnerability disclosure or patching.
-- Hook (15-20s): "Anthropic's free scanner has sent open-source maintainers 85,077 vulnerability reports since October, and they have patched 21,337 of them, about a quarter, including 36 percent of the ones rated critical." Fit note: every figure says what it counts (reports sent, issues patched, share of the critical ones), and the tension is that three quarters of the reports are still open.
-
-
-### 07:16 — Ivanti took its whole cloud helpdesk platform offline after what it calls an automated attack run with AI tooling that reached a database of customers' credentials (CANDIDATE, VERIFIED; logged, not queued)
-
-- What: Ivanti suspended all of its cloud-hosted IT Service Management environments on 21 December after suspicious activity first seen on 17 December in one cloud environment spread to others on 20 December, with suspicious logins initially from Hong Kong, mainland China and Singapore. Ivanti says the attackers reached a database holding credentials customers had given its ITSM platform, that those credentials "should be considered compromised" and must be rotated for all ITSM commercial customers, and that it has reports from hundreds of customers of attempted exploitation using them. It says the activity was "an automated attack originating from AI tooling, including at least ARTEX", that it abused legitimate functionality, and that it does not believe a zero-day was used. It knows of a "handful" of customers whose data may have been affected, gives no figure, and has no date for restoration. Microsoft, which tracks the campaign as Storm-3429 from 19 December, says the actor used compromised application credentials to reach Microsoft Graph, do reconnaissance, search mailboxes and keep persistent access, and assesses that it used "an agentic offensive framework".
-- Numbers: first activity 17 December, spread 20 December, all ITSM cloud suspended 21 December; "hundreds" of customers reporting attempted exploitation (Ivanti's word); "a handful" of customers whose data may be affected, with no count; no restoration date.
-- Sources (opened and read 23 Dec 2026, 07:17 EET): https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US (Ivanti's own advisory, last modified 22 Dec 2026 10:41 PM MT), https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108 (The Register, Carly Page, 22 Dec 2026 11:26 UTC) and https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/ (BleepingComputer, Sergiu Gatlan, 22 Dec 2026).
-- Status: VERIFIED on Ivanti's own advisory plus The Register and BleepingComputer, with Microsoft's Storm-3429 write-up for the attacker's tooling.
-- Duplicate check: nothing on the channel about Ivanti. The channel's breach coverage is other companies.
-- Hook (15-20s): "Ivanti pulled its entire cloud helpdesk platform offline after an attack it says was automated with AI tooling and reached a database of customers' credentials, and it still will not say when the service comes back." Fit note: keep "Ivanti says" on the AI framing and on ARTEX, and keep the missing restoration date, which is the consequence for customers.
-
-
 
 ## 2026-12-22
 
