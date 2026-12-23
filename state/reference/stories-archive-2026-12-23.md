@@ -10,6 +10,7 @@ Verbatim archive of the 23 December 2026 entries of stories-found.md, moved at 0
 - Part four, midday: one entry, moved on the 12,000-byte count with the file at 13,557 bytes.
 - Part five, early afternoon: one entry, moved on the 12,000-byte count with the file at 14,419 bytes.
 - Part six, night: one entry, moved on the 12,000-byte count with the file at 14,007 bytes.
+- Part seven, late night: one entry, moved on the 12,000-byte count with the file at 14,280 bytes.
 
 ## 2026-12-23
 
@@ -87,3 +88,14 @@ Verbatim archive of the 23 December 2026 entries of stories-found.md, moved at 0
 - Status: VERIFIED on the company's own release plus TechCrunch. The price is Calcalist's reporting and must be said as such, and it is "intent to acquire", not a closed deal.
 - Duplicate check: nothing on the channel about Palo Alto Networks or Terra. The Ivanti entry logged today is a different company and a different event; ARTEX is the only overlap, and it is Arora's own comparison.
 - Hook (15-20s): "Palo Alto Networks is buying Terra Security, a two-year-old startup whose AI agents attack a company's own systems continuously to find what an attacker could actually exploit, reported at about 550 million dollars." Fit note: the price is labelled as reported and the capability is the point, not the price.
+
+## 2026-12-23, part 7
+
+### 23:35 — Cloudflare says incident response calls jumped 3,000% since 1 December as attackers run agentic AI frameworks against the parts of a network nobody defends (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Cloudflare published on 22 December a post by Blake Darché, Grant Bourzikas and Tom De Stefano saying its REACT Incident Response Unit has seen a 3,000% increase in incident response calls since 1 December, that multiple threat actors were using agentic offensive frameworks by early December, and that nation-states are using them against government targets. The post says attackers now go first at staging, development, test and QA environments, public pull-request preview URLs, default platform addresses and forgotten regional APIs, because those carry production code, credentials or cloned data without production monitoring. It walks through one anonymised compromise: 3.5 hours probing the perimeter with SQL injection, secret files, source maps and about 100 debug paths (the perimeter held), then 6 hours enumerating 3,000 numbered pull-request preview URLs of which 800 answered, pulling 4,200+ compressed test reports (about 200 MB) and internal SDK documentation, then 5 hours on the same site's unprotected default platform address to scrape 141 user sessions without authentication. TechCrunch reported it on 23 December and notes Cloudflare would not say more about the growth in attacks and does not disclose how many customers use REACT.
+- Numbers: 3,000% rise in incident response calls since 1 December (Cloudflare's own figure, with NO baseline given); 3,000 preview URLs guessed with 800 answering; 4,200+ test reports, about 200 MB; 141 user sessions scraped; 3.5, 6 and 5 hours for the three phases; REACT launched October 2025; Cloudflare says its infrastructure stopped an average of 190 billion threats a day in Q2 2025 (suspicious requests, not attacks).
+- Sources (opened and read 23 Dec 2026, 23:31 EET): https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks (Cloudflare's own post, 22 Dec 2026) and https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/ (TechCrunch, Sarah Perez, 23 Dec 2026 8:43 AM PST).
+- Status: VERIFIED on Cloudflare's own post plus TechCrunch. GUARD: 3,000% is a change with no stated baseline, so it cannot be turned into a number of attacks or customers; say "Cloudflare says" and keep the 190 billion as suspicious requests per day, not attacks.
+- Duplicate check: nothing on the channel about Cloudflare or incident response. Today's Ivanti entry and the Palo Alto-Terra entry are separate events; ARTEX and AOFs are the shared theme, which the source itself makes.
+- Hook (15-20s): "Cloudflare says calls to its incident response team are up 3,000 percent since December 1, as attackers run AI agent frameworks that hunt for the staging sites and preview links nobody locked down." Fit note: the figure is a rise with no baseline and the hook says so by keeping it as Cloudflare's claim, and the agents, not "AI" in general, are what the source describes.
