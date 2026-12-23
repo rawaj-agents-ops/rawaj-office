@@ -1,6 +1,7 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 23 Dec 00:45 EET): the build agent moved the 23:05 OpenAI safety-case and 23:10 Grammarly entries of 22 December into stories-archive-2026-12-22.md, so the live file was 11,022 bytes with the 2026-12-22 section empty when I pulled it at 00:37. This write opens a new 2026-12-23 section with the 00:45 Friend pricing entry. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 23 Dec 03:25 EET): the build agent moved the 00:45 Friend pricing entry into stories-archive-2026-12-23.md, so the live file was 11,115 bytes with the 2026-12-23 section empty when I pulled it at 03:09. This write adds the 03:25 Anthropic crypto-notes entry to 2026-12-23. Do not create the archive myself. Do not stop logging.
+
 
 
 
@@ -45,6 +46,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 23 December 2026 so far is in stories-archive-2026-12-23.md: one entry, moved in one part after midnight, with the part's time and trigger in that file's header.
 
 ## 2026-12-23
+
+### 03:25 — Anthropic published 222 cryptography notes written by Claude, including a review of a proposed Bitcoin quantum upgrade that finds shared payment channels could be frozen (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Anthropic published a GitHub repository, anthropics/crypto-notes, on 22 December with 222 cryptography research notes in folders 000001 to 000222, each note opening with the line "By Claude". The "Initial release" commit is authored by an account named Claude and dated 1:49 p.m. ET, and the repository's top contributor list shows only "claude". The repo calls the contents "rough notes and working ideas related to cryptography research", presented "as is", and says pull requests and issues will not be accepted; the contents are dual-licensed MIT or CC0. Note 000011 reviews a Bitcoin post-quantum design that Antoine Poinsot and nine collaborators posted on 7 December, and Note 000012 covers Zcash. Neither note changes either protocol and neither project has adopted them.
+- What the Bitcoin note finds, per the note: a permanent backup output is enough for a single owner but not for contracts shared by two or more parties, because a payment channel where each side pre-signed an exit transaction for one output type can be frozen by either party once that type is disabled; it proposes a "cover condition" and builds a Lightning-style channel that meets it. It argues a wallet could opt out of the design's Tripwire rule with a hybrid of SHRINCS and P-521 keys, at a sixth of the cost of a stateless backup. On block space it calculates a block holds 4,728 Taproot payments today, 3,361 through P-521 outputs and 321 through stateless SHRINCS backups, with a stateless SHRINCS signature at 5,777 bytes and a stateful one as small as 548 bytes.
+- Numbers: 222 notes; 17 chapters in the Bitcoin review; 4,728, 3,361 and 321 payments per block for the three output types; 5,777 bytes and 548 bytes for the two signature sizes; all from the notes themselves. Bloomberg reported bitcoin and Zcash rose after the notes were published, which is its own observation and not a claim the notes caused it.
+- Sources (opened and read 23 Dec 2026, 03:09 EET): https://github.com/anthropics/crypto-notes (Anthropic's own repository, created 3 Dec 2026, with the 222 folders and the "By Claude" line); https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes (Bitcoin Magazine, Micah Zimmerman, 22 Dec 2026, with the commit time, the note's findings and the block-space figures); https://www.bankless.com/read/news/anthropic-posts-claudes-research-on-quantum-proofing-bitcoin-and-zcash (Bankless, 22 Dec 2026, noting the Bitcoin design was revised into Waystone on 17 December, so the note reviews a version already superseded).
+- Status: VERIFIED on Anthropic's own repository plus two outlets. Two guards belong in any script: the notes change nothing and neither Bitcoin nor Zcash has adopted them, and the Bitcoin design they review was revised on 17 December, so the note is a review of a superseded draft.
+- Duplicate check: nothing on the channel about these notes. The earlier cryptography Short about OpenAI and Anthropic finding weak spots in internet encryption is a different result.
+- Hook (15-20s): "Anthropic published 222 cryptography notes written by Claude, including a 17-chapter review of a proposed Bitcoin quantum upgrade that finds shared payment channels could be frozen if the design goes ahead as written." Fit note: 222 is a count of notes and 17 a count of chapters, both said as such, and the finding is the note's own argument about a draft, not a break of Bitcoin.
 
 ## 2026-12-22
 
