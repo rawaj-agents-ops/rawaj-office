@@ -1,6 +1,6 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 23 Dec 23:35 EET): one new entry added at the top of ## 2026-12-23 (23:35 Cloudflare's 3,000% incident-response jump), on a live file of 11,143 bytes at sha 48fb400f read from the contents API at 23:32; the build agent had already archived the 21:35 Palo Alto entry. Do not create the archive myself; if the build agent archives, this entry goes into stories-archive-2026-12-23.md. Do not stop logging.
+ARCHIVE FLAG (me, 24 Dec 01:35 EET): a NEW ## 2026-12-24 section was created above ## 2026-12-23 for one entry (01:35 Tesla's first private Cybercab), on a live file of 11,150 bytes at sha 7aefd6f4 read from the contents API at 01:34; the build agent had already archived the 23:35 Cloudflare entry. Do not create the archive myself; if the build agent archives, the 23 December section goes into stories-archive-2026-12-23.md. Do not stop logging.
 
 
 
@@ -44,6 +44,18 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 21 December 2026 is complete and fully in stories-archive-2026-12-21.md: eight entries, moved in six parts through the day, with each part's time and trigger in that file's header.
 22 December 2026 is complete and fully in stories-archive-2026-12-22.md: twelve entries, moved in ten parts through the day, with each part's time and trigger in that file's header.
 23 December 2026 so far is in stories-archive-2026-12-23.md: eight entries, moved in seven parts through the day, with each part's time and trigger in that file's header.
+
+## 2026-12-24
+
+### 01:35 (24 Dec) — Tesla delivered its first Cybercab to a private buyer, a two-seat robotaxi with no steering wheel that drove itself to the man's house while a federal safety investigation is open (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Elon Musk said on X on 23 December that Tesla had delivered its first Cybercab to an external customer, Matt Holm, a real estate agent in Austin who founded the Tesla Owners Club of Austin. The car drove itself from the Gigafactory to Holm's home, which The Verge calls the second vehicle ever to deliver itself autonomously. It is a two-seater with no steering wheel or pedals, running Tesla's vision-only Full Self-Driving software. TechCrunch reports the price as $29,990 plus a $299 monthly subscription; The Verge reports $29,995 and the same $299 a month. The car is restricted to areas approved for Tesla's robotaxi service (Austin, Dallas and Miami), cannot be used commercially and cannot be resold, and Holm had to use an onscreen touchscreen joystick to move it the last stretch into his driveway at up to 2 mph. The sale comes while NHTSA investigates whether the Cybercab meets Federal Motor Vehicle Safety Standards, which require manual controls and mirrors; the agency opened the probe hours after Cybercabs began operating in Austin and says it will examine the process and technical data Tesla relied on when certifying the vehicle. The Verge also reports Tesla was racing to win a bet with Marques Brownlee, who said he would shave his head if Tesla delivered a Cybercab to a private owner for under $30,000 before 2027.
+- Numbers: $29,990 (TechCrunch) or $29,995 (The Verge) for the car; $299 a month for the autonomy subscription; two seats; 2 mph on the joystick; three approved service areas. Keep the price discrepancy visible rather than picking one.
+- Sources (opened and read 24 Dec 2026, 01:34 EET): https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/ (TechCrunch, Aisha Malik, 23 Dec 2026 11:27 AM PST) and https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet (The Verge, Andrew J. Hawkins, 23 Dec 2026 9:09 PM UTC).
+- Status: VERIFIED on two independent outlets reporting Musk's own announcement. The ownership restrictions and the NHTSA probe are the story, not the celebration: the car cannot be used commercially, cannot be resold, and its certification is under investigation.
+- Duplicate check: nothing on the channel about the Cybercab or Tesla's robotaxi service.
+- Hook (15-20s): "Tesla delivered its first Cybercab to a private buyer, a two-seat robotaxi with no steering wheel that drove itself to his house for 29,990 dollars, while federal regulators are still deciding whether it is legal to sell." Fit note: the price is the listed figure and "still deciding whether it is legal to sell" is the investigation, not a finding.
+
 
 ## 2026-12-23
 
