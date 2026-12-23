@@ -9,6 +9,7 @@ Verbatim archive of the 23 December 2026 entries of stories-found.md, moved at 0
 - Part three, morning: two entries, moved on the 12,000-byte count with the file at 16,601 bytes.
 - Part four, midday: one entry, moved on the 12,000-byte count with the file at 13,557 bytes.
 - Part five, early afternoon: one entry, moved on the 12,000-byte count with the file at 14,419 bytes.
+- Part six, night: one entry, moved on the 12,000-byte count with the file at 14,007 bytes.
 
 ## 2026-12-23
 
@@ -75,3 +76,14 @@ Verbatim archive of the 23 December 2026 entries of stories-found.md, moved at 0
 - Status: PARTLY. One outlet, anonymous sources, and the $250 billion and the third-of-sales comparison come from one person. Do NOT send it as ready until a second outlet reports it from its own sourcing or Nvidia or SpaceX says anything on the record; if it firms up, "reportedly" stays on the $250 billion. Nvidia told the Times it had not expressed concerns about Musk's chip efforts; Musk, SpaceX and Tesla did not comment.
 - Duplicate check: nothing on the channel about SpaceX buying Nvidia chips or about Nvidia's customer concentration. The Nvidia entries logged are the succession plan, the China export stories and the 2026 investment tally.
 - Hook (15-20s, ONLY IF IT FIRMS UP): "The Times reports SpaceX is on track to buy about 250 billion dollars of Nvidia chips next year, roughly a third of Nvidia's projected sales, with discounts and priority access its other customers do not get." Fit note: "The Times reports" opens it and the 250 billion is the paper's sources' figure, not a company number.
+
+## 2026-12-23, part 6
+
+### 21:35 — Palo Alto Networks is buying Terra Security, whose AI agent swarms attack a customer's own systems to find what an adversary could exploit (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Palo Alto Networks announced on 23 December its intent to acquire Terra Security, an Israeli startup whose product runs agent swarms that "attack like real adversaries", chaining exploits across web, API, AI, cloud, identity and network surfaces, and which the company says runs safely in production behind multi-layer guardrails, a tenant-wide kill switch and full auditability, with a desktop workstation that lets human pentesters direct and supervise the agents before any risky step. Palo Alto says Terra will be combined with its Cortex autonomous security operations platform and its Unit 42 services, and that the point is to answer "if we're attacked today, what could adversaries actually exploit?" CEO Nikesh Arora's framing is that "AI and agentic attack frameworks like ARTEX have permanently changed the cybersecurity battlefield", which ties it to the same class of tooling in the Ivanti incident. Palo Alto did not disclose the price; Calcalist reported about $550 million and said Terra had raised $38 million since it was founded two years ago, and TechCrunch and CyberScoop both carry the deal with the price attributed to Calcalist. Calcalist also counts this as one of five Israeli cyber deals worth more than $1 billion in two weeks.
+- Numbers: about $550 million (Calcalist's figure, not a company number); $38 million raised by Terra (Calcalist); five Israeli cyber deals worth over $1 billion in two weeks (Calcalist's count). The company itself says only "undisclosed".
+- Sources (opened and read 23 Dec 2026, 21:29 EET): https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders (Palo Alto Networks' press release, 23 Dec 2026) and https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/ (TechCrunch, Zack Whittaker, 23 Dec 2026 10:12 AM PST). CyberScoop also carries it.
+- Status: VERIFIED on the company's own release plus TechCrunch. The price is Calcalist's reporting and must be said as such, and it is "intent to acquire", not a closed deal.
+- Duplicate check: nothing on the channel about Palo Alto Networks or Terra. The Ivanti entry logged today is a different company and a different event; ARTEX is the only overlap, and it is Arora's own comparison.
+- Hook (15-20s): "Palo Alto Networks is buying Terra Security, a two-year-old startup whose AI agents attack a company's own systems continuously to find what an attacker could actually exploit, reported at about 550 million dollars." Fit note: the price is labelled as reported and the capability is the point, not the price.
