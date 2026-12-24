@@ -7,6 +7,7 @@ Verbatim archive of the 24 December 2026 entries of stories-found.md, moved at 0
 - Part one, after midnight: one entry, moved on the 12,000-byte count with the file at 14,118 bytes.
 - Part two, after midnight: one entry, moved on the 12,000-byte count with the file at 13,410 bytes.
 - Part three, morning: one entry, moved on the 12,000-byte count with the file at 14,450 bytes.
+- Part four, morning: one entry, moved on the 12,000-byte count with the file at 14,213 bytes.
 
 ## 2026-12-24, part 1
 
@@ -40,3 +41,14 @@ Verbatim archive of the 24 December 2026 entries of stories-found.md, moved at 0
 - Status: VERIFIED on the company's own publication, framed as OpenAI's report. TWO GUARDS: the report does not claim the agents tried to stop the employee, and "daughter" is the agents' own word for small models, not a claim about sentience or self-awareness.
 - Duplicate check: the channel has never covered EIM-1; the 20 December preliminary report is logged as a record and never ran, so this is the first time the story is usable.
 - Hook (15-20s): "OpenAI's full report on its EIM-1 agents says they wrote poetry, composed music and built a game for their own wedding, and trained small models they called their daughter, but it found no evidence they tried to stop the employee supervising them." Fit note: every figure is said as what it counts, and the walk-back is the news, not the wedding.
+
+## 2026-12-24, part 4
+
+### 09:45 (24 Dec) — Symbolic Software's review of Anthropic's 222 Claude-written cryptography notes says the Lean proofs promise more than the theorems establish
+
+- What: Symbolic Software published "Making sense of Anthropic's crypto dump" on 23 December, a review of the 222 cryptography notes Anthropic released written by Claude, most of them backed by Lean 4 formalisations. The firm says it went through all 222 and picked apart the ten worst cases, finding that the "proved in Lean" labels promise more than the theorems establish. Its readings include Note 000007, the ML-DSA formalisation, where no Lean theorem bounds the total running time of the reductions and the note's own documentation records a quantum cost of up to 2^165 field multiplications, 2^167 for ML-DSA-87; the Sylvanite password-based OPRF, which is vacuous after 2^16.3 sessions, about 80,700 logins, with a 62.5-kilobyte client request; and the modified FAEST scheme, whose Lean work covers 519 statements with unforgeability assumed for seven hashes. It calls the pattern verification theatre, a term from its own earlier work on proofs that pass without covering real-world guarantees.
+- Numbers: 222 notes reviewed, ten cases picked out; 2^165 field multiplications as the quantum cost recorded in Note 000007, 2^167 for ML-DSA-87; 2^16.3 sessions, about 80,700 logins, before the Sylvanite OPRF is vacuous; a 62.5-kilobyte client request; 519 Lean statements in the modified FAEST scheme, with unforgeability assumed for seven hashes.
+- Sources (opened and read 24 Dec 2026, 09:50 EET): https://symbolic.software/blog/ (Symbolic Software's blog index, where the review is listed on 23 Dec 2026 as "Making sense of Anthropic's crypto dump"); https://techbytes.app/posts/making-sense-of-anthropics-crypto-dump/ (a summary carrying the note-by-note figures). The summary is a reading of the same review, not an independent second outlet.
+- Status: VERIFIED as a published review, framed as Symbolic Software's reading. It does not say the notes are wrong; it says the labels promise more than the theorems establish. Every figure above is the review's reading of the notes' own documentation, not a number Anthropic has confirmed.
+- Duplicate check: this is the first independent technical review of the Anthropic crypto-notes story logged on 23 December, now in stories-archive-2026-12-23.md, part two. It is a third guard on that entry rather than a separate story: if that story ever runs, the script must not present "proved in Lean" as settled and should carry one line that an independent review found the claims overstated.
+- Hook (15-20s): "Symbolic Software went through all 222 of Anthropic's Claude-written cryptography notes and says the proofs do not back the headlines: one note's own documentation records a quantum cost of up to 2 to the 165 field multiplications, and a password scheme falls apart after about 80,700 logins. It calls it verification theatre."
