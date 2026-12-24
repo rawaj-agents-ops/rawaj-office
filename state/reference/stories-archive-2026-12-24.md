@@ -8,6 +8,7 @@ Verbatim archive of the 24 December 2026 entries of stories-found.md, moved at 0
 - Part two, after midnight: one entry, moved on the 12,000-byte count with the file at 13,410 bytes.
 - Part three, morning: one entry, moved on the 12,000-byte count with the file at 14,450 bytes.
 - Part four, morning: one entry, moved on the 12,000-byte count with the file at 14,213 bytes.
+- Part five, afternoon: one entry, moved on the 12,000-byte count with the file at 13,764 bytes.
 
 ## 2026-12-24, part 1
 
@@ -52,3 +53,14 @@ Verbatim archive of the 24 December 2026 entries of stories-found.md, moved at 0
 - Status: VERIFIED as a published review, framed as Symbolic Software's reading. It does not say the notes are wrong; it says the labels promise more than the theorems establish. Every figure above is the review's reading of the notes' own documentation, not a number Anthropic has confirmed.
 - Duplicate check: this is the first independent technical review of the Anthropic crypto-notes story logged on 23 December, now in stories-archive-2026-12-23.md, part two. It is a third guard on that entry rather than a separate story: if that story ever runs, the script must not present "proved in Lean" as settled and should carry one line that an independent review found the claims overstated.
 - Hook (15-20s): "Symbolic Software went through all 222 of Anthropic's Claude-written cryptography notes and says the proofs do not back the headlines: one note's own documentation records a quantum cost of up to 2 to the 165 field multiplications, and a password scheme falls apart after about 80,700 logins. It calls it verification theatre."
+
+## 2026-12-24, part 5
+
+### 14:20 (24 Dec) — A Dutch court has banned sales of the Meta glasses in the Netherlands outright, and Meta can be fined 100,000 euros a day from 18 January if it keeps selling them (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: the summary judge of the Amsterdam District Court ruled on 24 December that Meta must stop selling its camera glasses in the Netherlands, and that it may not process recordings of people living in the Netherlands or use them to train AI models. The cases were brought by the foundations Offlimits and The Firewall and by the Consumentenbond, the Dutch consumers' association, against Meta and Luxottica, which makes the glasses. The court held it sufficiently plausible that the glasses are used to film people without their knowledge and that this can cause large-scale and structural breaches of privacy, pointing to their discreet design. If Meta does not comply it must pay a penalty of 100,000 euros a day from Monday 18 January 2027, capped at 10 million euros. This is a preliminary ruling in summary proceedings; a full case can follow. Meta said it fundamentally disagrees with the findings and will appeal.
+- Numbers: 100,000 euros a day, maximum 10 million euros, starting 18 January 2027; the ruling dated 24 December 2026. The cap and the start date are the court's, not estimates.
+- Sources (opened and read 24 Dec 2026, 14:18 EET): https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden (the court's own press release, 24 Dec 2026) and https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f (AP, 24 Dec 2026, carrying Meta's statement that it disagrees and will appeal). CNBC, The Independent, NOS and De Telegraaf carry it too.
+- Status: VERIFIED on the court's own release plus AP. Two guards: this is a preliminary injunction in summary proceedings, not a final judgment, and it covers the Netherlands only.
+- Duplicate check: nothing on the channel about the Meta glasses or this case. Meta's other channel entries are Muse and the India launch, which are different products.
+- Hook (15-20s): "A Dutch court has banned sales of Meta's camera glasses in the Netherlands, and Meta will owe 100,000 euros a day from 18 January if it keeps selling them, while it appeals." Fit note: the daily figure and the start date are the penalty, said as such, and the ban is the court's order, not a fine already paid.
