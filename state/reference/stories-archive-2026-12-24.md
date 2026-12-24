@@ -5,6 +5,7 @@ Verbatim archive of the 24 December 2026 entries of stories-found.md, moved at 0
 ## The day in parts
 
 - Part one, after midnight: one entry, moved on the 12,000-byte count with the file at 14,118 bytes.
+- Part two, after midnight: one entry, moved on the 12,000-byte count with the file at 13,410 bytes.
 
 ## 2026-12-24, part 1
 
@@ -16,3 +17,14 @@ Verbatim archive of the 24 December 2026 entries of stories-found.md, moved at 0
 - Status: VERIFIED on two independent outlets reporting Musk's own announcement. The ownership restrictions and the NHTSA probe are the story, not the celebration: the car cannot be used commercially, cannot be resold, and its certification is under investigation.
 - Duplicate check: nothing on the channel about the Cybercab or Tesla's robotaxi service.
 - Hook (15-20s): "Tesla delivered its first Cybercab to a private buyer, a two-seat robotaxi with no steering wheel that drove itself to his house for 29,990 dollars, while federal regulators are still deciding whether it is legal to sell." Fit note: the price is the listed figure and "still deciding whether it is legal to sell" is the investigation, not a finding.
+
+## 2026-12-24, part 2
+
+### 02:05 (24 Dec) — SK Hynix will put 10 billion dollars into an AI and chip fund during 2027, in quarterly cash instalments, after its board approved it (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: SK Hynix said in a regulatory filing dated 24 December that it will invest $10 billion in artificial intelligence and semiconductors in 2027 by setting up an external fund, with the money paid in cash instalments on a quarterly basis, and that it will select an external asset manager to run it. Its board approved the plan at a meeting on 23 December, and the company says the investment is to enhance corporate value while its shareholder return policy stays unchanged. The Korea Times, citing the filing, adds that the investment period runs for one year and that the exact commitment and period are subject to change with business circumstances. SK Square's Korean disclosure puts the figure at 13.4 trillion won.
+- Numbers: $10 billion (the company's own figure in the filing), paid quarterly in cash during 2027; 13.4 trillion won in the Korean disclosure. It is a commitment over a period, not money already spent.
+- Sources (opened and read 24 Dec 2026, 02:04 EET): https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011 (CNA carrying Reuters, 24 Dec 2026) and https://www.koreatimes.co.kr/business/20261224/sk-hynix-to-invest-10-bil-in-ai-semiconductor-fund (Korea Times with Yonhap, 24 Dec 2026 8:29 AM KST). Bloomberg reported it from the same filing.
+- Status: VERIFIED on the company's filing as carried by two independent outlets. Keep it as a plan paid over 2027, not a completed investment, and do not describe the fund's holdings, which are not disclosed.
+- Duplicate check: nothing on the channel about SK Hynix. The channel's memory-chip coverage is Micron and the Nvidia supply stories.
+- Hook (15-20s): "SK Hynix says it will put 10 billion dollars into a fund for AI and chips during 2027, paid in quarterly cash instalments, after its board approved the plan this week." Fit note: the figure is a commitment paid over a year, said as such, and the fund has no named manager or holdings yet.
