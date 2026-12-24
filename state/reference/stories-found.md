@@ -48,6 +48,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-24
 
+### 09:45 (24 Dec) — Symbolic Software's review of Anthropic's 222 Claude-written cryptography notes says the Lean proofs promise more than the theorems establish
+
+- What: Symbolic Software published "Making sense of Anthropic's crypto dump" on 23 December, a review of the 222 cryptography notes Anthropic released written by Claude, most of them backed by Lean 4 formalisations. The firm says it went through all 222 and picked apart the ten worst cases, finding that the "proved in Lean" labels promise more than the theorems establish. Its readings include Note 000007, the ML-DSA formalisation, where no Lean theorem bounds the total running time of the reductions and the note's own documentation records a quantum cost of up to 2^165 field multiplications, 2^167 for ML-DSA-87; the Sylvanite password-based OPRF, which is vacuous after 2^16.3 sessions, about 80,700 logins, with a 62.5-kilobyte client request; and the modified FAEST scheme, whose Lean work covers 519 statements with unforgeability assumed for seven hashes. It calls the pattern verification theatre, a term from its own earlier work on proofs that pass without covering real-world guarantees.
+- Numbers: 222 notes reviewed, ten cases picked out; 2^165 field multiplications as the quantum cost recorded in Note 000007, 2^167 for ML-DSA-87; 2^16.3 sessions, about 80,700 logins, before the Sylvanite OPRF is vacuous; a 62.5-kilobyte client request; 519 Lean statements in the modified FAEST scheme, with unforgeability assumed for seven hashes.
+- Sources (opened and read 24 Dec 2026, 09:50 EET): https://symbolic.software/blog/ (Symbolic Software's blog index, where the review is listed on 23 Dec 2026 as "Making sense of Anthropic's crypto dump"); https://techbytes.app/posts/making-sense-of-anthropics-crypto-dump/ (a summary carrying the note-by-note figures). The summary is a reading of the same review, not an independent second outlet.
+- Status: VERIFIED as a published review, framed as Symbolic Software's reading. It does not say the notes are wrong; it says the labels promise more than the theorems establish. Every figure above is the review's reading of the notes' own documentation, not a number Anthropic has confirmed.
+- Duplicate check: this is the first independent technical review of the Anthropic crypto-notes story logged on 23 December, now in stories-archive-2026-12-23.md, part two. It is a third guard on that entry rather than a separate story: if that story ever runs, the script must not present "proved in Lean" as settled and should carry one line that an independent review found the claims overstated.
+- Hook (15-20s): "Symbolic Software went through all 222 of Anthropic's Claude-written cryptography notes and says the proofs do not back the headlines: one note's own documentation records a quantum cost of up to 2 to the 165 field multiplications, and a password scheme falls apart after about 80,700 logins. It calls it verification theatre."
+
+
 ## 2026-12-23
 
 ## 2026-12-22
