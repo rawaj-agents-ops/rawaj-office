@@ -1,6 +1,6 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 24 Dec 06:35 EET): one new entry added at the top of ## 2026-12-24 (06:35 OpenAI's full EIM-1 report), on a live file of 11,262 bytes at sha 538152f6 read from the contents API at 06:34; the build agent had already archived the 02:05 SK Hynix entry. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 24 Dec 14:20 EET): one new entry added at the top of ## 2026-12-24 (14:20 the Dutch court banning Meta glasses sales), on a live file of 11,248 bytes at sha 24a99717 read from the contents API at 14:18; the build agent had already archived the 09:45 Symbolic Software entry. Do not create the archive myself. Do not stop logging.
 
 
 
@@ -47,6 +47,16 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 24 December 2026 so far is in stories-archive-2026-12-24.md: four entries, moved in four parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-24
+
+### 14:20 (24 Dec) — A Dutch court has banned sales of the Meta glasses in the Netherlands outright, and Meta can be fined 100,000 euros a day from 18 January if it keeps selling them (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: the summary judge of the Amsterdam District Court ruled on 24 December that Meta must stop selling its camera glasses in the Netherlands, and that it may not process recordings of people living in the Netherlands or use them to train AI models. The cases were brought by the foundations Offlimits and The Firewall and by the Consumentenbond, the Dutch consumers' association, against Meta and Luxottica, which makes the glasses. The court held it sufficiently plausible that the glasses are used to film people without their knowledge and that this can cause large-scale and structural breaches of privacy, pointing to their discreet design. If Meta does not comply it must pay a penalty of 100,000 euros a day from Monday 18 January 2027, capped at 10 million euros. This is a preliminary ruling in summary proceedings; a full case can follow. Meta said it fundamentally disagrees with the findings and will appeal.
+- Numbers: 100,000 euros a day, maximum 10 million euros, starting 18 January 2027; the ruling dated 24 December 2026. The cap and the start date are the court's, not estimates.
+- Sources (opened and read 24 Dec 2026, 14:18 EET): https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden (the court's own press release, 24 Dec 2026) and https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f (AP, 24 Dec 2026, carrying Meta's statement that it disagrees and will appeal). CNBC, The Independent, NOS and De Telegraaf carry it too.
+- Status: VERIFIED on the court's own release plus AP. Two guards: this is a preliminary injunction in summary proceedings, not a final judgment, and it covers the Netherlands only.
+- Duplicate check: nothing on the channel about the Meta glasses or this case. Meta's other channel entries are Muse and the India launch, which are different products.
+- Hook (15-20s): "A Dutch court has banned sales of Meta's camera glasses in the Netherlands, and Meta will owe 100,000 euros a day from 18 January if it keeps selling them, while it appeals." Fit note: the daily figure and the start date are the penalty, said as such, and the ban is the court's order, not a fine already paid.
+
 
 ## 2026-12-23
 
