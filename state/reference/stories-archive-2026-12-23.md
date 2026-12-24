@@ -34,6 +34,7 @@ Verbatim archive of the 23 December 2026 entries of stories-found.md, moved at 0
 - Status: VERIFIED on Anthropic's own repository plus two outlets. Two guards belong in any script: the notes change nothing and neither Bitcoin nor Zcash has adopted them, and the Bitcoin design they review was revised on 17 December, so the note is a review of a superseded draft.
 - Duplicate check: nothing on the channel about these notes. The earlier cryptography Short about OpenAI and Anthropic finding weak spots in internet encryption is a different result.
 - Hook (15-20s): "Anthropic published 222 cryptography notes written by Claude, including a 17-chapter review of a proposed Bitcoin quantum upgrade that finds shared payment channels could be frozen if the design goes ahead as written." Fit note: 222 is a count of notes and 17 a count of chapters, both said as such, and the finding is the note's own argument about a draft, not a break of Bitcoin.
+- GUARD ADDED 24 DEC 2026, on Main's instruction, not part of this entry as it moved: Symbolic Software published a review on 23 December, "Making sense of Anthropic's crypto dump", that went through all 222 notes and says the "proved in Lean" labels promise more than the theorems establish, picking out ten cases. If this story ever runs, the script must not present "proved in Lean" as settled and must carry one line that an independent review found the claims overstated; the review does not say the notes are wrong.
 
 ## 2026-12-23, part 3
 
