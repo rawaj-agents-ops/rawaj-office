@@ -1,6 +1,6 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 24 Dec 14:20 EET): one new entry added at the top of ## 2026-12-24 (14:20 the Dutch court banning Meta glasses sales), on a live file of 11,248 bytes at sha 24a99717 read from the contents API at 14:18; the build agent had already archived the 09:45 Symbolic Software entry. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 25 Dec 03:40 EET): one new entry added under a new ## 2026-12-25 heading (03:40 the unredacted summary-judgment filing in Entrepreneur Media v. Meta), on a live file of 11,273 bytes at sha a8d1c8c0 read from the contents API at 03:33; 24 December is fully archived and this file held no day entries, so the 25 December heading is new. The entry takes the file to about 15,000 bytes, past the 12,000 incomplete-day count with nothing left to move: the archive move is the build agent's. Do not create the archive myself. Do not stop logging.
 
 
 
@@ -45,6 +45,18 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 22 December 2026 is complete and fully in stories-archive-2026-12-22.md: twelve entries, moved in ten parts through the day, with each part's time and trigger in that file's header.
 23 December 2026 is complete and fully in stories-archive-2026-12-23.md: eight entries, moved in seven parts through the day, with each part's time and trigger in that file's header.
 24 December 2026 so far is in stories-archive-2026-12-24.md: five entries, moved in five parts through the day, with each part's time and trigger in that file's header.
+
+## 2026-12-25
+
+### 03:40 (25 Dec) — An unredacted filing in Entrepreneur Media's copyright suit quotes Meta staff warning that Meta AI would "drive traffic away from publishers", and says Meta trained Llama 4 on about 715,000 of its webpage records (CANDIDATE, VERIFIED; logged, not queued)
+
+- What: Entrepreneur Media filed a motion for partial summary judgment against Meta on 23 December in the Northern District of California (Entrepreneur Media, LLC v. Meta Platforms, Inc., case 3:25-cv-09579-VC, Judge Vince Chhabria; hearing set for 25 February 2027). The motion is unredacted and quotes Meta's internal documents and messages. Employees wrote "we are disintermediating websites", and when weighing whether Meta AI could draw on publishers' posts, Meta listed the risks that "[w]e drive traffic away from publishers' links" and that "we're benefitting from their content without sharing the benefits($$)"; one participant summed it up as "Value to users is in opposition to value to publishers". Another internal line quoted in the motion reads "We are DOA if we get users to click through at a high rate to some non-monetized surface." The Verge reported the filing on 24 December.
+- Numbers: about 715,000 webpage records from Entrepreneur's websites used to train Llama 4, the motion's figure; 0.24% of Meta AI's responses shared any external citation in one internal Meta backtest, Ex. 82 as cited in the motion; Entrepreneur's global organic page views fell from more than 9 million in August 2023 to 3.8 million in August 2024; Meta downloaded about 236 terabytes from Anna's Archive in 2024 on more than 2,000 Amazon cloud servers, and its clients uploaded nearly 83 terabytes to other users.
+- Sources (opened and read 25 Dec 2026, 03:33 EET): the filing itself, https://storage.courtlistener.com/recap/gov.uscourts.cand.459310/gov.uscourts.cand.459310.232.0.pdf (Entrepreneur Media, LLC's notice of motion and motion for partial summary judgment, Doc 232, filed 23 Dec 2026, 38 pages) and https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes (The Verge, Dominic Preston, 24 Dec 2026 1:08 PM UTC).
+- Status: VERIFIED on the primary court document plus The Verge. Everything above is Entrepreneur's motion and its reading of Meta's internal records: the 715,000 records, the 0.24% test and the page-view drop are allegations in a filing, not findings. No ruling has been issued and the hearing is 25 February 2027; this filing is the plaintiff's, not Meta's response.
+- Duplicate check: nothing on the channel or in this file about Entrepreneur Media v. Meta. The only other Meta item today was the Dutch court's ban on glasses sales, a different case in a different country.
+- Hook (15-20s): "In a copyright lawsuit, unredacted Meta messages show staff warning Meta AI would drive traffic away from publishers, and one internal test found only 0.24 percent of its answers cited an outside source. The publisher suing says its page views fell from 9 million to 3.8 million." Fit note: 0.24 percent is a share of Meta AI answers in one internal test, and 9 million to 3.8 million is Entrepreneur's own page views, not the industry's.
+- Script rule: attribute every figure to Entrepreneur's filing and say "alleges" for the 715,000 records and the page-view drop. The quotes are Meta's internal words as the plaintiff quotes them, not a finding, and no judge has ruled.
 
 ## 2026-12-24
 
