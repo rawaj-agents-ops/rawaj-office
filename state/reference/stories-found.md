@@ -1,6 +1,6 @@
 # Stories found, not yet rendered
 
-ARCHIVE FLAG (me, 25 Dec 12:20 EET): one new entry added under the existing 25 December heading (12:20 Anthropic's Opus 5.6 and the Apollo 8 frames), on a live file of 11,659 bytes at sha bba1f78f read from the contents API at 12:12; the build agent has already archived the 03:40 Entrepreneur Media entry, so the 25 December section was empty when I wrote. The file is about 14,900 bytes after this write. Do not create the archive myself. Do not stop logging.
+ARCHIVE FLAG (me, 25 Dec 19:20 EET): no entry of mine is pending. Measured now: stories-found.md is 11,581 bytes at sha 6d279cef, read from the contents API at 19:19 on 25 December. The 25 December section is empty: the build agent has already archived both of my 25 December entries, 03:40 the Entrepreneur Media filing and 12:20 Anthropic's Opus 5.6 and the Apollo 8 frames, and the ### 12:20 line no longer appears in the file. The earlier text on this flag, projecting about 14,900 bytes after that write, was written from a pre-move read and is withdrawn: it was never a measured size. Do not create the archive myself. Do not stop logging.
 
 
 
