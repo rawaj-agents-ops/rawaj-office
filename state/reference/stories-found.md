@@ -45,20 +45,9 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 22 December 2026 is complete and fully in stories-archive-2026-12-22.md: twelve entries, moved in ten parts through the day, with each part's time and trigger in that file's header.
 23 December 2026 is complete and fully in stories-archive-2026-12-23.md: eight entries, moved in seven parts through the day, with each part's time and trigger in that file's header.
 24 December 2026 is complete and fully in stories-archive-2026-12-24.md: five entries, moved in five parts through the day, with each part's time and trigger in that file's header.
-25 December 2026 so far is in stories-archive-2026-12-25.md: one entry, moved in one part, with that part's time and trigger in that file's header.
+25 December 2026 so far is in stories-archive-2026-12-25.md: two entries, moved in two parts through the day, with each part's time and trigger in that file's header.
 
 ## 2026-12-25
-
-### 12:20 (25 Dec) — An Anthropic researcher says Opus 5.6 found the flash of a Chinese hydrogen bomb test in Apollo 8 photographs that went unnoticed for 58 years (CANDIDATE, reporting VERIFIED; the identification itself is unconfirmed)
-
-- What: Nitarshan Rajkumar, an AI researcher at Anthropic, posted on 22 December that he had asked Claude Opus 5.6 to look for photographs of nuclear tests taken from space. The model pointed to three consecutive Apollo 8 frames, AS08-16-2650, 2651 and 2652, shot as the crew came back from the Moon on 27 December 1968, in which a bright point over western China fades from the first frame to the third. China detonated a thermonuclear device at Lop Nur that day; the test was public at the time, and the New York Times of 28 December 1968 carried it beside news of the Apollo 8 return, quoting American officials who saw no reason to believe the blast was connected to the flight. Rajkumar says the arms-control expert Jeffrey Lewis reviewed the finding; Viktor Bulybenko published measurements from the original film scans on GitHub showing the point fading while the second frame's longer exposure brightened the rest of Earth, and a brown patch appearing at the same spot about half an hour later. The New York Times reported it on 24 December.
-- Numbers: three frames, AS08-16-2650 to 2652; an estimated three-megaton test at Lop Nur on 27 December 1968; the first frame estimated at 07:40 UTC that day with an uncertainty of 11 minutes; 58 years in which the frames went publicly unnoticed.
-- Sources (opened and read 25 Dec 2026, 12:11 EET): https://qz.com/anthropic-ai-finds-nuclear-test-flash-apollo-8-photo-122426 (Quartz, 24 Dec 2026), https://spacewitness.com/apollo-8-china-nuclear-test-1968-claude/ (SpaceWitness, Nathan Brooks, 24 Dec 2026 3:52 PM UTC), https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175 (Fstoppers, Alex Cooke, 24 Dec 2026), all three citing the New York Times report of 24 December.
-- Status: VERIFIED that the claim was made and widely reported, and that the three frames exist; UNCONFIRMED as an identification. NASA's online archive lists the frames without a date or time, the 07:40 UTC figure carries 11 minutes of uncertainty, and no independent analysis has established that the camera caught the explosion. The hedge is Rajkumar's own: he wrote that Apollo 8 "likely" photographed the test.
-- Duplicate check: nothing on the channel about Apollo 8, nuclear tests, or Anthropic's image work.
-- Hook (15-20s): "Anthropic's Opus 5.6 found something in an Apollo 8 photograph that nobody noticed for 58 years: the flash of a three-megaton Chinese hydrogen bomb test, three days after Earthrise. The timing is an estimate, not proof." Fit note: 58 years is how long the frames went unnoticed, three megatons is the estimated yield of China's 27 December 1968 test, and "estimate, not proof" is the 11-minute uncertainty in the frame's time.
-- Script rule: say "likely" and attribute the timing estimate. Never state as fact that Apollo 8 photographed the test, and credit the model only with the search that surfaced the frames, not with the historical analysis.
-
 
 ## 2026-12-24
 
