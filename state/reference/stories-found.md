@@ -28,6 +28,18 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 26 December 2026 so far is in stories-archive-2026-12-26.md: one entry, moved in one part, with that part's time and trigger in that file's header.
 27 December 2026 so far is in stories-archive-2026-12-27.md: three entries, moved in two parts, with each part's time and trigger in that file's header.
 
+## 2026-12-28
+
+### 01:20 (28 Dec) — Mistral says an intruder reached a limited number of Vibe coding sandboxes, where source code and stored keys could have been exposed (CANDIDATE, VERIFIED)
+
+- What: Mistral confirmed to AFP on Sunday 27 December that an unidentified third party gained unauthorized access to a limited number of Vibe sandboxes, the temporary cloud workspaces where its Vibe Code and Vibe Work run agent tasks. It says the access was contained within hours and affected customers were notified directly. Only sandboxes created on 3 and 4 November 2026 and still running during the intrusion could have been reached, and Mistral says information shared with Vibe after 4 November was not affected. Its notice to affected users, dated 24 December and first reported by the French site Fuites Infos, says a workspace could have held source code from GitHub repositories, files uploaded to Vibe, session content and history, and stored credentials; it asks users to replace any passwords, keys or other secrets that may have been in there and to watch their accounts for unusual activity. Mistral says it revoked the stolen system credentials, shut down every affected environment, strengthened the platform, ran an independent investigation with the relevant authorities, and regrets the incident. It also says it cannot confirm precisely what data was in each sandbox or what was actually copied.
+- Numbers: sandboxes created on 3 and 4 November 2026; the notice is dated 24 December, the confirmation 27 December; Mistral has not said how many users were affected or how the intruder got in.
+- Sources (opened and read 28 Dec 2026, 01:17 EET): https://hacked.com/news/mistral-vibe-sandbox-access-notification/ (Hacked, Jonas Borchgrevink, 27 Dec 2026) and https://startupfortune.com/mistral-ai-says-an-intruder-got-into-some-users-vibe-coding-sandboxes/ (Startup Fortune, Elroy Fernandes, 27-28 Dec 2026), both working from Mistral's 24 December customer notice as reproduced by Fuites Infos; Bloomberg's Albertina Torsoli reported the same on 27 Dec and is the river's source for it.
+- Status: VERIFIED on the company's own notice and its AFP confirmation, reported independently by several outlets. Two limits: nobody has shown that code or tokens were actually taken, and the affected user count and the intrusion method are still unknown.
+- Duplicate check: nothing on the channel about Mistral, Vibe or sandboxes.
+- Hook (15-20s): "Mistral has told users an intruder got into a limited number of Vibe coding sandboxes, the temporary machines where its agent runs their code. Sandboxes made on 3 and 4 November, and the keys and source code inside them, may have been exposed."
+- Script rule: "may have been exposed" and "Mistral says" throughout; the company says it cannot confirm what was copied, and no data theft has been shown.
+
 ## 2026-12-27
 
 ### 20:45 (27 Dec) — Orlando Health says an AI hacking tool called ARTEX forced it to take hospital systems offline, and it is still restoring them (CANDIDATE, VERIFIED)
