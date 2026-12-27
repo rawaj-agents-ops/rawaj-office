@@ -30,6 +30,13 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 ## 2026-12-27
 
+### 09:33 (27 Dec) — ARC-AGI-3's 100% is the adapter harness, not the standard one: the standard score is 83.0% (RECORD, NOT A CANDIDATE; the ARC Prize figures VERIFIED)
+
+- What: the New York Times' Dylan Freedman published a look at AI progress on ARC-AGI-3 (2:01 AM on 27 Dec in the Techmeme river), saying top scores rose from 0.5% in March, when François Chollet's test was unveiled, to 100% with GPT-6 Astra's release. ARC Prize's own verified result pages do not support 100% for GPT-6 Astra: its best ARC-AGI-3 semi-private score is 62.7% with the Standard harness at max reasoning ($27,046), and 99.9% with the Provider Adapter harness at high reasoning ($18,817). The 100.0% belongs to GPT-6.3 Astra, released 11 December: 83.0% with the Standard harness at max reasoning ($22.1K) and 100.0% with the Provider Adapter at max reasoning ($13.0K).
+- Why it is a record and not a candidate: it is a trend piece about a benchmark rather than a product or company event, and the headline number mixes two models and two harnesses. The comparable-across-labs figure is the Standard harness, where the best score is 83.0%.
+- Sources (opened and read 27 Dec 2026, 09:31 EET): https://arcprize.org/results/openai-gpt-6-astra (ARC Prize, GPT-6 Astra, released 2 Sep 2026) and https://arcprize.org/results/openai-gpt-6-3-astra (ARC Prize, GPT-6.3 Astra, released 11 Dec 2026), plus the Techmeme river entry carrying the NYT line at 2:01 AM on 27 Dec. The NYT body is paywalled, so how the paper itself frames the 100% was not read; only its opening, as summarised by Techmeme, carries the 0.5%-to-100% claim.
+- Duplicate check: nothing on the channel about ARC-AGI or benchmark scores.
+
 ## 2026-12-26
 
 ## 2026-12-25
