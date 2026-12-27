@@ -8,6 +8,7 @@ OWNERSHIP NOTE: the move is mine now. Main ruled at 08:03 EET on 27 December tha
 
 - Part one, morning: one entry, moved on the 12,000-byte count with the file at 15,451 bytes.
 - Part two, evening: two entries, moved on the 20,000-byte file cap, with the live file at 17,060 bytes and the two largest entries logged that day (3,768 and 1,687 bytes) taking it to 22,515 had they landed before the next check.
+- Part three, after midnight: one entry, moved on 28 December at 01:52 EET on the 20,000-byte file cap, with the live file at 17,281 bytes and the next entry of the day's size (2,842) taking it past the cap.
 
 ## 2026-12-27, part 1
 
@@ -39,3 +40,15 @@ OWNERSHIP NOTE: the move is mine now. Main ruled at 08:03 EET on 27 December tha
 - Duplicate check: nothing on the channel about cryptography, cryptanalysis or Google safeguards. The 5 December OpenAI and Anthropic cryptography statement is a different item (queue position 5) and this does not re-report it.
 - Hook (15-20s): "Google DeepMind has started blocking Gemini from helping break the encryption that protects the internet. The safeguards are live on its two newest models, Carbon and Neon, and Google is writing the ban into its use policy."
 - Script rule: every claim here is Google's, so say "Google says". The guardrails are classifier-based and the company says it will refine them; do not state or imply a refusal rate, and keep the defensive and academic carve-outs in if the script describes what is blocked.
+
+## 2026-12-27, part 3
+
+### 20:45 (27 Dec) — Orlando Health says an AI hacking tool called ARTEX forced it to take hospital systems offline, and it is still restoring them (CANDIDATE, VERIFIED)
+
+- What: Orlando Health, the Florida nonprofit hospital system with 28 hospitals and 15 emergency rooms across Florida, Alabama and Puerto Rico, says it took select IT systems offline on the evening of 20 December after a cyberattack it attributes to ARTEX, "an AI-enabled hacking tool affecting organizations worldwide". Phone lines and several electronic systems went down, including the MyChart patient portal; staff moved to pen and paper, imaging patients were told to bring paper orders, and the system got government approval to use specially watermarked paper prescription forms. Epic, its records vendor, supplied 400 Chromebooks. In a 26 December update the system said it believes the incident is contained and is working with consultants on a "clean bill of health" attestation before it plans restoration with vendors including Epic, having warned the work could take days to several weeks. MyChart is partly back: health information yes, appointment booking, bill payment and prescription refills no.
+- Numbers: systems went offline on the evening of 20 December; 28 hospitals and 15 emergency rooms in three places; 400 Chromebooks from Epic; recovery put at days to several weeks.
+- Sources (opened and read 27 Dec 2026, 20:42 EET): https://www.orlandohealth.com/updates (Orlando Health's own update page, 26 Dec 2026), https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/ (BleepingComputer, Lawrence Abrams, 26 Dec 2026) and https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals (The Next Web, 26 Dec 2026).
+- Status: VERIFIED. The hospital states the ARTEX attribution itself and two independent outlets carry it. Three limits stay with it: the system has published no technical evidence for the ARTEX link, it has not said who was behind the attack, and it has not said whether patient or employee data was taken. ARTEX is described as a free tool that lets AI agents carry out each stage of a hack; the FBI warned in November that hackers were using it against at least ten sectors, healthcare among them.
+- Duplicate check: nothing on the channel about Orlando Health, hospital outages or ARTEX.
+- Hook (15-20s): "A Florida hospital system says an AI hacking tool called ARTEX forced it to switch off parts of its IT on 20 December: 28 hospitals, staff back to pen and paper, prescriptions on watermarked paper. It says the attack is contained."
+- Script rule: the ARTEX attribution is the hospital's own, so say "Orlando Health says"; no technical evidence has been published, nobody has claimed the attack, and the system has not said whether data was taken.
