@@ -1,36 +1,16 @@
 {
- "updated": "2026-12-28T18:22:13.053149+02:00",
+ "updated": "2026-12-29T00:51:05.798131+02:00",
+ "news": "missing",
  "agents": {
   "manager": {
    "person": "Omar",
    "title": "Editor-in-Chief",
    "name": "Manager",
-   "state": "failed",
-   "task": "daily report",
+   "state": "skipped",
+   "task": "no news input today",
    "model": null,
-   "at": "2026-12-28T18:22:13.053149+02:00",
-   "preview": ""
-  },
-  "content": {
-   "person": "Yousef",
-   "title": "Short-Video Script Writer",
-   "name": "Script",
-   "state": "failed",
-   "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
-   "model": null,
-   "at": "2026-12-28T18:22:13.053149+02:00",
-   "preview": ""
-  },
-  "qa": {
-   "flagged": [],
-   "person": "Mariam",
-   "title": "QA & Fact-Check Lead",
-   "name": "QA",
-   "state": "failed",
-   "task": "review",
-   "model": null,
-   "at": "2026-12-28T18:22:13.053149+02:00",
-   "preview": ""
+   "at": "2026-12-29T00:51:05.798131+02:00",
+   "preview": "no news input"
   }
  }
 }
