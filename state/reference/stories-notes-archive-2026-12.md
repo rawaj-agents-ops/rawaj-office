@@ -35,8 +35,8 @@ Verbatim move of the per-day archive pointer lines that stood in stories-found.m
 24 December 2026 is complete and fully in stories-archive-2026-12-24.md: five entries, moved in five parts through the day, with each part's time and trigger in that file's header.
 25 December 2026 is complete and fully in stories-archive-2026-12-25.md: two entries, moved in two parts through the day, with each part's time and trigger in that file's header.
 26 December 2026 is complete and fully in stories-archive-2026-12-26.md: one entry, moved in one part, with that part's time and trigger in that file's header.
-28 December 2026 so far is in stories-archive-2026-12-28.md: two entries, moved in one part, with that part's time and trigger in that file's header.
 27 December 2026 is complete and fully in stories-archive-2026-12-27.md: four entries, moved in three parts, with each part's time and trigger in that file's header.
+28 December 2026 so far is in stories-archive-2026-12-28.md: five entries, moved in two parts, with each part's time and trigger in that file's header.
 
 ## Standing notes moved 28 December 2026
 
