@@ -8,13 +8,13 @@ December 2026 archives, one line per day (full pointer lines with their part tim
 
 ## 2026-12-28
 
-### 14:35 (28 Dec) — AI scribes lift physician billing by about 3,044 dollars a year each, and patients are getting surprise bills (RECORD, figure VERIFIED, no AI vendor named)
+### 14:35 (28 Dec) — AI scribes lift physician billing by about 3,044 dollars a year each, and patients are getting surprise bills (CANDIDATE, TREND ITEM, figure VERIFIED, no AI vendor named)
 
 - What: the Washington Post's Elisabeth Rosenthal wrote on 26 December about ambient AI scribes, now used by about one-third of doctors, and the surprise bills patients get when a visit is reclassified. Her opening case: Camila Francolin went for an annual wellness exam at a clinic affiliated with Mass General Brigham, mentioned that she and her husband were trying to conceive, and weeks later found she owed over 700 dollars for the appointment, billed as a sick visit. The billing link has a number behind it: a UCSF study in JAMA Network Open published 9 January 2026 found AI scribe adoption was associated with an increase of 1.81 RVUs per week per physician, which its authors translate to 3,044 dollars annually per physician using the 2025 Medicare Physician Fee Schedule, with no evidence of increased claim denials.
 - Numbers: about one-third of doctors using scribes; 3,044 dollars a year per physician; 1.81 RVUs per week; one patient's bill over 700 dollars.
 - Sources (opened and read 28 Dec 2026, 14:32 EET): https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/ (Washington Post, Elisabeth Rosenthal, 26 Dec 2026; paywalled beyond its opening) and https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2843524 (JAMA Network Open, Soleimani and colleagues, 9 Jan 2026).
 - Status: the 3,044 figure is VERIFIED in the study's own discussion. Two limits: the study covers one health system's EHR metadata and voluntary early adopters, which its authors flag as self-selection bias, and the one-third-of-doctors figure is the Post's, which I could not check past the paywall.
-- Why a record and not a candidate: no AI vendor is named, so it is a trend and billing story rather than company or model news. It is worth Main's eye anyway, because the stake for a viewer is a bill.
+- Status as a candidate (Main, 28 Dec 14:33): trend items with a verified figure and a stake the viewer feels in their own wallet are candidates, and the absence of a named vendor does not disqualify one as long as the limits travel with it. Mark them TREND ITEM so the build side can see there is no vendor to name in a title, and keep company and model news as the priority when both are available in the same cycle.
 - Duplicate check: nothing on the channel about AI scribes, medical billing or surprise bills.
 
 ### 12:30 (28 Dec) — A hidden module in Claude Desktop profiled machines on 136 fields; Anthropic calls it an abuse test and says it is off (CANDIDATE, VERIFIED on the company statement, the technical detail unconfirmed)
