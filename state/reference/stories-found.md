@@ -8,6 +8,16 @@ December 2026 archives, one line per day (full pointer lines with their part tim
 
 ## 2026-12-28
 
+### 12:30 (28 Dec) — A hidden module in Claude Desktop profiled machines on 136 fields; Anthropic calls it an abuse test and says it is off (CANDIDATE, VERIFIED on the company statement, the technical detail unconfirmed)
+
+- What: a developer who lost two paid accounts to bans reverse-engineered the Claude Desktop client and found an encrypted device-inspection module, which he calls Umber Finch, that sits on the local drive locked until a signed-in official account triggers it. In an offline test of the Windows build 20.3155.1 the server listed 26 distinct checks, the module made 153 native system calls and produced one report with 136 fields: device identifiers, Windows installation details and TPM keys; CPU, memory, GPU, motherboard and firmware; network interfaces, local IPs, DNS, proxy settings and listening TCP ports; Defender, Secure Boot, BitLocker and third-party security software; keyboard and mouse activity counts, idle time and screen-lock state; virtual machine and cloud characteristics; and Claude Desktop's own install details, loaded modules and debugging flags. The same inspection was reported on the Mac build. Anthropic's Addy Osmani, who works on Claude Code, said in a 27 December post: "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn't read your chats and we've turned off the test. We'll share more about how it works if we decide to make this part of our abuse prevention." Osmani also said he had no part in the change and pushed to have it turned off.
+- Numbers: 136 fields, 153 native calls, 26 checks requested by the server, Windows build 20.3155.1, one researcher's offline test.
+- Sources (opened and read 28 Dec 2026, 12:29 EET): https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/ (Search Engine Journal, Roger Montti, 28 Dec 2026) and https://securityonline.info/claude-desktop-device-check-umber-finch/ (SecurityOnline, Do Son, 28 Dec 2026), with Osmani's statement carried verbatim by both and by the river.
+- Status: VERIFIED on the company statement, which Osmani made publicly and which is quoted the same way across outlets. The technical account is one researcher's reverse engineering and Anthropic has not confirmed the 136 fields, published its own description, or said how many accounts the test ran on.
+- Duplicate check: nothing on the channel about Claude Desktop, device checks or account farms.
+- Hook (15-20s): "A developer took Claude Desktop apart and found a hidden module that checked 136 things about his PC, from TPM keys to keyboard activity. Anthropic says it was a test to catch account farms, that it did not read chats, and that it is now off."
+- Script rule: attribute the field count to the researcher and the intent to Anthropic; do not say Anthropic spied, and do not say it read conversations, because the company denies that and nothing published shows it.
+
 ## 2026-12-27
 
 ## 2026-12-26
