@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:05:18.985535+02:00",
+ "updated": "2026-12-28T18:22:13.053149+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -8,7 +8,7 @@
    "state": "failed",
    "task": "daily report",
    "model": null,
-   "at": "2026-12-28T16:05:18.985535+02:00",
+   "at": "2026-12-28T18:22:13.053149+02:00",
    "preview": ""
   },
   "content": {
@@ -18,7 +18,7 @@
    "state": "failed",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": null,
-   "at": "2026-12-28T16:05:18.985535+02:00",
+   "at": "2026-12-28T18:22:13.053149+02:00",
    "preview": ""
   },
   "qa": {
@@ -29,7 +29,7 @@
    "state": "failed",
    "task": "review",
    "model": null,
-   "at": "2026-12-28T16:05:18.985535+02:00",
+   "at": "2026-12-28T18:22:13.053149+02:00",
    "preview": ""
   }
  }
