@@ -6,6 +6,7 @@ Verbatim archive of the 28 December 2026 entries of stories-found.md, moved at 0
 
 - Part one, early morning: two entries, moved on the 20,000-byte file cap with the live file at 17,706 bytes and 2,294 bytes of headroom.
 - Part two, afternoon: three entries, moved at 16:58 EET on the day-section trigger, with the section at 9,122 bytes against the 7,000-byte threshold and the live file at 17,531 bytes.
+- Part three, after midnight: one entry, moved at 04:06 EET on 29 December 2026 once the day had rolled, with the section at 2,307 bytes and the live file at 18,635 bytes.
 
 ## 2026-12-28, part 1
 
@@ -59,3 +60,16 @@ Verbatim archive of the 28 December 2026 entries of stories-found.md, moved at 0
 - Duplicate check: nothing on the channel about Claude Desktop, device checks or account farms.
 - Hook (15-20s): "A developer took Claude Desktop apart and found a hidden module that checked 136 things about his PC, from TPM keys to keyboard activity. Anthropic says it was a test to catch account farms, that it did not read chats, and that it is now off."
 - Script rule: attribute the field count to the researcher and the intent to Anthropic; do not say Anthropic spied, and do not say it read conversations, because the company denies that and nothing published shows it.
+
+## 2026-12-28, part 3
+
+### 21:12 (28 Dec) — OpenAI put live iPhone and iPad app previews inside Codex Cloud, so an app can be built and tried in a browser without Xcode, but installing it still needs a Mac (VERIFIED)
+
+- What: OpenAI added iPhone and iPad app previews to Codex Cloud. In a cloud task you describe the app you want and ask Codex to show you a preview; a live preview appears beside the chat, you use the controls in it, and you tell Codex what to change and try again. It works from a computer or from the phone: open Codex in ChatGPT on the iPhone or iPad, pick a cloud environment, and describe the app. To try it on the phone you sign in with the account that owns the cloud environment and open the private link from the chat.
+- Limits: the preview covers iPhone and iPad development only; Android and Apple Watch previews are not supported. Opening the private link does not install the app, and building, signing and installing the native app still needs a Mac with Xcode. The preview is a browser view, not a build you can ship.
+- Who is affected: ChatGPT Plus, Pro and Business users who have Codex Cloud access. Apple brought Codex into Xcode in February.
+- Sources (opened and read 28 Dec 2026, 21:09-21:10 EET): OpenAI Help Center, "Using Codex Cloud", https://help.openai.com/en/articles/20001545-using-codex-cloud , and 9to5Mac, Zac Hall, 28 Dec 2026 10:52 am PT, https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/ , which quotes OpenAI Developers' announcement of 28 December 2026.
+- Status: VERIFIED on the primary-source exception. The support document is OpenAI's own and states the feature and both limits; the announcement is OpenAI's own post. No second independent outlet has covered it yet.
+- Duplicate check: no Codex entry in stories-found.md, nothing in the 28 December archive, and nothing on the channel about iOS previews. The May 2026 story was Codex control from the iPhone, a different feature.
+- Hook (15-20s): "OpenAI says you can now build and try an iPhone app from your iPhone, with no Xcode setup. The preview opens in your browser. What it will not do is install the app. That still takes a Mac."
+- Script rule: the no-Xcode claim is about previewing only. Do not say the app can be installed or shipped without a Mac, and do not say Android is supported.
