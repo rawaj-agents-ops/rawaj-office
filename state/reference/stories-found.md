@@ -8,6 +8,17 @@ December 2026 archives, one line per day (full pointer lines with their part tim
 
 ## 2026-12-29
 
+### 05:52 (29 Dec) — Robbyant, the embodied-AI company Ant Group founded a year ago, closed a 6 billion yuan Series A, about US$840 million, from more than 20 investors (VERIFIED)
+
+- What: Robbyant, the Shanghai embodied-intelligence company Ant Group founded in December 2024, said on 29 December that it raised 6 billion yuan in a Series A, which Reuters puts at about US$840 million. More than 20 strategic and financial investors backed the round; the company named none of them and did not disclose a valuation. It says the money goes mainly to its embodied-native foundation models and to speeding up commercial deployment. Its LingBot models adapt to more than 20 robot configurations from 17 manufacturers, its partners include the robot makers Ti5 and Leju Robotics, and the applications it lists are industrial loading and unloading, wire-harness sorting, logistics parcel sorting and everyday services. A smart pharmacy built with Guoda Pharmacy is running; the sorting and industrial work is still at the commercial-testing stage.
+- Numbers: 6 billion yuan, about US$840 million at Reuters' conversion; more than 20 investors; founded December 2024; more than 20 robot configurations from 17 manufacturers; earlier LingBot releases were four open-source models in January, a dataset of 2 million real-world and 1 million rendered RGB-D pairs in March, and six LingBot 2.0 models in July.
+- Sources (opened and read 29 Dec 2026, 05:48 EET): Reuters via CNA, 29 Dec 2026 10:07am SGT, https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536 ; Tech in Asia, 29 Dec 2026, https://www.techinasia.com/news/chinese-robot-ai-startup-robbyant-raises-840m-series ; Unite.AI, 28 Dec 2026, https://www.unite.ai/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models/ .
+- Status: VERIFIED. Two independent outlets plus the company's own statement. One limit on the money: the dollar figure is a conversion, and outlets differ, with Reuters at $840 million and at least one at $898 million, so quote the yuan.
+- Duplicate check: nothing on the channel or in this file about Robbyant, Ant Group robotics or this round.
+- Hook (15-20s): "Ant Group's robot arm just raised 6 billion yuan, about 840 million dollars, from more than 20 investors, to build one brain for every robot."
+- Script rule: quote the round in yuan; the dollar number is a conversion and outlets disagree on it. Do not name investors, because the company did not.
+
+
 ## 2026-12-28
 
 ## 2026-12-27
