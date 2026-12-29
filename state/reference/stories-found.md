@@ -8,6 +8,19 @@ December 2026 archives, one line per day (full pointer lines with their part tim
 
 ## 2026-12-29
 
+### 19:05 (29 Dec) — Sony's PlayStation privacy policy now lets it train AI on users' personal data, and it told players by email at Christmas, nearly three months after the change took effect (VERIFIED)
+
+- What: Sony Interactive Entertainment emailed PlayStation users around 26 December about a "Global Privacy Policy Update" with an effective date of 29 September 2026, which merges the regional policies into one and says Sony has "expanded and clarified" how it may use personal information, including for "AI powered tools and capabilities". The policy itself says: "We may use PI to develop and optimise user interfaces, game performance, or new technologies, including developing and training artificial intelligence and machine learning models." The email says "No action is needed from you for these changes to take effect", and the policy says that continuing to use PlayStation accepts the new terms.
+- Opt-out: the policy lists seven privacy choices for players and none of them covers AI training. In the UK and much of Europe, privacy law gives people a right to object, and Sony takes those requests through a form.
+- What Sony has not said: which data it may use for AI, what kind of AI it wants to build, or whether training has started. The earlier US version of the policy, from March, did not mention AI, and neither did the older UK and Japanese versions.
+- Numbers: effective 29 September 2026; the emails went out around 26 December; seven privacy choices listed; roughly three months between the policy taking effect and users being told.
+- Sources (opened and read 29 Dec 2026, 19:02 EET): The Verge, Jess Weatherbed, 29 Dec 2026 1:57pm UTC, https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training ; The Next Web, 29 Dec 2026 1:53pm GMT, https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out ; Polygon, Michael McWhertor, 28 Dec 2026, https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/ .
+- Status: VERIFIED. Several independent outlets carry it, and both the policy wording and Sony's email are quoted directly rather than paraphrased.
+- Duplicate check: nothing on the channel or in this file about Sony, PlayStation or AI training terms.
+- Hook (15-20s): "PlayStation changed its privacy policy in September so Sony can train AI on your personal data. It told players by email at Christmas, and there is no box to untick."
+- Script rule: say the policy permits AI training and does not say which data, and that Sony has not answered; do not claim it is already training on gameplay recordings or messages, which no source establishes.
+
+
 ### 18:03 (29 Dec) — Anthropic apologised for the Claude device check, saying the code was "broader than it needed to be" and the change should not have shipped that way (VERIFIED on the company statement)
 
 - What: Addy Osmani, who works on Claude Code at Anthropic, posted on X on 29 December: "I want to say that we're sorry. This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were. People have every right to be upset based on the code they found, and the lack of communication from us." He said users should not have to rely on extra tools or scripts to learn how Claude uses their data, that humans at Anthropic decide what ships, that this change should not have gone out the way it did, and that the company is strengthening how it reviews changes before release.
