@@ -8,42 +8,6 @@ December 2026 archives, one line per day (full pointer lines with their part tim
 
 ## 2026-12-29
 
-### 22:08 (29 Dec) — An anonymous researcher has posted an AI-assisted claimed proof of a large part of the Langlands program: 18 million lines of code, and an independent audit has found no errors so far (CANDIDATE, the claim unverified)
-
-- What: an anonymous GitHub user has published what it says is a proof, written in the Lean proof assistant and made with AI help, of Langlands reciprocity for all general linear groups over number fields. The Langlands program, posed by Robert Langlands in the 1960s, is often called the grand unified theory of mathematics: it conjectures a deep correspondence between number theory and automorphic forms. Proving it for every general linear group would be far beyond anything shown so far, and Andrew Wiles proved Fermat's last theorem in 1995 by resolving one small thread of the same bundle. MIT mathematician Andrew Sutherland is auditing the work, using AI to help check it; he has found no errors so far and the review is not finished.
-- Who is behind it: nobody has claimed authorship, no AI company has been identified as involved, and which model did the work is unknown. Neither the poster nor any company has commented.
-- Numbers: 18 million lines of code; nearly 100 gigabytes of data; a 269-character README; a proof claimed for all general linear groups.
-- Sources (opened and read 29 Dec 2026, 22:05 EET): Scientific American, Joseph Howlett, 29 Dec 2026, https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/ ; The Decoder, Matthias Bastian, 29 Dec 2026, https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/ .
-- Status: CANDIDATE and UNVERIFIED as a result. Nobody has checked the proof to completion, the author is anonymous, and which AI made it is unknown. A caution to keep: the November Riemann hypothesis claim that circulates alongside this episode is a claim, not an accepted result, and the entry does not treat it as one.
-- Duplicate check: nothing on the channel or in this file about the Langlands program. Earlier mathematics claims on the channel, the November claims and the Poincare conjecture claim, are separate and were never published.
-- Hook (15-20s): "Someone anonymous just posted 18 million lines of proof that they say solves a huge chunk of the Langlands program, maths' grand unified theory, with AI doing the heavy lifting. Mathematicians are checking it now and so far they have found no errors."
-- Script rule: say claimed and under audit. Do not name the author, do not say Anthropic or OpenAI built it, and do not say the Riemann hypothesis has been proved.
-
-
-### 19:05 (29 Dec) — Sony's PlayStation privacy policy now lets it train AI on users' personal data, and it told players by email at Christmas, nearly three months after the change took effect (VERIFIED)
-
-- What: Sony Interactive Entertainment emailed PlayStation users around 26 December about a "Global Privacy Policy Update" with an effective date of 29 September 2026, which merges the regional policies into one and says Sony has "expanded and clarified" how it may use personal information, including for "AI powered tools and capabilities". The policy itself says: "We may use PI to develop and optimise user interfaces, game performance, or new technologies, including developing and training artificial intelligence and machine learning models." The email says "No action is needed from you for these changes to take effect", and the policy says that continuing to use PlayStation accepts the new terms.
-- Opt-out: the policy lists seven privacy choices for players and none of them covers AI training. In the UK and much of Europe, privacy law gives people a right to object, and Sony takes those requests through a form.
-- What Sony has not said: which data it may use for AI, what kind of AI it wants to build, or whether training has started. The earlier US version of the policy, from March, did not mention AI, and neither did the older UK and Japanese versions.
-- Numbers: effective 29 September 2026; the emails went out around 26 December; seven privacy choices listed; roughly three months between the policy taking effect and users being told.
-- Sources (opened and read 29 Dec 2026, 19:02 EET): The Verge, Jess Weatherbed, 29 Dec 2026 1:57pm UTC, https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training ; The Next Web, 29 Dec 2026 1:53pm GMT, https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out ; Polygon, Michael McWhertor, 28 Dec 2026, https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/ .
-- Status: VERIFIED. Several independent outlets carry it, and both the policy wording and Sony's email are quoted directly rather than paraphrased.
-- Duplicate check: nothing on the channel or in this file about Sony, PlayStation or AI training terms.
-- Hook (15-20s): "PlayStation changed its privacy policy in September so Sony can train AI on your personal data. It told players by email at Christmas, and there is no box to untick."
-- Script rule: say the policy permits AI training and does not say which data, and that Sony has not answered; do not claim it is already training on gameplay recordings or messages, which no source establishes.
-
-
-### 18:03 (29 Dec) — Anthropic apologised for the Claude device check, saying the code was "broader than it needed to be" and the change should not have shipped that way (VERIFIED on the company statement)
-
-- What: Addy Osmani, who works on Claude Code at Anthropic, posted on X on 29 December: "I want to say that we're sorry. This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were. People have every right to be upset based on the code they found, and the lack of communication from us." He said users should not have to rely on extra tools or scripts to learn how Claude uses their data, that humans at Anthropic decide what ships, that this change should not have gone out the way it did, and that the company is strengthening how it reviews changes before release.
-- The same reporting adds: the data collected is being deleted except where the law requires keeping it, a software update will remove the inactive code, and the mobile apps ran similar checks. Still unanswered: what the phone apps collected and from how many people, which Anthropic has not said.
-- Sources (opened and read 29 Dec 2026, 18:01 EET): Osmani's post of 29 December, quoted verbatim by NDTV, https://www.ndtv.com/artificial-intelligence/were-sorry-claude-engineer-apologises-for-checking-users-devices-12524978 ; The Decoder, Matthias Bastian, 29 Dec 2026, https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/ .
-- Status: VERIFIED on the company statement, which Osmani made publicly in his own words. The scope figures and the deletion remain Anthropic's own account.
-- Duplicate check: this continues the Claude device-check thread already logged today, at 12:30 on 28 December, at 03:52 as a "New:" entry on the scope and the mobile apps, and those entries the build agent has now archived. The apology is the new element here; a Short should stay on the earlier entry and use this only if it wants the apology line.
-- Hook (15-20s): "Anthropic has apologised for the hidden device check inside Claude, saying the code was broader than it needed to be and that users had every right to be upset."
-- Script rule: the apology is Anthropic's own words and can be quoted; do not present it as an admission that data was misused, and keep the still-unanswered mobile question attached.
-
-
 ## 2026-12-28
 
 ## 2026-12-27
