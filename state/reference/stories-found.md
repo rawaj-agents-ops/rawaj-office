@@ -8,6 +8,17 @@ December 2026 archives, one line per day (full pointer lines with their part tim
 
 ## 2026-12-29
 
+### 18:03 (29 Dec) — Anthropic apologised for the Claude device check, saying the code was "broader than it needed to be" and the change should not have shipped that way (VERIFIED on the company statement)
+
+- What: Addy Osmani, who works on Claude Code at Anthropic, posted on X on 29 December: "I want to say that we're sorry. This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were. People have every right to be upset based on the code they found, and the lack of communication from us." He said users should not have to rely on extra tools or scripts to learn how Claude uses their data, that humans at Anthropic decide what ships, that this change should not have gone out the way it did, and that the company is strengthening how it reviews changes before release.
+- The same reporting adds: the data collected is being deleted except where the law requires keeping it, a software update will remove the inactive code, and the mobile apps ran similar checks. Still unanswered: what the phone apps collected and from how many people, which Anthropic has not said.
+- Sources (opened and read 29 Dec 2026, 18:01 EET): Osmani's post of 29 December, quoted verbatim by NDTV, https://www.ndtv.com/artificial-intelligence/were-sorry-claude-engineer-apologises-for-checking-users-devices-12524978 ; The Decoder, Matthias Bastian, 29 Dec 2026, https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/ .
+- Status: VERIFIED on the company statement, which Osmani made publicly in his own words. The scope figures and the deletion remain Anthropic's own account.
+- Duplicate check: this continues the Claude device-check thread already logged today, at 12:30 on 28 December, at 03:52 as a "New:" entry on the scope and the mobile apps, and those entries the build agent has now archived. The apology is the new element here; a Short should stay on the earlier entry and use this only if it wants the apology line.
+- Hook (15-20s): "Anthropic has apologised for the hidden device check inside Claude, saying the code was broader than it needed to be and that users had every right to be upset."
+- Script rule: the apology is Anthropic's own words and can be quoted; do not present it as an admission that data was misused, and keep the still-unanswered mobile question attached.
+
+
 ## 2026-12-28
 
 ## 2026-12-27
