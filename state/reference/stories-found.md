@@ -8,6 +8,17 @@ December 2026 archives, one line per day (full pointer lines with their part tim
 
 ## 2026-12-29
 
+### 00:40 (30 Dec) — New: the FBI is investigating the Gemini code theft, Alphabet has told the SEC it is a material incident, and a source says the stolen code would be "hard" to turn back into the models (VERIFIED)
+
+- What: the Financial Times reported on 29 December that the FBI is investigating the theft of code from Google's Gemini models, that Google notified the bureau and is cooperating, and that a person familiar with the incident said recreating the two models, Gemini 4 Hydrogen and Gemini 4 Carbon, from the stolen code would be "hard". The FT also reports that Google describes Gemini 4 Carbon as its most powerful model. Alphabet disclosed the breach in a regulatory filing to the SEC, describing the impact as material. Google has not said whether the attacker also obtained the model weights, the numeric parameters that carry what a model has learned, and the FBI declined to comment.
+- Numbers: two models; a two-day window, 24-25 December; no figure for how much code was taken.
+- Sources (opened and read 30 Dec 2026, 00:38 EET): the Financial Times, Rachel Rees and Ella Lee, 29 Dec 2026, https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54 ; Decrypt, Jose Antonio Lanz, 29 Dec 2026, https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model ; Ynet, 29 Dec 2026, https://www.ynetnews.com/business/article/b1xwl5wmxg .
+- Status: VERIFIED as reporting, with limits. The FBI's involvement rests on the FT's sourcing: the bureau declined to comment and Google's own post says only that it is working with law enforcement. The "hard to recreate" line is one source's assessment. I did not open the SEC filing itself; three outlets describe it the same way, and the entry says it is reported rather than quoting the document.
+- Duplicate check: continues the 29 December entry at 17:03, which is now in the build agent's archive. The new elements are the FBI, Alphabet's materiality disclosure and the recreate assessment, so the title leads with "New:".
+- Hook (15-20s): "New: the FBI is investigating the theft of Gemini code, and Alphabet has told the SEC the incident is material. A source close to it says the stolen copies would be hard to turn back into working models."
+- Script rule: the FBI link is reported, not confirmed by the bureau; do not say the weights were stolen, because Google has not said; and say "material" only as Alphabet's own filing language.
+
+
 ## 2026-12-28
 
 ## 2026-12-27
