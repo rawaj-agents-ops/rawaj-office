@@ -8,6 +8,17 @@ December 2026 archives, one line per day (full pointer lines with their part tim
 
 ## 2026-12-30
 
+### 15:54 (30 Dec) — NRG signs a 15-year deal to power an unnamed AI hyperscaler from a $3.2B Texas gas plant (VERIFIED: NRG release, CNBC, Reuters)
+
+- What: NRG Energy said on 30 December that it signed a long-term power purchase agreement with "a leading, investment-grade global cloud and AI hyperscaler" for about 1 GW of new data center load. NRG will develop, own and operate a co-located 1.2 GW natural gas plant near Donie, Texas, with the spare 200 MW available to the ERCOT grid. The customer is not named, and NRG says it is in talks with the same customer for another 2.4 GW at a separate Texas site. The first unit is due in late 2029, with full contracted capacity in early 2030.
+- Why it matters: this is the shape AI buildouts are taking, with the compute buyer contracting new generation directly instead of waiting for the grid to catch up. It is the first project under NRG's Bring Your Own Power strategy, and the 15-year term is what makes the plant financeable.
+- Numbers: $3.2B project cost. About 1 GW contracted against a 1.2 GW plant, so 200 MW goes to the grid. NRG expects about $500M a year in adjusted EBITDA and $375M in free cash flow once fully running, and it reiterated a $3B buyback across 2026 and 2027. The shares rose 2.6% in premarket trading.
+- Sources (opened and read 30 Dec 2026, 15:54 EET): NRG press release, 30 Dec 2026, https://www.nrg.com/en/about/newsroom/2026/46251 ; CNBC, 30 Dec 2026, https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html ; Reuters as carried by Techmeme, https://www.techmeme.com/261230/p21 .
+- Status: VERIFIED for the deal, the capacity and the timeline, from NRG's own release plus CNBC and Reuters. The $3.2B figure is CNBC's and Reuters', not in the part of the release I read. The customer is unnamed in every source, and "cloud and AI hyperscaler" is the company's own description.
+- Duplicate check: nothing on the channel or in this file about NRG, data center power deals or Texas generation.
+- Hook (15-20s): "NRG signed a 15-year deal to supply about a gigawatt of power to an AI cloud company it will not name, and it is building a 3.2 billion dollar gas plant in Texas to do it. First power arrives in late 2029."
+- Script rule: do not guess the customer. Say "an unnamed cloud and AI hyperscaler" and keep it to the company's own words. Keep 1.2 GW, the plant, apart from 1 GW, the contracted load.
+
 ## 2026-12-29
 
 ## 2026-12-28
