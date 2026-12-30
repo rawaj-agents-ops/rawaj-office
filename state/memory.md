@@ -1,7 +1,4 @@
-he Telegram report (log says telegram sent: True) but its Save state push was rejected because main had moved during the run; the lost state (sent marker, status.json, this line) was restored by hand and the workflow now runs git pull --rebase origin main before git push, with no flag that hides a rebase conflict.
-
-## 2026-12-12
-QA flagged: none. Summary: ملخص النهارده: اشتغلنا على سكربتين — GPT-6.3 Astra (العنصر الرئيسي d77) وشركة أوبن أيه أي في الصين مع تأجيل الهاردوير — لكن QA ما تشتغلش لأن الموديلات المجانية فشلت قبل المراجعة، فمفيش تدقيق حقائق النهارده.
+PT-6.3 Astra (العنصر الرئيسي d77) وشركة أوبن أيه أي في الصين مع تأجيل الهاردوير — لكن QA ما تشتغلش لأن الموديلات المجانية فشلت قبل المراجعة، فمفيش تدقيق حقائق النهارده.
 
 الأخبار اللي اشتغلنا عليها النهارده:
 ITEM 1 — OpenAI releases GPT-6.3 Astra (d77): https://openai.com/index/introducing-gpt-6-3-astra/ + https
@@ -71,3 +68,9 @@ QA flagged: none. Summary:
 
 ## 2026-12-28
 QA flagged: none. Summary: 
+
+## 2026-12-30
+QA flagged: content. Summary: ملخص النهاردة: اشتغلنا على خبر واحد بس (مشروع فيلوم لميتا)، يوسف كتب السكربت ومريم لاقت خطأ في الهوك وعملتله FIX، فالسكربت محتاج تعديل قبل النشر.
+
+الأخبار اللي اشتغلنا عليها النهارده:
+- ITEM 1: ميتا اشترت كتب بكميات ضخمة، قطعت ضهرها وسكنتها لتدريب نماذج Muse Spark — المصدر: Politico + مستندات محكمة Entrepreneur Media v. Meta (مرفق في news_input.md)

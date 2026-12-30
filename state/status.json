@@ -1,24 +1,38 @@
 {
- "updated": "2026-12-29T22:16:59.614552+02:00",
- "news": "missing",
+ "updated": "2026-12-30T14:43:48.332169+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
    "title": "Editor-in-Chief",
    "name": "Manager",
-   "state": "skipped",
-   "task": "no news input today",
-   "model": null,
-   "at": "2026-12-29T00:51:05.798131+02:00",
-   "preview": "no news input"
+   "state": "done",
+   "task": "daily report",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "at": "2026-12-30T14:43:48.332169+02:00",
+   "preview": "ملخص النهاردة: اشتغلنا على خبر واحد بس (مشروع فيلوم لميتا)، يوسف كتب السكربت ومريم لاقت خطأ في الهوك وعملتله FIX، فالسكربت محتاج تعديل قبل ا"
   },
   "content": {
+   "person": "Yousef",
+   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-29T22:16:59.614552+02:00",
-   "preview": "# Midday Script — Option B (different angle from morning)  **Story used:** ITEM 1 — Meta Project Vellum (books scanned for Muse Spark)   **T"
+   "at": "2026-12-30T14:43:48.332169+02:00",
+   "preview": "# سكريبت اليوم — مشروع \"فيلوم\" لميتا **الطول المستهدف:** 35 ثانية   **اللغة:** عامية مصرية   **المصدر الوحيد:** ITEM 1 (بوليتيكو + مستندات ا"
+  },
+  "qa": {
+   "flagged": [
+    "content"
+   ],
+   "person": "Mariam",
+   "title": "QA & Fact-Check Lead",
+   "name": "QA",
+   "state": "done",
+   "task": "review",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "at": "2026-12-30T14:43:48.332169+02:00",
+   "preview": "content FIX — السطر في الهوك \"ميتا قطعت ضهر ٢٠ مليون كتاب\" يُقدِّم الخطة كتنفيذ فعلي، بينما ITEM 1 تقول \"up to 20 million books within month"
   }
  }
 }
