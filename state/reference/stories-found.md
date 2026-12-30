@@ -8,6 +8,17 @@ December 2026 archives, one line per day (full pointer lines with their part tim
 
 ## 2026-12-30
 
+### 11:50 (30 Dec) — SK hynix to buy €6.53B of ASML DUV lithography scanners, delivered through 2028 (VERIFIED: regulatory filing, Reuters, Seoul Economic Daily)
+
+- What: SK hynix's board resolved on 30 December to buy deep ultraviolet (DUV) lithography scanners from ASML for €6.53 billion (KRW 9.31 trillion), the company said in a regulatory filing. The tools arrive one by one over about two years, with final delivery by 31 December 2028, and SK hynix pays as each machine is received. The price covers the new machines plus installation and modification.
+- Why it matters: DUV scanners print most of the layers in a memory chip, while ASML's EUV tools handle the finest ones. This is SK hynix's second large ASML order this year, after March's KRW 11.95 trillion EUV contract, and it shows a memory maker still adding capacity into 2028 rather than trimming.
+- Numbers: €6.53B, or KRW 9,313,477,800,000, which Reuters converts to about $6.94B. That is 5.3% of SK hynix's consolidated total assets of KRW 176.1T at end-2025, and the won figure uses the 29 December Hana Bank rate of KRW 1,426.26 per euro, so it moves with the exchange rate. With March's EUV order, 2026 lithography commitments total about KRW 21.26T. SK hynix did not disclose how many machines; Seoul Economic Daily quotes an industry official estimating 80 to 100 units.
+- Sources (opened and read 30 Dec 2026, 11:50 EET): Reuters via CNA, 30 Dec 2026, https://www.channelnewsasia.com/business/south-koreas-sk-hynix-buy-duv-scanners-asml-69-billion-6742796 ; Seoul Economic Daily, 30 Dec 2026 17:32 KST, https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools ; VLSI Korea, 30 Dec 2026, https://www.vlsi.kr/en/skhynix-asml-duv-scanner-9-3-trillion-en/ ; StockAnalysis summary of the filing, 30 Dec 2026, https://stockanalysis.com/news/sk-hynix-asml-duv-scanner-order/ .
+- Status: VERIFIED for the contract, the amount and the delivery window: the company's own regulatory filing, plus Reuters and Seoul Economic Daily reporting it independently. The 80-100 machine figure is an industry official's estimate, not the company's.
+- Duplicate check: nothing on the channel or in this file about SK hynix, ASML, DUV or lithography orders.
+- Hook (15-20s): "SK hynix just ordered 6.5 billion euros of ASML chipmaking machines, its second big order this year, with delivery running to the end of 2028. The filing gives the price but not how many machines."
+- Script rule: say €6.53 billion and note the won figure moves with the exchange rate the filing used. Keep the machine count out, or attribute it to the industry estimate. This is memory production capacity, not an AI chip order.
+
 ### 09:18 (30 Dec) — Reuters: Google expects its AI chip output at foundries like TSMC to roughly match Nvidia's in 2027 (PARTLY, single outlet with two unnamed sources, Google declined to comment)
 
 - What: Reuters reported on 30 December, citing two people familiar with the plan, that Google expects its TPU production at contract chipmakers such as TSMC to roughly match Nvidia's AI GPU output in 2027, as Nvidia's customers become more open to rivals. Reuters published no unit counts, and Google declined to comment. Every outlet carrying the story is repeating Reuters.
