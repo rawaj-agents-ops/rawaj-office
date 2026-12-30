@@ -6,6 +6,19 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 December 2026 archives, one line per day (full pointer lines with their part times and triggers are in stories-notes-archive-2026-12.md): 7-9 December in stories-archive-2026-12-07-09.md; 10 in -12-10.md; 11 in -12-11.md; 12 in -12-12.md; 14 in -12-14.md; 15 in -12-15.md; 16 in -12-16.md; 17 in -12-17-am.md and -12-17-pm.md; 18 in -12-18.md; 19 in -12-19.md; 20 in -12-20.md; 21 in -12-21.md; 22 in -12-22.md; 23 in -12-23.md; 24 in -12-24.md; 25 in -12-25.md; 26 in -12-26.md; 27 in -12-27.md; 28 in -12-28.md. Older standing notes are in stories-notes-archive-2026-12.md.
 
+## 2026-12-30
+
+### 09:18 (30 Dec) — Reuters: Google expects its AI chip output at foundries like TSMC to roughly match Nvidia's in 2027 (PARTLY, single outlet with two unnamed sources, Google declined to comment)
+
+- What: Reuters reported on 30 December, citing two people familiar with the plan, that Google expects its TPU production at contract chipmakers such as TSMC to roughly match Nvidia's AI GPU output in 2027, as Nvidia's customers become more open to rivals. Reuters published no unit counts, and Google declined to comment. Every outlet carrying the story is repeating Reuters.
+- Why it matters: Google's TPUs are its in-house AI chips and Nvidia's GPUs still dominate AI training and inference. If the volumes really converge, it is the clearest sign so far that Nvidia's largest customers are turning into its competitors, and that the constraint on AI compute is shifting from demand to who can get wafers.
+- Numbers: 2027; no unit counts were published, so the claim cannot be sized.
+- Sources (opened and read 30 Dec 2026, 09:17 EET): Reuters as carried by Techmeme, https://www.techmeme.com/261230/p7 ; TrendForce, 30 Dec 2026, https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/ ; Chosunbiz, 30 Dec 2026, https://biz.chosun.com/en/en-it/2026/12/30/RO5S4D7JIFDDFH7RHUOVNW4LU4/ .
+- Status: PARTLY. One outlet's sourcing, two unnamed people, no numbers, and the company declined to comment. Nothing here is a Google announcement, and the "roughly match" wording is Reuters', not a measured figure.
+- Duplicate check: nothing on the channel or in this file about TPU volumes, TSMC capacity or Nvidia's competitive position.
+- Hook (15-20s): "Google expects to make about as many AI chips as Nvidia next year, according to Reuters. No numbers, and Google will not comment, but it is the clearest sign yet that Nvidia's biggest customers are becoming its rivals."
+- Script rule: say "roughly match", attribute to Reuters' sources, and note Google declined to comment. Do not present it as a Google announcement and do not invent a unit count.
+
 ## 2026-12-29
 
 ## 2026-12-28
