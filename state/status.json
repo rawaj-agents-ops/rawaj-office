@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:49:10.920937+02:00",
+ "updated": "2026-12-31T14:58:48.816045+02:00",
  "agents": {
   "manager": {
    "person": "Omar",
@@ -8,29 +8,29 @@
    "state": "done",
    "task": "daily report",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-30T14:43:48.332169+02:00",
-   "preview": "ملخص النهاردة: اشتغلنا على خبر واحد بس (مشروع فيلوم لميتا)، يوسف كتب السكربت ومريم لاقت خطأ في الهوك وعملتله FIX، فالسكربت محتاج تعديل قبل ا"
+   "at": "2026-12-31T14:58:48.816045+02:00",
+   "preview": "ملخص اليوم: اشتغلنا على خبر واحد بس (ميتا تشتري كتب وتقطع ضهرها للتدريب) ويوسف جهز السكربت، ومريم ما قدرتش تعمل QA لأن الموديلات المجانية وق"
   },
   "content": {
+   "person": "Yousef",
+   "title": "Short-Video Script Writer",
    "name": "Script",
    "state": "done",
    "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-30T21:49:10.920937+02:00",
-   "preview": "# سكريبت مُعدَّل — مشروع \"فيلوم\" لميتا   **الطول المستهدف:** 35 ثانية   **اللغة:** عامية مصرية   **المصدر الوحيد:** ITEM 1 (بوليتيكو + مستند"
+   "at": "2026-12-31T14:58:48.816045+02:00",
+   "preview": "# سكريبت اليوم — ٣١ ديسمبر ٢٠٢٦  ## سكريبت ١: ميتا تشتري كتب بالجملة وتقطع ضهرها للتدريب  **المصدر:** ITEM 1 — Politico + مستندات محكمة *Ent"
   },
   "qa": {
-   "flagged": [
-    "content"
-   ],
+   "flagged": [],
    "person": "Mariam",
    "title": "QA & Fact-Check Lead",
    "name": "QA",
-   "state": "done",
+   "state": "failed",
    "task": "review",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2026-12-30T14:43:48.332169+02:00",
-   "preview": "content FIX — السطر في الهوك \"ميتا قطعت ضهر ٢٠ مليون كتاب\" يُقدِّم الخطة كتنفيذ فعلي، بينما ITEM 1 تقول \"up to 20 million books within month"
+   "model": null,
+   "at": "2026-12-31T14:58:48.816045+02:00",
+   "preview": ""
   }
  }
 }
