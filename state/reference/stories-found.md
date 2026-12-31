@@ -8,6 +8,28 @@ December 2026 archives, one line per day (full pointer lines with their part tim
 
 ## 2026-12-31
 
+### 21:30 (31 Dec) — ChatGPT's desktop app sent local code to OpenAI with analytics off; OpenAI calls it a June bug and says the data is being deleted (VERIFIED: reproduction plus OpenAI's own statements)
+
+- What: Mooth, a security firm, reported on 31 December that ChatGPT Desktop 26.1218.102019 on macOS, with all model-training toggles off and `[analytics] enabled = false` in `~/.codex/config.toml`, still sent an event called `codex_turn_diff_event` to chatgpt.com carrying up to 1 MiB of plaintext local workspace diffs, after the user typed only "hi". They confirmed it by reverse-engineering the Electron bundles and intercepting HTTPS inside an isolated virtual machine; in their test three synthetic files, including .env.local, went out and the server answered HTTP 200. Two issues on OpenAI's own codex repository reported the same behaviour. OpenAI's Tibo (@thsottiaux) then said a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and that the related feature has been disabled.
+- Why it matters: these were the two switches a developer would use to keep proprietary code off OpenAI's servers, and both failed at once. OpenAI says the data was stored without processing, is being deleted with deletion finished today, and that it cannot tell affected users what was collected because it will not keep the record. Anyone who worked in a private repository on the desktop app since June has no way to find out what went.
+- Numbers: up to 1 MiB (1,048,576 bytes) of plaintext diffs per turn; the bug dates from June 2026; OpenAI says it learned of the issue a couple of hours before, after 7:30am on 31 December.
+- Sources (opened and read 31 Dec 2026, 21:30 EET): Mooth's report with the reproduction, https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass ; OpenAI codex issues https://github.com/openai/codex/issues/71902 and https://github.com/openai/codex/issues/71941 ; Techmeme's entry quoting OpenAI's reply, https://www.techmeme.com/261231/p16 ; Tibo's posts as mirrored, https://tiboreset.com/X-posts .
+- Status: VERIFIED that the app sent these events, from a documented reproduction plus bug reports on OpenAI's own repository, and VERIFIED that OpenAI acknowledges it as a bug in its own words. NOT established: how many users or repositories were affected, and what exactly was collected, which OpenAI says it will not disclose because it is deleting the data.
+- Duplicate check: the channel has no item on the ChatGPT desktop app or Codex telemetry. The nearest is today's separate Sift finding about Claude Desktop, a different company and a different mechanism.
+- Hook (15-20s): "A security firm found ChatGPT's desktop app was sending your uncommitted code to OpenAI even with analytics and training turned off. OpenAI says it was a bug from June, that the feature is off, and that the data is being deleted today."
+- Script rule: say OpenAI acknowledged the bug and is deleting the data, and that it will not say who was affected. Do not claim the code was used for training; OpenAI says it was stored without processing.
+
+### 21:27 (31 Dec) — River AI releases River-1-Base, a 2.66-trillion-parameter open-weight model it says beats models trained on far more compute (VERIFIED release; the performance claims are River's own)
+
+- What: River AI released River-1-Base, an open-weight model with 2.66 trillion total parameters that activate 52.8 billion per token, a native 1M-token context, and weights on Hugging Face under the River Open Model License, which permits commercial use and fine-tuning. River says a team of four built it end to end in about 60 days on Nvidia GB300 GPUs.
+- Why it matters: the pitch is efficiency, not size. River says the model outperforms base and post-trained models built with 2 to 10 times more pretraining compute, and if that holds up under independent testing it undercuts the assumption that a competitive model needs a frontier-scale budget. Igor Babuschkin, a co-founder of xAI, is linked to the company, which puts another well-known name behind open weights.
+- Numbers: 2.66T total and 52.8B active parameters, about 50x sparsity, 1,536 experts per layer; 15.42T training tokens; 4.88e24 FLOPs; 2,304 GB300s at 57.3% sustained MFU; about 60 days with a team of four. Cryptobriefing estimates the compute bill at about $7.5M, which is its own figure, not River's.
+- Sources (opened and read 31 Dec 2026, 21:27 EET): River's launch post, https://river.ai/river-1-base ; Cryptobriefing, 31 Dec 2026, https://cryptobriefing.com/river-ai-releases-river-1-base-open-model/ .
+- Status: VERIFIED that the model was released with those specifications, from River's own post. The performance comparison is River's claim, measured on its own private eval set, and no independent benchmark has been published yet. The $7.5M compute figure is Cryptobriefing's estimate.
+- Duplicate check: the channel has model releases, but nothing about River AI or River-1-Base.
+- Hook (15-20s): "A four-person team says it trained a 2.66-trillion-parameter open model in sixty days for about 7.5 million dollars, and that it beats models built with far bigger budgets. The numbers are theirs, and nobody has checked them yet."
+- Script rule: every performance claim is River's, on its own eval set, so say "River says". Do not present the $7.5M as River's own cost disclosure; it is an outside estimate.
+
 ## 2026-12-30
 
 ## 2026-12-29
