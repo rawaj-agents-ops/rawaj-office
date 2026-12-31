@@ -6,6 +6,19 @@ Newest first. One entry per story: when I found it, what it is, where it is, and
 
 December 2026 archives, one line per day (full pointer lines with their part times and triggers are in stories-notes-archive-2026-12.md): 7-9 December in stories-archive-2026-12-07-09.md; 10 in -12-10.md; 11 in -12-11.md; 12 in -12-12.md; 14 in -12-14.md; 15 in -12-15.md; 16 in -12-16.md; 17 in -12-17-am.md and -12-17-pm.md; 18 in -12-18.md; 19 in -12-19.md; 20 in -12-20.md; 21 in -12-21.md; 22 in -12-22.md; 23 in -12-23.md; 24 in -12-24.md; 25 in -12-25.md; 26 in -12-26.md; 27 in -12-27.md; 28 in -12-28.md. Older standing notes are in stories-notes-archive-2026-12.md.
 
+## 2026-12-31
+
+### 04:38 (31 Dec) — Amodei: Anthropic is making security its top priority, shifting capabilities staff to defence, and backs tying compute to security milestones (VERIFIED as Anthropic's own position; post went up on 30 December US time)
+
+- What: Dario Amodei posted on X on 30 December, US time, that Anthropic is making security its top priority in the new year. He wrote that the company has spent the last few months reallocating "some of our best capabilities staff to security", that it will increase that prioritisation further in January, and that Anthropic was not compromised in this week's attacks, while warning that luck plays a part: "who resists an attack and who falls prey to one can involve a lot of luck". He added that "having a lead is pointless if IP and models can simply be stolen", that the right response is to ramp up security investment "even if it slows down model development", and that the whole industry needs a "Race to the Top on security". He said Anthropic is "broadly supportive of legislation which ties" research compute to security milestones.
+- Why it matters: this is a frontier lab's CEO proposing a speed limit on his own industry, in the same week Google disclosed the theft of Gemini 4 model code and Reuters reported that Anthropic foiled similar break-in attempts. It is a company position rather than a government one, and the ask is aimed at other labs as much as at lawmakers.
+- Numbers: none. No budget, headcount or date beyond "January".
+- Sources (opened and read 31 Dec 2026, 04:38 EET): Amodei's post quoted at length by BusinessToday, 31 Dec 2026, https://www.businesstoday.in/technology/story/having-a-lead-is-pointless-if-models-can-be-stolen-anthropic-ceo-calls-for-ai-security-overhaul-576517-2026-12-31 ; Cryptobriefing, 30 Dec 2026, https://cryptobriefing.com/anthropic-amodei-backs-ai-compute-security-law/ .
+- Status: VERIFIED as Anthropic's own stated position, from the CEO's post quoted verbatim. The staff moves and the claim that Anthropic avoided compromise are the company's own and are not independently confirmed. The legislation he backs is a position, not a bill in this reporting.
+- Duplicate check: nothing on the channel or in this file about Anthropic's security priorities. Related but separate: the 21:31 entry on Reuters' foiled-break-in report, and the 00:40 entry on Google's code theft.
+- Hook (15-20s): "Anthropic's CEO says security is now the company's top priority, even if that slows its models down, and he wants rules tying how much computing power a lab gets to whether it can keep hackers out."
+- Script rule: quote him rather than paraphrasing the legislation as law, because it is a position. Keep "this week's attacks" as his description, and never say Anthropic was breached.
+
 ## 2026-12-30
 
 ## 2026-12-29
