@@ -8,6 +8,28 @@ December 2026 archives, one line per day (full pointer lines with their part tim
 
 ## 2026-12-31
 
+### 23:35 (31 Dec) — REGULATORY ENTRY, not a script candidate: the FAA finalizes an agreement giving the US government a warrant for up to 10% of Air Space Intelligence (PARTLY: the WSJ's reporting as re-carried by Reuters)
+
+- What: The Wall Street Journal reported on 31 December, in a story Reuters re-carried, that the FAA has finalized an agreement allowing the US government to acquire up to a 10% stake in Air Space Intelligence, the startup behind an AI tool used to help manage air traffic, and that the FAA was expected to announce it as soon as Thursday. The instrument is a warrant, so the agreement gives the government the right to buy shares rather than transferring ownership now. Air Space Intelligence won an $875M FAA contract in June and was valued at $3B in September, per the same reporting. Politico reported in October that the FAA was seeking an ownership stake.
+- Why it matters: it is the second time this month a US agency has taken an equity position in a company it contracts with, and it ties the government's role as customer to its role as shareholder in AI infrastructure it depends on. That is a governance question, not a product one, which is why this sits in the archive as a regulatory entry rather than on the candidate list.
+- Numbers: up to 10% of the company; the $875M contract from June; the $3B valuation from September. The stake is a warrant, not a completed purchase, and no price for it has been reported.
+- Sources (opened and read 31 Dec 2026, 23:35 EET): Reuters re-carrying the WSJ report, https://www.aol.com/articles/faa-finalizes-deal-potential-10-191733000.html ; Techmeme's entry summarising the WSJ, https://www.techmeme.com/261231/p17 ; Politico's October report, https://www.politico.com/news/2026/10/15/faa-stake-ai-company-01121671 .
+- Status: PARTLY. One outlet's reporting, re-carried by Reuters without independent sourcing, with no FAA announcement read and no company statement. The warrant, the 10%, the $875M and the $3B all come from the WSJ report as summarised.
+- Duplicate check: nothing on the channel or in the file about Air Space Intelligence, the FAA or government equity stakes in AI contractors.
+- Hook: none. This is not a script candidate.
+- Script rule: none. If it is ever used, it needs the FAA's own announcement and a second outlet with its own sourcing first.
+
+### 23:34 (31 Dec) — REGULATORY ENTRY, not a script candidate: the FCC authorizes Starcloud to run up to 88,000 satellites as orbital data centres (VERIFIED on the FCC's own order; the Nvidia link is Bloomberg's)
+
+- What: The FCC's Space Bureau adopted a Report and Order on 31 December, DA-26-1400, authorizing Starcloud, Inc. to operate up to 88,000 satellites as orbital data centres. Starcloud is based in Redmond, Washington, and its chief executive, Philip Johnston, thanked the FCC chairman publicly. The order follows November's authorization for SpaceX to build a constellation of up to a million orbital data centres for its Starmind network. The FCC said it denied petitions asking it to impose environmental conditions it is not authorized to apply under its rules.
+- Why it matters: orbital data centres are pitched as a way around the constraints on ground sites, power, land and water for cooling, and the commission is now clearing them at a scale that raises questions about orbital traffic and astronomy. The American Astronomical Society said last month it was disheartened by the SpaceX approval. This is a licensing decision, not a company product event, which is why it sits in the archive rather than on the candidate list.
+- Numbers: 88,000 satellites authorized for Starcloud; up to 1 million for SpaceX in November. No launch schedule, cost or customer was in the material read.
+- Sources (opened and read 31 Dec 2026, 23:34 EET): the FCC's Report and Order notice, https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space ; GeekWire, 31 Dec 2026, https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/ ; Al Jazeera, 31 Dec 2026, https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space ; Bloomberg as summarised by Techmeme, https://www.techmeme.com/river .
+- Status: VERIFIED for the authorization and the 88,000 figure, from the FCC's own order and two outlets. The Nvidia investment is Bloomberg's characterization, which I did not read at source, so it stays attributed.
+- Duplicate check: nothing on the channel or in the file about Starcloud, orbital data centres or the SpaceX Starmind constellation.
+- Hook: none. This is not a script candidate.
+- Script rule: none. If it is ever used, the launch schedule and the Nvidia link both need confirming at source first.
+
 ### 23:30 (31 Dec) — SpaceX puts Grok 5 into beta for Ultra subscribers and invited testers, at $2 per million input and $6 per million output tokens (VERIFIED: SpaceXSI's announcement, its pricing docs, and 9to5Mac)
 
 - What: SpaceX Super Intelligence launched Grok 5 in beta on 31 December, pitched at coding, engineering and knowledge work. Ultra subscribers are in, and everyone else can apply through a request page. SpaceXSI says it beats all other frontier models on some of its own SpaceX and Tesla engineering benchmarks, and that a first reply in Grok Bot is about 60% faster, with a full exchange 25% to 40% faster. Grok 5 also runs inside Grok Build, the product formerly called Cursor.
