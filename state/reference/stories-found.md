@@ -9,6 +9,17 @@ January 2027 archives, one line per day (full pointer lines with their part time
 
 ## 2027-01-01
 
+### 20:25 (1 Jan) — Plaud says an intruder accessed recordings, transcriptions and AI summaries in a limited part of its AWS storage, found on 15 December (VERIFIED as Plaud's own account; Engadget reports it, no user count exists)
+
+- What: Plaud, which makes AI notetaking recorders, published a security notice saying it found "potential unauthorized activity in a limited portion of our AWS cloud storage" on 15 December 2026, shut the access down, notified law enforcement and hired independent cybersecurity experts. On 31 December it determined that "certain recordings, transcriptions, and AI summaries belonging to a subset of our customers were accessed by the unauthorized actor". It says the affected information "varies by individual", that it has "no evidence that the affected data has been misused in any way", that devices remain secure, and that the access has been remediated. Customers are being emailed in stages, and Plaud says it does not yet have file-by-file detail.
+- Why it matters: this is the first breach I have logged where the exposed material is the product itself, the recordings and their transcripts, rather than account metadata. Anyone whose meeting notes sit in a Plaud workspace is the affected party, and Plaud has not said how many of them there are.
+- Numbers: discovered 15 December 2026; determination and customer notification from 31 December 2026; Engadget reports affected personal and team workspace users are being given 90 days of membership free; no count of affected customers or files, and no detail on the actor.
+- Sources (opened and read 1 Jan 2027, 20:19 EET): Plaud's security notice, last updated 31 Dec 2026, https://security.plaud.ai/notice ; Engadget, 1 Jan 2027, https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/ .
+- Status: VERIFIED that Plaud published this account, from its own notice plus Engadget. The scope, the remediation and the "no evidence of misuse" line are Plaud's own and nothing independent confirms them. There is no user count, so do not imply one.
+- Duplicate check: nothing in the file or on the channel about Plaud. Plaud's funding round was on the skip list in December, a different item.
+- Hook (15-20s): "Plaud, the AI recorder that transcribes your meetings, says someone got into its cloud storage and took recordings, transcripts and AI summaries from some customers. It found the break-in on December 15."
+- Script rule: say "Plaud says" for the scope and for the no-misuse claim, and do not put a number on affected users, because Plaud has not given one.
+
 ## 2026-12-31
 
 ## 2026-12-30
