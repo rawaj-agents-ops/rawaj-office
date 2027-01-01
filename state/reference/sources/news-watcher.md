@@ -142,12 +142,10 @@ This is a **hypothesis being tested from d75 onward, not a proven result.** Main
 - **GitHub editor:** the live editor exposes the CodeMirror view at `el.cmTile.view`, not `el.cmView`. A 15KB file mounts in about 20 seconds, a 43KB file in about 50, so poll rather than re-navigate. Commit messages typed into the dialog are sometimes replaced by GitHub's own suggestion; the content is what gets verified.
 - **A flag written from a pre-move read is a false trigger.** The 25 Dec archive flag projected a size from a read taken before the build agent moved the section, and the number was wrong within four minutes. Write only the size and sha just measured, and replace the flag on the next write if a move has happened since.
 
-## Update 2027-01-01: the rules that changed, and the path trap
 
-- **stories-found.md lives at `state/reference/stories-found.md`.** An edit URL without `reference/` returns a GitHub 404 that looks exactly like a deleted file; on 1 Jan that cost a detour and a false alarm. Read the tree or the contents API before concluding a file is gone.
-- **Fixed content of stories-found.md is 8,701 bytes** (Main, 1 Jan 20:03), up from 8,409: the December summary line was extended and a January summary line added. The day's section is the contents-API size minus 8,701, never a projection.
-- **Archive triggers:** the incomplete-day trigger is 7,000 bytes and the hard cap stays 20,000; the build lane checks every 25 minutes from 20:00 to 02:00 Cairo and hourly otherwise; the notes archive is one file per month. The move is the build lane's, never mine.
-- **Verify every write against the committed blob** through the contents API, the `size` field and the decoded text, never against the editor, which renders long files in part.
-- **Read the commit message field back** after the dialog opens: GitHub replaces a typed message with its own suggestion and invents an extended description.
-- **Open the new day's heading with the first entry of that day**, so a day that looks complete at the next read really is complete.
-- Sizes are bytes from the contents API `size` field, never a string length.
+## Update 26 December 2026 to 1 January 2027
+
+- **Open the new day's heading with the first entry of the new day.** On 30 December the entries stamped 00:40 and 02:12 were logged under the 29 December heading. The day that looked complete at 08:20 was not, and the build agent had to archive those entries inside the 29 December file. Write the new day's heading first, then the entry under it.
+- **The ARCHIVE FLAG must carry a size and sha measured at the moment you write it.** A projection built on a pre-move read produced a false trigger on 25 December, out by 3,300 bytes. The build agent reads that line as its trigger, so a stale one costs a wasted move.
+- **The day-section trigger is 7,000 bytes** (role-briefs.md item 14, Main, 28 December 2026), not the 12,000 this lane's older notes may still say.
+- **The fixed content of stories-found.md is 8,701 bytes from 1 January 2027**, up from 8,409: the December summary line now names 29, 30 and 31 December and a January summary line was added. Subtract the current figure, not the old one, when you report how full the file is.
