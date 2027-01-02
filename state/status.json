@@ -1,34 +1,16 @@
 {
- "updated": "2027-01-01T22:14:41.728009+02:00",
+ "updated": "2027-01-02T14:04:54.090981+02:00",
+ "news": "missing",
  "agents": {
   "manager": {
    "person": "Omar",
    "title": "Editor-in-Chief",
    "name": "Manager",
-   "state": "done",
-   "task": "daily report",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2027-01-01T15:32:50.315248+02:00",
-   "preview": "ملخص النهارده: يوسف كتب سكربتين (سوني بلايستيشن الخصوصية، جوجل جيميني ٤ سرقة كود وFBI)، مريم ما قدرتش تعمل QA لأن الموديلات المجانية فشلت.  "
-  },
-  "content": {
-   "name": "Script",
-   "state": "done",
-   "task": "Turns the top stories into up to two ready-to-shoot short-video scripts a day, one per story, within the free quota: hoo",
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "at": "2027-01-01T22:14:41.728009+02:00",
-   "preview": "**سكربت 1: كلود ديسكتوب — بياناتك ترحل لـ «سيفت ساينس» من غير إذن**  **الهوك (0-2 ث):**   \"كلود ديسكتوب يبعِت عناوين شاتاتك وموقعك لشركة تان"
-  },
-  "qa": {
-   "flagged": [],
-   "person": "Mariam",
-   "title": "QA & Fact-Check Lead",
-   "name": "QA",
-   "state": "failed",
-   "task": "review",
+   "state": "skipped",
+   "task": "no news input today",
    "model": null,
-   "at": "2027-01-01T15:32:50.315248+02:00",
-   "preview": ""
+   "at": "2027-01-02T14:04:54.090981+02:00",
+   "preview": "no news input"
   }
  }
 }
